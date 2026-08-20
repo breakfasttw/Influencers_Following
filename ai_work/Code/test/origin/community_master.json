@@ -1,0 +1,3252 @@
+{
+  "Walktrap": {
+    "modularity": 0.1469077516030439,
+    "Cluster_Density": {
+      "Group_0": 0.19413277232351567,
+      "Group_1": 0.18686730506155952,
+      "Group_2": 0.4166666666666667,
+      "Group_3": 1.0,
+      "Group_4": 0.5,
+      "Group_5": 0.0,
+      "Group_6": 0.0,
+      "Group_7": 0.0,
+      "Group_8": 0.0,
+      "Group_9": 0.0,
+      "Group_10": 0.0
+    },
+    "Inter_cluster_Edge_Density": {
+      "Group_0": {
+        "Group_1": 0.10702675668917229,
+        "Group_2": 0.02956989247311828,
+        "Group_3": 0.03225806451612903,
+        "Group_4": 0.016129032258064516,
+        "Group_5": 0.0,
+        "Group_6": 0.0,
+        "Group_7": 0.010752688172043012,
+        "Group_8": 0.0,
+        "Group_9": 0.0,
+        "Group_10": 0.0
+      },
+      "Group_1": {
+        "Group_0": 0.09802450612653163,
+        "Group_2": 0.0,
+        "Group_3": 0.011627906976744186,
+        "Group_4": 0.0,
+        "Group_5": 0.011627906976744186,
+        "Group_6": 0.023255813953488372,
+        "Group_7": 0.0,
+        "Group_8": 0.0,
+        "Group_9": 0.0,
+        "Group_10": 0.0
+      },
+      "Group_2": {
+        "Group_0": 0.03763440860215054,
+        "Group_1": 0.0,
+        "Group_3": 0.0,
+        "Group_4": 0.0,
+        "Group_5": 0.0,
+        "Group_6": 0.0,
+        "Group_7": 0.0,
+        "Group_8": 0.0,
+        "Group_9": 0.0,
+        "Group_10": 0.0
+      },
+      "Group_3": {
+        "Group_0": 0.026881720430107527,
+        "Group_1": 0.0,
+        "Group_2": 0.0,
+        "Group_4": 0.0,
+        "Group_5": 0.0,
+        "Group_6": 0.0,
+        "Group_7": 0.0,
+        "Group_8": 0.0,
+        "Group_9": 0.0,
+        "Group_10": 0.0
+      },
+      "Group_4": {
+        "Group_0": 0.021505376344086023,
+        "Group_1": 0.0,
+        "Group_2": 0.0,
+        "Group_3": 0.0,
+        "Group_5": 0.0,
+        "Group_6": 0.0,
+        "Group_7": 0.0,
+        "Group_8": 0.0,
+        "Group_9": 0.0,
+        "Group_10": 0.0
+      },
+      "Group_5": {
+        "Group_0": 0.0,
+        "Group_1": 0.0,
+        "Group_2": 0.0,
+        "Group_3": 0.0,
+        "Group_4": 0.0,
+        "Group_6": 0.0,
+        "Group_7": 0.0,
+        "Group_8": 0.0,
+        "Group_9": 0.0,
+        "Group_10": 0.0
+      },
+      "Group_6": {
+        "Group_0": 0.0,
+        "Group_1": 0.0,
+        "Group_2": 0.0,
+        "Group_3": 0.0,
+        "Group_4": 0.0,
+        "Group_5": 0.0,
+        "Group_7": 0.0,
+        "Group_8": 0.0,
+        "Group_9": 0.0,
+        "Group_10": 0.0
+      },
+      "Group_7": {
+        "Group_0": 0.0,
+        "Group_1": 0.0,
+        "Group_2": 0.0,
+        "Group_3": 0.0,
+        "Group_4": 0.0,
+        "Group_5": 0.0,
+        "Group_6": 0.0,
+        "Group_8": 0.0,
+        "Group_9": 0.0,
+        "Group_10": 0.0
+      },
+      "Group_8": {
+        "Group_0": 0.043010752688172046,
+        "Group_1": 0.03488372093023256,
+        "Group_2": 0.0,
+        "Group_3": 0.0,
+        "Group_4": 0.0,
+        "Group_5": 0.0,
+        "Group_6": 0.0,
+        "Group_7": 0.0,
+        "Group_9": 1.0,
+        "Group_10": 0.0
+      },
+      "Group_9": {
+        "Group_0": 0.0,
+        "Group_1": 0.0,
+        "Group_2": 0.0,
+        "Group_3": 0.0,
+        "Group_4": 0.0,
+        "Group_5": 0.0,
+        "Group_6": 0.0,
+        "Group_7": 0.0,
+        "Group_8": 0.0,
+        "Group_10": 0.0
+      },
+      "Group_10": {
+        "Group_0": 0.0,
+        "Group_1": 0.011627906976744186,
+        "Group_2": 0.0,
+        "Group_3": 0.0,
+        "Group_4": 0.0,
+        "Group_5": 0.0,
+        "Group_6": 0.0,
+        "Group_7": 0.0,
+        "Group_8": 0.0,
+        "Group_9": 0.0
+      }
+    },
+    "membership": [
+      [
+        "Aries艾瑞絲",
+        "Andy老師",
+        "Joeman",
+        "琳妲-林羿禎",
+        "這群人TGOP",
+        "HahaTai-哈哈台",
+        "蕭志瑋",
+        "大蛇丸",
+        "含羞草日記",
+        "阿滴英文",
+        "我是阿樂-林妤臻",
+        "廉傑克曼",
+        "魚乾",
+        "J-Bao賤葆",
+        "安啾咪",
+        "Onion-man-洋蔥先生與阿文",
+        "廚佛瑞德Fred",
+        "蔡阿嘎",
+        "蔡哥",
+        "英雄日常Heroisme",
+        "肉比頭Zoebitalk",
+        "丁特-Dinter",
+        "我得了一種吃菜就會死的病-微疼",
+        "胡子Huz",
+        "Six-Wang",
+        "超認真少年-I'm-Serious",
+        "好味小姐",
+        "那個女生-Kiki",
+        "How-Fun-如何爽",
+        "鐵牛-Ironbull",
+        "3cTim哥生活的日常",
+        "Men's-Game-玩物誌",
+        "小熊-Yuniko",
+        "小葵-XiaoKui",
+        "電瀨少女-女孩的科技日常",
+        "瑀熙-Yuci",
+        "志祺七七",
+        "黃氏兄弟",
+        "PanSci-泛科學",
+        "IFBB-Pro-Lin-Ching-Chieh-林敬傑",
+        "星期天",
+        "囂搞-Shaogao",
+        "泱泱LYNN",
+        "鼻妹的廢話亂畫",
+        "MR.JOE-HOBBY.tv",
+        "恩熙俊-aka-MC-Jeng",
+        "貝莉莓",
+        "現在宅知道",
+        "咪妃Julia",
+        "泥泥汝niniru",
+        "魯蛋的頻道",
+        "Sandy-珊迪",
+        "牛排",
+        "柴犬Nana和阿楞的一天",
+        "阿啾繪圖同萌",
+        "人類超有病-Baxuan",
+        "LoganDBeck-小貝",
+        "貓貓蟲-咖波",
+        "啾啾妹-by-LIIN",
+        "蛋事超有事EggThings",
+        "鹿人",
+        "健人蓋伊",
+        "上發條俱樂部",
+        "三個麻瓜",
+        "木曜4超玩",
+        "豆漿--Soybean-Milk",
+        "黃阿瑪的後宮生活",
+        "超粒方",
+        "吃貨豪豪",
+        "艾爾文",
+        "人生肥宅x尊",
+        "cheap-鄭才暐",
+        "Campfire營火部落",
+        "Ru's-Piano-Ru味春捲",
+        "台灣吧",
+        "厭世甜點店",
+        "喪屍老爸",
+        "麻糬爸",
+        "小尾巴",
+        "傲嬌爸的養貓日常",
+        "尤汐伯夷",
+        "Ciao!-Kitchen",
+        "Jason-Chen-陳以桐",
+        "豹子腿方昶詠",
+        "阿淇博士-Dr.Achi",
+        "辣媽Shania",
+        "希露弟弟啃雞腿",
+        "阿慈車庫-Dream-garage",
+        "DE-JuN",
+        "依梨",
+        "Lilyflute長笛姐姐",
+        "黃帝筱清Virus",
+        "Linzin-阿哲"
+      ],
+      [
+        "林淑芬2.0",
+        "愛里",
+        "77老大",
+        "魔術Channel---Davio",
+        "Ian&Eric",
+        "阿翰po影片",
+        "這群人-董仔",
+        "那對夫妻",
+        "小A辣",
+        "林進-飛醺卑鄙-fashion-baby",
+        "元-元",
+        "PEETA葛格",
+        "陳彥婷",
+        "Charlene-Liu-查理",
+        "GINA-HELLO!",
+        "Natalie吳斐莉",
+        "一隻阿圓",
+        "卡特-Kart",
+        "愛莉莎莎-Alisasa",
+        "見習網美小吳",
+        "籃靖玟",
+        "關韶文",
+        "紀卜心-Kimi",
+        "Candy-孟潔",
+        "羚小鹿",
+        "林萱-Shiuan",
+        "黃大謙",
+        "我是老爸-我不要當爸!",
+        "Peter-Su",
+        "嘎嫂二伯",
+        "滴妹",
+        "飽妮",
+        "Yun-Chou",
+        "三原慧悟-Sanyuan_JAPAN",
+        "找蔬食-Traveggo",
+        "HOOK",
+        "Sandy-&-Mandy",
+        "BlaireChen-左撇子",
+        "千千進食中",
+        "那些電影教我的事",
+        "Meg-今天穿什麼",
+        "High咖-邱志恒",
+        "許允樂的老兵魂",
+        "彼得爸與蘇珊媽",
+        "Evelyn-Chen-理科太太",
+        "欸你這週要幹嘛",
+        "蔡桃貴",
+        "白癡公主",
+        "有璟妍精요찡옌찡",
+        "台灣妞韓國媳",
+        "小凱老師",
+        "江老師",
+        "丹妮婊姐",
+        "這群人-尼克",
+        "大H-陳建昕",
+        "崔&雪莉&Jon",
+        "崔咪Tramy",
+        "兔女狼",
+        "黃小米-Mii",
+        "莫彩曦Hailey",
+        "小象愛出門",
+        "強運少女日本日記RU-in-Japan/",
+        "那那大師",
+        "Mom-&-Dad",
+        "KEOKI-BLACK布萊克薛薛",
+        "百變沛莉-Peri",
+        "日本藥妝失心瘋",
+        "黃山料",
+        "痘疤醫生---莊盈彥醫師",
+        "周小葳",
+        "村子裡的凱莉哥",
+        "Goris-Sky",
+        "Cindy-H",
+        "融融歷險記-Ben’s-Adventure",
+        "Bobo-TV",
+        "MaoMaoTV",
+        "處女座媽媽的瑣碎日常",
+        "Patti-Huang",
+        "可可酒精",
+        "Sunnie-陸筱晴",
+        "邱沁宜",
+        "Emma艾瑪",
+        "羅小白",
+        "Ines-Wang",
+        "波蘭女孩x台灣男孩-在家環遊世界",
+        "鬧著玩娛樂"
+      ],
+      [
+        "SMG-Sirenia海牛",
+        "閃電狼Flash-Wolves",
+        "Gary蓋瑞",
+        "Lobo-蘿蔔"
+      ],
+      [
+        "連環泡有芒果",
+        "Coffee-Time"
+      ],
+      [
+        "莊政威-Cliff-Chuang",
+        "鵝鵝就是鵝鵝"
+      ],
+      [
+        "蘿潔塔的廚房"
+      ],
+      [
+        "虎麗笑嗨嗨"
+      ],
+      [
+        "老王愛說笑"
+      ],
+      [
+        "紫玥桃"
+      ],
+      [
+        "肉肉Neneko"
+      ],
+      [
+        "王宏哲教養、育兒寶典"
+      ]
+    ],
+    "node_metrics": {
+      "Aries艾瑞絲": {
+        "Within_module_Degree": 0.2565,
+        "Participation_Coefficient": 0.4991
+      },
+      "Andy老師": {
+        "Within_module_Degree": 0.2565,
+        "Participation_Coefficient": 0.5155
+      },
+      "Joeman": {
+        "Within_module_Degree": 2.0704,
+        "Participation_Coefficient": 0.501
+      },
+      "琳妲-林羿禎": {
+        "Within_module_Degree": 0.6596,
+        "Participation_Coefficient": 0.4946
+      },
+      "這群人TGOP": {
+        "Within_module_Degree": -0.4154,
+        "Participation_Coefficient": 0.5222
+      },
+      "HahaTai-哈哈台": {
+        "Within_module_Degree": 0.1221,
+        "Participation_Coefficient": 0.4945
+      },
+      "蕭志瑋": {
+        "Within_module_Degree": -0.281,
+        "Participation_Coefficient": 0.4882
+      },
+      "大蛇丸": {
+        "Within_module_Degree": 1.4658,
+        "Participation_Coefficient": 0.4733
+      },
+      "含羞草日記": {
+        "Within_module_Degree": 0.5252,
+        "Participation_Coefficient": 0.487
+      },
+      "阿滴英文": {
+        "Within_module_Degree": 3.5485,
+        "Participation_Coefficient": 0.4864
+      },
+      "我是阿樂-林妤臻": {
+        "Within_module_Degree": 1.3314,
+        "Participation_Coefficient": 0.4955
+      },
+      "廉傑克曼": {
+        "Within_module_Degree": 1.9361,
+        "Participation_Coefficient": 0.5022
+      },
+      "魚乾": {
+        "Within_module_Degree": 2.3392,
+        "Participation_Coefficient": 0.4476
+      },
+      "J-Bao賤葆": {
+        "Within_module_Degree": 0.9955,
+        "Participation_Coefficient": 0.4017
+      },
+      "安啾咪": {
+        "Within_module_Degree": 0.6596,
+        "Participation_Coefficient": 0.4884
+      },
+      "Onion-man-洋蔥先生與阿文": {
+        "Within_module_Degree": 2.7423,
+        "Participation_Coefficient": 0.4103
+      },
+      "廚佛瑞德Fred": {
+        "Within_module_Degree": 0.5924,
+        "Participation_Coefficient": 0.4861
+      },
+      "蔡阿嘎": {
+        "Within_module_Degree": 1.533,
+        "Participation_Coefficient": 0.4921
+      },
+      "蔡哥": {
+        "Within_module_Degree": 2.0032,
+        "Participation_Coefficient": 0.4755
+      },
+      "英雄日常Heroisme": {
+        "Within_module_Degree": -1.02,
+        "Participation_Coefficient": 0.0
+      },
+      "肉比頭Zoebitalk": {
+        "Within_module_Degree": 0.3236,
+        "Participation_Coefficient": 0.4997
+      },
+      "丁特-Dinter": {
+        "Within_module_Degree": 0.1893,
+        "Participation_Coefficient": 0.3244
+      },
+      "我得了一種吃菜就會死的病-微疼": {
+        "Within_module_Degree": 0.8611,
+        "Participation_Coefficient": 0.1528
+      },
+      "胡子Huz": {
+        "Within_module_Degree": 0.458,
+        "Participation_Coefficient": 0.2008
+      },
+      "Six-Wang": {
+        "Within_module_Degree": 0.8611,
+        "Participation_Coefficient": 0.2341
+      },
+      "超認真少年-I'm-Serious": {
+        "Within_module_Degree": 0.3908,
+        "Participation_Coefficient": 0.4269
+      },
+      "好味小姐": {
+        "Within_module_Degree": -0.1466,
+        "Participation_Coefficient": 0.4638
+      },
+      "那個女生-Kiki": {
+        "Within_module_Degree": 0.0549,
+        "Participation_Coefficient": 0.5097
+      },
+      "How-Fun-如何爽": {
+        "Within_module_Degree": 1.7345,
+        "Participation_Coefficient": 0.4735
+      },
+      "鐵牛-Ironbull": {
+        "Within_module_Degree": 1.9361,
+        "Participation_Coefficient": 0.4575
+      },
+      "3cTim哥生活的日常": {
+        "Within_module_Degree": -0.6169,
+        "Participation_Coefficient": 0.3967
+      },
+      "Men's-Game-玩物誌": {
+        "Within_module_Degree": -0.7513,
+        "Participation_Coefficient": 0.455
+      },
+      "小熊-Yuniko": {
+        "Within_module_Degree": -0.3482,
+        "Participation_Coefficient": 0.18
+      },
+      "小葵-XiaoKui": {
+        "Within_module_Degree": 0.7267,
+        "Participation_Coefficient": 0.3688
+      },
+      "電瀨少女-女孩的科技日常": {
+        "Within_module_Degree": -0.4826,
+        "Participation_Coefficient": 0.3122
+      },
+      "瑀熙-Yuci": {
+        "Within_module_Degree": 0.1893,
+        "Participation_Coefficient": 0.5134
+      },
+      "志祺七七": {
+        "Within_module_Degree": 0.9955,
+        "Participation_Coefficient": 0.4496
+      },
+      "黃氏兄弟": {
+        "Within_module_Degree": 0.3236,
+        "Participation_Coefficient": 0.4628
+      },
+      "PanSci-泛科學": {
+        "Within_module_Degree": -0.1466,
+        "Participation_Coefficient": 0.2449
+      },
+      "IFBB-Pro-Lin-Ching-Chieh-林敬傑": {
+        "Within_module_Degree": -0.4154,
+        "Participation_Coefficient": 0.3578
+      },
+      "星期天": {
+        "Within_module_Degree": 0.5252,
+        "Participation_Coefficient": 0.3711
+      },
+      "囂搞-Shaogao": {
+        "Within_module_Degree": 0.0549,
+        "Participation_Coefficient": 0.2491
+      },
+      "泱泱LYNN": {
+        "Within_module_Degree": -0.281,
+        "Participation_Coefficient": 0.4915
+      },
+      "鼻妹的廢話亂畫": {
+        "Within_module_Degree": -0.281,
+        "Participation_Coefficient": 0.2514
+      },
+      "MR.JOE-HOBBY.tv": {
+        "Within_module_Degree": -0.281,
+        "Participation_Coefficient": 0.2637
+      },
+      "恩熙俊-aka-MC-Jeng": {
+        "Within_module_Degree": -0.3482,
+        "Participation_Coefficient": 0.4753
+      },
+      "貝莉莓": {
+        "Within_module_Degree": 0.1893,
+        "Participation_Coefficient": 0.3396
+      },
+      "現在宅知道": {
+        "Within_module_Degree": -0.4154,
+        "Participation_Coefficient": 0.0713
+      },
+      "咪妃Julia": {
+        "Within_module_Degree": 0.1221,
+        "Participation_Coefficient": 0.5127
+      },
+      "泥泥汝niniru": {
+        "Within_module_Degree": 0.3236,
+        "Participation_Coefficient": 0.4537
+      },
+      "魯蛋的頻道": {
+        "Within_module_Degree": -0.7513,
+        "Participation_Coefficient": 0.1107
+      },
+      "Sandy-珊迪": {
+        "Within_module_Degree": 0.3908,
+        "Participation_Coefficient": 0.4269
+      },
+      "牛排": {
+        "Within_module_Degree": 0.458,
+        "Participation_Coefficient": 0.424
+      },
+      "柴犬Nana和阿楞的一天": {
+        "Within_module_Degree": -1.2888,
+        "Participation_Coefficient": 0.58
+      },
+      "阿啾繪圖同萌": {
+        "Within_module_Degree": -0.6841,
+        "Participation_Coefficient": 0.2873
+      },
+      "人類超有病-Baxuan": {
+        "Within_module_Degree": 0.6596,
+        "Participation_Coefficient": 0.3765
+      },
+      "LoganDBeck-小貝": {
+        "Within_module_Degree": -1.1544,
+        "Participation_Coefficient": 0.4922
+      },
+      "貓貓蟲-咖波": {
+        "Within_module_Degree": -0.1466,
+        "Participation_Coefficient": 0.255
+      },
+      "啾啾妹-by-LIIN": {
+        "Within_module_Degree": -0.3482,
+        "Participation_Coefficient": 0.2907
+      },
+      "蛋事超有事EggThings": {
+        "Within_module_Degree": -1.02,
+        "Participation_Coefficient": 0.0
+      },
+      "鹿人": {
+        "Within_module_Degree": 0.2565,
+        "Participation_Coefficient": 0.3392
+      },
+      "健人蓋伊": {
+        "Within_module_Degree": -0.281,
+        "Participation_Coefficient": 0.331
+      },
+      "上發條俱樂部": {
+        "Within_module_Degree": -0.6841,
+        "Participation_Coefficient": 0.4864
+      },
+      "三個麻瓜": {
+        "Within_module_Degree": -0.2138,
+        "Participation_Coefficient": 0.4694
+      },
+      "木曜4超玩": {
+        "Within_module_Degree": -0.0795,
+        "Participation_Coefficient": 0.4331
+      },
+      "豆漿--Soybean-Milk": {
+        "Within_module_Degree": -0.9529,
+        "Participation_Coefficient": 0.3047
+      },
+      "黃阿瑪的後宮生活": {
+        "Within_module_Degree": -0.1466,
+        "Participation_Coefficient": 0.4817
+      },
+      "超粒方": {
+        "Within_module_Degree": -0.9529,
+        "Participation_Coefficient": 0.426
+      },
+      "吃貨豪豪": {
+        "Within_module_Degree": -0.7513,
+        "Participation_Coefficient": 0.4709
+      },
+      "艾爾文": {
+        "Within_module_Degree": -1.356,
+        "Participation_Coefficient": 0.5
+      },
+      "人生肥宅x尊": {
+        "Within_module_Degree": -0.6841,
+        "Participation_Coefficient": 0.0
+      },
+      "cheap-鄭才暐": {
+        "Within_module_Degree": -0.2138,
+        "Participation_Coefficient": 0.2604
+      },
+      "Campfire營火部落": {
+        "Within_module_Degree": -0.8185,
+        "Participation_Coefficient": 0.4664
+      },
+      "Ru's-Piano-Ru味春捲": {
+        "Within_module_Degree": 0.1221,
+        "Participation_Coefficient": 0.32
+      },
+      "台灣吧": {
+        "Within_module_Degree": -0.4154,
+        "Participation_Coefficient": 0.3995
+      },
+      "厭世甜點店": {
+        "Within_module_Degree": -0.1466,
+        "Participation_Coefficient": 0.4829
+      },
+      "喪屍老爸": {
+        "Within_module_Degree": -0.6169,
+        "Participation_Coefficient": 0.4592
+      },
+      "麻糬爸": {
+        "Within_module_Degree": -0.7513,
+        "Participation_Coefficient": 0.1107
+      },
+      "小尾巴": {
+        "Within_module_Degree": 0.0549,
+        "Participation_Coefficient": 0.3656
+      },
+      "傲嬌爸的養貓日常": {
+        "Within_module_Degree": -1.1544,
+        "Participation_Coefficient": 0.375
+      },
+      "尤汐伯夷": {
+        "Within_module_Degree": -0.9529,
+        "Participation_Coefficient": 0.1653
+      },
+      "Ciao!-Kitchen": {
+        "Within_module_Degree": -1.2216,
+        "Participation_Coefficient": 0.375
+      },
+      "Jason-Chen-陳以桐": {
+        "Within_module_Degree": -1.4231,
+        "Participation_Coefficient": 0.48
+      },
+      "豹子腿方昶詠": {
+        "Within_module_Degree": -0.7513,
+        "Participation_Coefficient": 0.5242
+      },
+      "阿淇博士-Dr.Achi": {
+        "Within_module_Degree": -1.356,
+        "Participation_Coefficient": 0.4861
+      },
+      "辣媽Shania": {
+        "Within_module_Degree": -1.1544,
+        "Participation_Coefficient": 0.42
+      },
+      "希露弟弟啃雞腿": {
+        "Within_module_Degree": 0.7267,
+        "Participation_Coefficient": 0.4428
+      },
+      "阿慈車庫-Dream-garage": {
+        "Within_module_Degree": -0.8857,
+        "Participation_Coefficient": 0.0
+      },
+      "DE-JuN": {
+        "Within_module_Degree": -1.4231,
+        "Participation_Coefficient": 0.0
+      },
+      "依梨": {
+        "Within_module_Degree": -1.1544,
+        "Participation_Coefficient": 0.1653
+      },
+      "Lilyflute長笛姐姐": {
+        "Within_module_Degree": -1.4231,
+        "Participation_Coefficient": 0.32
+      },
+      "黃帝筱清Virus": {
+        "Within_module_Degree": -1.0872,
+        "Participation_Coefficient": 0.1653
+      },
+      "Linzin-阿哲": {
+        "Within_module_Degree": -1.2888,
+        "Participation_Coefficient": 0.0
+      },
+      "林淑芬2.0": {
+        "Within_module_Degree": -0.8495,
+        "Participation_Coefficient": 0.4654
+      },
+      "愛里": {
+        "Within_module_Degree": 1.073,
+        "Participation_Coefficient": 0.4884
+      },
+      "77老大": {
+        "Within_module_Degree": 0.7526,
+        "Participation_Coefficient": 0.4729
+      },
+      "魔術Channel---Davio": {
+        "Within_module_Degree": -1.3301,
+        "Participation_Coefficient": 0.4938
+      },
+      "Ian&Eric": {
+        "Within_module_Degree": 0.8327,
+        "Participation_Coefficient": 0.4922
+      },
+      "阿翰po影片": {
+        "Within_module_Degree": 2.2746,
+        "Participation_Coefficient": 0.4775
+      },
+      "這群人-董仔": {
+        "Within_module_Degree": 1.794,
+        "Participation_Coefficient": 0.4942
+      },
+      "那對夫妻": {
+        "Within_module_Degree": -0.9296,
+        "Participation_Coefficient": 0.526
+      },
+      "小A辣": {
+        "Within_module_Degree": -0.6893,
+        "Participation_Coefficient": 0.4734
+      },
+      "林進-飛醺卑鄙-fashion-baby": {
+        "Within_module_Degree": 1.4735,
+        "Participation_Coefficient": 0.442
+      },
+      "元-元": {
+        "Within_module_Degree": -0.2086,
+        "Participation_Coefficient": 0.4688
+      },
+      "PEETA葛格": {
+        "Within_module_Degree": 0.5123,
+        "Participation_Coefficient": 0.4986
+      },
+      "陳彥婷": {
+        "Within_module_Degree": 1.1531,
+        "Participation_Coefficient": 0.4556
+      },
+      "Charlene-Liu-查理": {
+        "Within_module_Degree": 0.1118,
+        "Participation_Coefficient": 0.3748
+      },
+      "GINA-HELLO!": {
+        "Within_module_Degree": 0.5924,
+        "Participation_Coefficient": 0.4773
+      },
+      "Natalie吳斐莉": {
+        "Within_module_Degree": 1.073,
+        "Participation_Coefficient": 0.1323
+      },
+      "一隻阿圓": {
+        "Within_module_Degree": 2.0343,
+        "Participation_Coefficient": 0.4884
+      },
+      "卡特-Kart": {
+        "Within_module_Degree": 0.8327,
+        "Participation_Coefficient": 0.4308
+      },
+      "愛莉莎莎-Alisasa": {
+        "Within_module_Degree": 2.2746,
+        "Participation_Coefficient": 0.4723
+      },
+      "見習網美小吳": {
+        "Within_module_Degree": 1.794,
+        "Participation_Coefficient": 0.455
+      },
+      "籃靖玟": {
+        "Within_module_Degree": -0.6893,
+        "Participation_Coefficient": 0.5
+      },
+      "關韶文": {
+        "Within_module_Degree": 0.9128,
+        "Participation_Coefficient": 0.3068
+      },
+      "紀卜心-Kimi": {
+        "Within_module_Degree": 1.073,
+        "Participation_Coefficient": 0.3376
+      },
+      "Candy-孟潔": {
+        "Within_module_Degree": -0.2887,
+        "Participation_Coefficient": 0.4669
+      },
+      "羚小鹿": {
+        "Within_module_Degree": -1.1699,
+        "Participation_Coefficient": 0.5
+      },
+      "林萱-Shiuan": {
+        "Within_module_Degree": 1.073,
+        "Participation_Coefficient": 0.4036
+      },
+      "黃大謙": {
+        "Within_module_Degree": 0.9929,
+        "Participation_Coefficient": 0.4941
+      },
+      "我是老爸-我不要當爸!": {
+        "Within_module_Degree": -0.6092,
+        "Participation_Coefficient": 0.4991
+      },
+      "Peter-Su": {
+        "Within_module_Degree": -0.2887,
+        "Participation_Coefficient": 0.0
+      },
+      "嘎嫂二伯": {
+        "Within_module_Degree": 0.272,
+        "Participation_Coefficient": 0.5
+      },
+      "滴妹": {
+        "Within_module_Degree": 1.8741,
+        "Participation_Coefficient": 0.4981
+      },
+      "飽妮": {
+        "Within_module_Degree": 0.1919,
+        "Participation_Coefficient": 0.4965
+      },
+      "Yun-Chou": {
+        "Within_module_Degree": 0.9128,
+        "Participation_Coefficient": 0.382
+      },
+      "三原慧悟-Sanyuan_JAPAN": {
+        "Within_module_Degree": -0.5291,
+        "Participation_Coefficient": 0.498
+      },
+      "找蔬食-Traveggo": {
+        "Within_module_Degree": -0.5291,
+        "Participation_Coefficient": 0.3457
+      },
+      "HOOK": {
+        "Within_module_Degree": 0.8327,
+        "Participation_Coefficient": 0.4984
+      },
+      "Sandy-&-Mandy": {
+        "Within_module_Degree": -1.25,
+        "Participation_Coefficient": 0.375
+      },
+      "BlaireChen-左撇子": {
+        "Within_module_Degree": 0.9929,
+        "Participation_Coefficient": 0.2311
+      },
+      "千千進食中": {
+        "Within_module_Degree": 2.2746,
+        "Participation_Coefficient": 0.4973
+      },
+      "那些電影教我的事": {
+        "Within_module_Degree": -0.6092,
+        "Participation_Coefficient": 0.4835
+      },
+      "Meg-今天穿什麼": {
+        "Within_module_Degree": 0.1919,
+        "Participation_Coefficient": 0.3702
+      },
+      "High咖-邱志恒": {
+        "Within_module_Degree": -0.3689,
+        "Participation_Coefficient": 0.4922
+      },
+      "許允樂的老兵魂": {
+        "Within_module_Degree": 0.7526,
+        "Participation_Coefficient": 0.3343
+      },
+      "彼得爸與蘇珊媽": {
+        "Within_module_Degree": -0.1285,
+        "Participation_Coefficient": 0.4906
+      },
+      "Evelyn-Chen-理科太太": {
+        "Within_module_Degree": 0.5924,
+        "Participation_Coefficient": 0.4608
+      },
+      "欸你這週要幹嘛": {
+        "Within_module_Degree": 0.9128,
+        "Participation_Coefficient": 0.4833
+      },
+      "蔡桃貴": {
+        "Within_module_Degree": -0.5291,
+        "Participation_Coefficient": 0.5
+      },
+      "白癡公主": {
+        "Within_module_Degree": 1.794,
+        "Participation_Coefficient": 0.507
+      },
+      "有璟妍精요찡옌찡": {
+        "Within_module_Degree": -1.1699,
+        "Participation_Coefficient": 0.4152
+      },
+      "台灣妞韓國媳": {
+        "Within_module_Degree": -1.0898,
+        "Participation_Coefficient": 0.4989
+      },
+      "小凱老師": {
+        "Within_module_Degree": -0.5291,
+        "Participation_Coefficient": 0.0
+      },
+      "江老師": {
+        "Within_module_Degree": 0.1118,
+        "Participation_Coefficient": 0.4248
+      },
+      "丹妮婊姐": {
+        "Within_module_Degree": 0.5123,
+        "Participation_Coefficient": 0.375
+      },
+      "這群人-尼克": {
+        "Within_module_Degree": 0.1919,
+        "Participation_Coefficient": 0.4867
+      },
+      "大H-陳建昕": {
+        "Within_module_Degree": -0.7694,
+        "Participation_Coefficient": 0.5311
+      },
+      "崔&雪莉&Jon": {
+        "Within_module_Degree": -0.8495,
+        "Participation_Coefficient": 0.48
+      },
+      "崔咪Tramy": {
+        "Within_module_Degree": 0.3521,
+        "Participation_Coefficient": 0.3599
+      },
+      "兔女狼": {
+        "Within_module_Degree": -0.7694,
+        "Participation_Coefficient": 0.3599
+      },
+      "黃小米-Mii": {
+        "Within_module_Degree": 0.5123,
+        "Participation_Coefficient": 0.0465
+      },
+      "莫彩曦Hailey": {
+        "Within_module_Degree": -0.6092,
+        "Participation_Coefficient": 0.3403
+      },
+      "小象愛出門": {
+        "Within_module_Degree": -0.8495,
+        "Participation_Coefficient": 0.4598
+      },
+      "強運少女日本日記RU-in-Japan/": {
+        "Within_module_Degree": -0.1285,
+        "Participation_Coefficient": 0.3418
+      },
+      "那那大師": {
+        "Within_module_Degree": 0.272,
+        "Participation_Coefficient": 0.4931
+      },
+      "Mom-&-Dad": {
+        "Within_module_Degree": 0.0317,
+        "Participation_Coefficient": 0.3324
+      },
+      "KEOKI-BLACK布萊克薛薛": {
+        "Within_module_Degree": -0.449,
+        "Participation_Coefficient": 0.3367
+      },
+      "百變沛莉-Peri": {
+        "Within_module_Degree": -0.7694,
+        "Participation_Coefficient": 0.3628
+      },
+      "日本藥妝失心瘋": {
+        "Within_module_Degree": -1.25,
+        "Participation_Coefficient": 0.0
+      },
+      "黃山料": {
+        "Within_module_Degree": -1.4102,
+        "Participation_Coefficient": 0.375
+      },
+      "痘疤醫生---莊盈彥醫師": {
+        "Within_module_Degree": -1.1699,
+        "Participation_Coefficient": 0.2188
+      },
+      "周小葳": {
+        "Within_module_Degree": -0.1285,
+        "Participation_Coefficient": 0.3911
+      },
+      "村子裡的凱莉哥": {
+        "Within_module_Degree": -1.0097,
+        "Participation_Coefficient": 0.1653
+      },
+      "Goris-Sky": {
+        "Within_module_Degree": -1.0898,
+        "Participation_Coefficient": 0.18
+      },
+      "Cindy-H": {
+        "Within_module_Degree": -0.7694,
+        "Participation_Coefficient": 0.255
+      },
+      "融融歷險記-Ben’s-Adventure": {
+        "Within_module_Degree": -0.8495,
+        "Participation_Coefficient": 0.3628
+      },
+      "Bobo-TV": {
+        "Within_module_Degree": -0.2086,
+        "Participation_Coefficient": 0.4997
+      },
+      "MaoMaoTV": {
+        "Within_module_Degree": -0.3689,
+        "Participation_Coefficient": 0.3018
+      },
+      "處女座媽媽的瑣碎日常": {
+        "Within_module_Degree": 0.4322,
+        "Participation_Coefficient": 0.2571
+      },
+      "Patti-Huang": {
+        "Within_module_Degree": -0.7694,
+        "Participation_Coefficient": 0.4989
+      },
+      "可可酒精": {
+        "Within_module_Degree": -0.7694,
+        "Participation_Coefficient": 0.4974
+      },
+      "Sunnie-陸筱晴": {
+        "Within_module_Degree": -0.449,
+        "Participation_Coefficient": 0.455
+      },
+      "邱沁宜": {
+        "Within_module_Degree": -1.5704,
+        "Participation_Coefficient": 0.5
+      },
+      "Emma艾瑪": {
+        "Within_module_Degree": -1.0898,
+        "Participation_Coefficient": 0.4753
+      },
+      "羅小白": {
+        "Within_module_Degree": -1.1699,
+        "Participation_Coefficient": 0.4592
+      },
+      "Ines-Wang": {
+        "Within_module_Degree": -1.0898,
+        "Participation_Coefficient": 0.0
+      },
+      "波蘭女孩x台灣男孩-在家環遊世界": {
+        "Within_module_Degree": -1.4903,
+        "Participation_Coefficient": 0.0
+      },
+      "鬧著玩娛樂": {
+        "Within_module_Degree": -1.0097,
+        "Participation_Coefficient": 0.4734
+      },
+      "SMG-Sirenia海牛": {
+        "Within_module_Degree": 1.7321,
+        "Participation_Coefficient": 0.375
+      },
+      "閃電狼Flash-Wolves": {
+        "Within_module_Degree": -0.5774,
+        "Participation_Coefficient": 0.4444
+      },
+      "Gary蓋瑞": {
+        "Within_module_Degree": -0.5774,
+        "Participation_Coefficient": 0.375
+      },
+      "Lobo-蘿蔔": {
+        "Within_module_Degree": -0.5774,
+        "Participation_Coefficient": 0.5
+      },
+      "連環泡有芒果": {
+        "Within_module_Degree": 0.0,
+        "Participation_Coefficient": 0.6531
+      },
+      "Coffee-Time": {
+        "Within_module_Degree": 0.0,
+        "Participation_Coefficient": 0.32
+      },
+      "莊政威-Cliff-Chuang": {
+        "Within_module_Degree": 0.0,
+        "Participation_Coefficient": 0.375
+      },
+      "鵝鵝就是鵝鵝": {
+        "Within_module_Degree": 0.0,
+        "Participation_Coefficient": 0.32
+      },
+      "蘿潔塔的廚房": {
+        "Within_module_Degree": 0.0,
+        "Participation_Coefficient": 0.0
+      },
+      "虎麗笑嗨嗨": {
+        "Within_module_Degree": 0.0,
+        "Participation_Coefficient": 0.0
+      },
+      "老王愛說笑": {
+        "Within_module_Degree": 0.0,
+        "Participation_Coefficient": 0.0
+      },
+      "紫玥桃": {
+        "Within_module_Degree": 0.0,
+        "Participation_Coefficient": 0.5938
+      },
+      "肉肉Neneko": {
+        "Within_module_Degree": 0.0,
+        "Participation_Coefficient": 0.0
+      },
+      "王宏哲教養、育兒寶典": {
+        "Within_module_Degree": 0.0,
+        "Participation_Coefficient": 0.0
+      },
+      "雨揚樂活家族": {
+        "Within_module_Degree": 0.0,
+        "Participation_Coefficient": 0.0
+      },
+      "星光奈奈": {
+        "Within_module_Degree": 0.0,
+        "Participation_Coefficient": 0.0
+      },
+      "Wecook123-料理123": {
+        "Within_module_Degree": 0.0,
+        "Participation_Coefficient": 0.0
+      },
+      "史丹利視角的體育世界": {
+        "Within_module_Degree": 0.0,
+        "Participation_Coefficient": 0.0
+      },
+      "胡采蘋-Emmy-Hu": {
+        "Within_module_Degree": 0.0,
+        "Participation_Coefficient": 0.0
+      },
+      "維思維": {
+        "Within_module_Degree": 0.0,
+        "Participation_Coefficient": 0.0
+      },
+      "老王-oldwang": {
+        "Within_module_Degree": 0.0,
+        "Participation_Coefficient": 0.0
+      }
+    },
+    "params": {
+      "steps": 4
+    }
+  },
+  "Louvain": {
+    "modularity": 0.16844066966718352,
+    "Cluster_Density": {
+      "Group_0": 0.2174185463659148,
+      "Group_1": 0.2392857142857143,
+      "Group_2": 0.18087121212121213,
+      "Group_3": 0.3162393162393162,
+      "Group_4": 0.2394736842105263
+    },
+    "Inter_cluster_Edge_Density": {
+      "Group_0": {
+        "Group_1": 0.07800751879699248,
+        "Group_2": 0.0861244019138756,
+        "Group_3": 0.07797270955165692,
+        "Group_4": 0.0956140350877193
+      },
+      "Group_1": {
+        "Group_0": 0.07612781954887218,
+        "Group_2": 0.09632034632034632,
+        "Group_3": 0.12367724867724868,
+        "Group_4": 0.11517857142857142
+      },
+      "Group_2": {
+        "Group_0": 0.10047846889952153,
+        "Group_1": 0.10876623376623376,
+        "Group_3": 0.07407407407407407,
+        "Group_4": 0.09848484848484848
+      },
+      "Group_3": {
+        "Group_0": 0.10201429499675113,
+        "Group_1": 0.14153439153439154,
+        "Group_2": 0.07744107744107744,
+        "Group_4": 0.0962962962962963
+      },
+      "Group_4": {
+        "Group_0": 0.12105263157894737,
+        "Group_1": 0.12946428571428573,
+        "Group_2": 0.10454545454545454,
+        "Group_3": 0.1037037037037037
+      }
+    },
+    "membership": [
+      [
+        "林進-飛醺卑鄙-fashion-baby",
+        "江老師",
+        "魔術Channel---Davio",
+        "小A辣",
+        "林萱-Shiuan",
+        "三原慧悟-Sanyuan_JAPAN",
+        "Charlene-Liu-查理",
+        "卡特-Kart",
+        "元-元",
+        "痘疤醫生---莊盈彥醫師",
+        "籃靖玟",
+        "虎麗笑嗨嗨",
+        "大H-陳建昕",
+        "那那大師",
+        "黃小米-Mii",
+        "Cindy-H",
+        "有璟妍精요찡옌찡",
+        "村子裡的凱莉哥",
+        "愛莉莎莎-Alisasa",
+        "一隻阿圓",
+        "Goris-Sky",
+        "見習網美小吳",
+        "BlaireChen-左撇子",
+        "Aries艾瑞絲",
+        "77老大",
+        "Patti-Huang",
+        "羚小鹿",
+        "小凱老師",
+        "Andy老師",
+        "許允樂的老兵魂",
+        "Emma艾瑪",
+        "強運少女日本日記RU-in-Japan/",
+        "周小葳",
+        "陳彥婷",
+        "Peter-Su",
+        "阿翰po影片",
+        "崔&雪莉&Jon",
+        "Sandy-&-Mandy",
+        "鬧著玩娛樂",
+        "Candy-孟潔",
+        "Natalie吳斐莉",
+        "林淑芬2.0",
+        "紀卜心-Kimi",
+        "Sunnie-陸筱晴",
+        "KEOKI-BLACK布萊克薛薛",
+        "Ines-Wang",
+        "這群人-董仔",
+        "琳妲-林羿禎",
+        "蘿潔塔的廚房",
+        "黃山料",
+        "那些電影教我的事",
+        "GINA-HELLO!",
+        "百變沛莉-Peri",
+        "崔咪Tramy",
+        "關韶文",
+        "High咖-邱志恒",
+        "丹妮婊姐"
+      ],
+      [
+        "cheap-鄭才暐",
+        "健人蓋伊",
+        "Ru's-Piano-Ru味春捲",
+        "厭世甜點店",
+        "黃氏兄弟",
+        "這群人TGOP",
+        "志祺七七",
+        "Onion-man-洋蔥先生與阿文",
+        "鵝鵝就是鵝鵝",
+        "三個麻瓜",
+        "人生肥宅x尊",
+        "牛排",
+        "鼻妹的廢話亂畫",
+        "Lilyflute長笛姐姐",
+        "蛋事超有事EggThings",
+        "Ciao!-Kitchen",
+        "人類超有病-Baxuan",
+        "好味小姐",
+        "魚乾",
+        "辣媽Shania",
+        "囂搞-Shaogao",
+        "胡子Huz",
+        "台灣吧",
+        "超認真少年-I'm-Serious",
+        "超粒方",
+        "蔡阿嘎",
+        "Linzin-阿哲",
+        "麻糬爸",
+        "Gary蓋瑞",
+        "滴妹",
+        "How-Fun-如何爽",
+        "電瀨少女-女孩的科技日常",
+        "星期天",
+        "HOOK",
+        "艾爾文",
+        "我得了一種吃菜就會死的病-微疼",
+        "PanSci-泛科學",
+        "阿滴英文",
+        "木曜4超玩",
+        "黃阿瑪的後宮生活",
+        "小尾巴",
+        "HahaTai-哈哈台",
+        "大蛇丸",
+        "阿啾繪圖同萌",
+        "廉傑克曼",
+        "J-Bao賤葆",
+        "鹿人",
+        "豆漿--Soybean-Milk",
+        "柴犬Nana和阿楞的一天",
+        "傲嬌爸的養貓日常",
+        "尤汐伯夷",
+        "喪屍老爸",
+        "貓貓蟲-咖波",
+        "安啾咪",
+        "啾啾妹-by-LIIN",
+        "泱泱LYNN"
+      ],
+      [
+        "豹子腿方昶詠",
+        "肉比頭Zoebitalk",
+        "融融歷險記-Ben’s-Adventure",
+        "Campfire營火部落",
+        "莊政威-Cliff-Chuang",
+        "3cTim哥生活的日常",
+        "嘎嫂二伯",
+        "千千進食中",
+        "Joeman",
+        "莫彩曦Hailey",
+        "蔡桃貴",
+        "小象愛出門",
+        "羅小白",
+        "LoganDBeck-小貝",
+        "Yun-Chou",
+        "找蔬食-Traveggo",
+        "老王愛說笑",
+        "可可酒精",
+        "MaoMaoTV",
+        "我是老爸-我不要當爸!",
+        "Men's-Game-玩物誌",
+        "王宏哲教養、育兒寶典",
+        "英雄日常Heroisme",
+        "Meg-今天穿什麼",
+        "Mom-&-Dad",
+        "這群人-尼克",
+        "Ian&Eric",
+        "日本藥妝失心瘋",
+        "那對夫妻",
+        "波蘭女孩x台灣男孩-在家環遊世界",
+        "Bobo-TV",
+        "阿淇博士-Dr.Achi",
+        "彼得爸與蘇珊媽"
+      ],
+      [
+        "閃電狼Flash-Wolves",
+        "Six-Wang",
+        "SMG-Sirenia海牛",
+        "黃帝筱清Virus",
+        "Lobo-蘿蔔",
+        "丁特-Dinter",
+        "依梨",
+        "小熊-Yuniko",
+        "我是阿樂-林妤臻",
+        "現在宅知道",
+        "蕭志瑋",
+        "紫玥桃",
+        "小葵-XiaoKui",
+        "肉肉Neneko",
+        "蔡哥",
+        "泥泥汝niniru",
+        "瑀熙-Yuci",
+        "阿慈車庫-Dream-garage",
+        "咪妃Julia",
+        "鐵牛-Ironbull",
+        "貝莉莓",
+        "含羞草日記",
+        "Sandy-珊迪",
+        "MR.JOE-HOBBY.tv",
+        "恩熙俊-aka-MC-Jeng",
+        "魯蛋的頻道",
+        "廚佛瑞德Fred"
+      ],
+      [
+        "處女座媽媽的瑣碎日常",
+        "希露弟弟啃雞腿",
+        "邱沁宜",
+        "IFBB-Pro-Lin-Ching-Chieh-林敬傑",
+        "那個女生-Kiki",
+        "白癡公主",
+        "台灣妞韓國媳",
+        "上發條俱樂部",
+        "Jason-Chen-陳以桐",
+        "PEETA葛格",
+        "飽妮",
+        "DE-JuN",
+        "Coffee-Time",
+        "Evelyn-Chen-理科太太",
+        "連環泡有芒果",
+        "黃大謙",
+        "愛里",
+        "吃貨豪豪",
+        "兔女狼",
+        "欸你這週要幹嘛"
+      ]
+    ],
+    "node_metrics": {
+      "林進-飛醺卑鄙-fashion-baby": {
+        "Within_module_Degree": 1.8183,
+        "Participation_Coefficient": 0.6137
+      },
+      "江老師": {
+        "Within_module_Degree": -0.0683,
+        "Participation_Coefficient": 0.6589
+      },
+      "魔術Channel---Davio": {
+        "Within_module_Degree": -1.1295,
+        "Participation_Coefficient": 0.4938
+      },
+      "小A辣": {
+        "Within_module_Degree": -0.422,
+        "Participation_Coefficient": 0.6049
+      },
+      "林萱-Shiuan": {
+        "Within_module_Degree": 0.6392,
+        "Participation_Coefficient": 0.7058
+      },
+      "三原慧悟-Sanyuan_JAPAN": {
+        "Within_module_Degree": -0.5399,
+        "Participation_Coefficient": 0.7216
+      },
+      "Charlene-Liu-查理": {
+        "Within_module_Degree": 0.1676,
+        "Participation_Coefficient": 0.6141
+      },
+      "卡特-Kart": {
+        "Within_module_Degree": 0.9929,
+        "Participation_Coefficient": 0.6593
+      },
+      "元-元": {
+        "Within_module_Degree": 0.5213,
+        "Participation_Coefficient": 0.4991
+      },
+      "痘疤醫生---莊盈彥醫師": {
+        "Within_module_Degree": -1.2474,
+        "Participation_Coefficient": 0.4062
+      },
+      "籃靖玟": {
+        "Within_module_Degree": -0.3041,
+        "Participation_Coefficient": 0.5665
+      },
+      "虎麗笑嗨嗨": {
+        "Within_module_Degree": -1.6011,
+        "Participation_Coefficient": 0.0
+      },
+      "大H-陳建昕": {
+        "Within_module_Degree": -0.5399,
+        "Participation_Coefficient": 0.7067
+      },
+      "那那大師": {
+        "Within_module_Degree": 0.2855,
+        "Participation_Coefficient": 0.7197
+      },
+      "黃小米-Mii": {
+        "Within_module_Degree": 0.5213,
+        "Participation_Coefficient": 0.3866
+      },
+      "Cindy-H": {
+        "Within_module_Degree": -0.7757,
+        "Participation_Coefficient": 0.485
+      },
+      "有璟妍精요찡옌찡": {
+        "Within_module_Degree": -1.2474,
+        "Participation_Coefficient": 0.6574
+      },
+      "村子裡的凱莉哥": {
+        "Within_module_Degree": -1.0115,
+        "Participation_Coefficient": 0.4298
+      },
+      "愛莉莎莎-Alisasa": {
+        "Within_module_Degree": 1.3467,
+        "Participation_Coefficient": 0.7619
+      },
+      "一隻阿圓": {
+        "Within_module_Degree": 1.3467,
+        "Participation_Coefficient": 0.7652
+      },
+      "Goris-Sky": {
+        "Within_module_Degree": -1.1295,
+        "Participation_Coefficient": 0.34
+      },
+      "見習網美小吳": {
+        "Within_module_Degree": 1.7004,
+        "Participation_Coefficient": 0.7137
+      },
+      "BlaireChen-左撇子": {
+        "Within_module_Degree": 0.4034,
+        "Participation_Coefficient": 0.6683
+      },
+      "Aries艾瑞絲": {
+        "Within_module_Degree": 0.4034,
+        "Participation_Coefficient": 0.7306
+      },
+      "77老大": {
+        "Within_module_Degree": 0.875,
+        "Participation_Coefficient": 0.6782
+      },
+      "Patti-Huang": {
+        "Within_module_Degree": -0.5399,
+        "Participation_Coefficient": 0.6621
+      },
+      "羚小鹿": {
+        "Within_module_Degree": -1.0115,
+        "Participation_Coefficient": 0.5455
+      },
+      "小凱老師": {
+        "Within_module_Degree": -0.3041,
+        "Participation_Coefficient": 0.0997
+      },
+      "Andy老師": {
+        "Within_module_Degree": 0.4034,
+        "Participation_Coefficient": 0.7595
+      },
+      "許允樂的老兵魂": {
+        "Within_module_Degree": 0.9929,
+        "Participation_Coefficient": 0.573
+      },
+      "Emma艾瑪": {
+        "Within_module_Degree": -0.8936,
+        "Participation_Coefficient": 0.4259
+      },
+      "強運少女日本日記RU-in-Japan/": {
+        "Within_module_Degree": -0.3041,
+        "Participation_Coefficient": 0.6133
+      },
+      "周小葳": {
+        "Within_module_Degree": -0.1862,
+        "Participation_Coefficient": 0.6422
+      },
+      "陳彥婷": {
+        "Within_module_Degree": 0.7571,
+        "Participation_Coefficient": 0.7415
+      },
+      "Peter-Su": {
+        "Within_module_Degree": -0.0683,
+        "Participation_Coefficient": 0.2257
+      },
+      "阿翰po影片": {
+        "Within_module_Degree": 2.0541,
+        "Participation_Coefficient": 0.7381
+      },
+      "崔&雪莉&Jon": {
+        "Within_module_Degree": -1.0115,
+        "Participation_Coefficient": 0.685
+      },
+      "Sandy-&-Mandy": {
+        "Within_module_Degree": -1.3653,
+        "Participation_Coefficient": 0.5972
+      },
+      "鬧著玩娛樂": {
+        "Within_module_Degree": -1.2474,
+        "Participation_Coefficient": 0.6864
+      },
+      "Candy-孟潔": {
+        "Within_module_Degree": 0.4034,
+        "Participation_Coefficient": 0.4065
+      },
+      "Natalie吳斐莉": {
+        "Within_module_Degree": 0.9929,
+        "Participation_Coefficient": 0.5202
+      },
+      "林淑芬2.0": {
+        "Within_module_Degree": -0.6578,
+        "Participation_Coefficient": 0.5485
+      },
+      "紀卜心-Kimi": {
+        "Within_module_Degree": 1.3467,
+        "Participation_Coefficient": 0.5523
+      },
+      "Sunnie-陸筱晴": {
+        "Within_module_Degree": -0.3041,
+        "Participation_Coefficient": 0.5813
+      },
+      "KEOKI-BLACK布萊克薛薛": {
+        "Within_module_Degree": -0.6578,
+        "Participation_Coefficient": 0.7015
+      },
+      "Ines-Wang": {
+        "Within_module_Degree": -1.0115,
+        "Participation_Coefficient": 0.0
+      },
+      "這群人-董仔": {
+        "Within_module_Degree": 1.8183,
+        "Participation_Coefficient": 0.7262
+      },
+      "琳妲-林羿禎": {
+        "Within_module_Degree": 1.7004,
+        "Participation_Coefficient": 0.7304
+      },
+      "蘿潔塔的廚房": {
+        "Within_module_Degree": -1.719,
+        "Participation_Coefficient": 0.0
+      },
+      "黃山料": {
+        "Within_module_Degree": -1.4832,
+        "Participation_Coefficient": 0.375
+      },
+      "那些電影教我的事": {
+        "Within_module_Degree": -0.7757,
+        "Participation_Coefficient": 0.7025
+      },
+      "GINA-HELLO!": {
+        "Within_module_Degree": 0.5213,
+        "Participation_Coefficient": 0.6993
+      },
+      "百變沛莉-Peri": {
+        "Within_module_Degree": -0.6578,
+        "Participation_Coefficient": 0.4036
+      },
+      "崔咪Tramy": {
+        "Within_module_Degree": 1.2287,
+        "Participation_Coefficient": 0.3106
+      },
+      "關韶文": {
+        "Within_module_Degree": 1.1108,
+        "Participation_Coefficient": 0.5617
+      },
+      "High咖-邱志恒": {
+        "Within_module_Degree": -0.422,
+        "Participation_Coefficient": 0.7378
+      },
+      "丹妮婊姐": {
+        "Within_module_Degree": 0.2855,
+        "Participation_Coefficient": 0.6836
+      },
+      "cheap-鄭才暐": {
+        "Within_module_Degree": -0.6384,
+        "Participation_Coefficient": 0.6798
+      },
+      "健人蓋伊": {
+        "Within_module_Degree": -0.8327,
+        "Participation_Coefficient": 0.7582
+      },
+      "Ru's-Piano-Ru味春捲": {
+        "Within_module_Degree": 0.1388,
+        "Participation_Coefficient": 0.5649
+      },
+      "厭世甜點店": {
+        "Within_module_Degree": -0.0555,
+        "Participation_Coefficient": 0.7037
+      },
+      "黃氏兄弟": {
+        "Within_module_Degree": 0.0416,
+        "Participation_Coefficient": 0.7407
+      },
+      "這群人TGOP": {
+        "Within_module_Degree": -0.4441,
+        "Participation_Coefficient": 0.7535
+      },
+      "志祺七七": {
+        "Within_module_Degree": 0.5274,
+        "Participation_Coefficient": 0.73
+      },
+      "Onion-man-洋蔥先生與阿文": {
+        "Within_module_Degree": 2.1789,
+        "Participation_Coefficient": 0.7121
+      },
+      "鵝鵝就是鵝鵝": {
+        "Within_module_Degree": -1.5127,
+        "Participation_Coefficient": 0.64
+      },
+      "三個麻瓜": {
+        "Within_module_Degree": -0.2498,
+        "Participation_Coefficient": 0.6847
+      },
+      "人生肥宅x尊": {
+        "Within_module_Degree": -0.8327,
+        "Participation_Coefficient": 0.3765
+      },
+      "牛排": {
+        "Within_module_Degree": 0.3331,
+        "Participation_Coefficient": 0.6492
+      },
+      "鼻妹的廢話亂畫": {
+        "Within_module_Degree": -0.0555,
+        "Participation_Coefficient": 0.4212
+      },
+      "Lilyflute長笛姐姐": {
+        "Within_module_Degree": -1.5127,
+        "Participation_Coefficient": 0.32
+      },
+      "蛋事超有事EggThings": {
+        "Within_module_Degree": -0.9298,
+        "Participation_Coefficient": 0.0
+      },
+      "Ciao!-Kitchen": {
+        "Within_module_Degree": -1.3184,
+        "Participation_Coefficient": 0.5625
+      },
+      "人類超有病-Baxuan": {
+        "Within_module_Degree": 1.2074,
+        "Participation_Coefficient": 0.5134
+      },
+      "好味小姐": {
+        "Within_module_Degree": 0.1388,
+        "Participation_Coefficient": 0.594
+      },
+      "魚乾": {
+        "Within_module_Degree": 1.7903,
+        "Participation_Coefficient": 0.7471
+      },
+      "辣媽Shania": {
+        "Within_module_Degree": -1.4156,
+        "Participation_Coefficient": 0.7
+      },
+      "囂搞-Shaogao": {
+        "Within_module_Degree": 0.1388,
+        "Participation_Coefficient": 0.513
+      },
+      "胡子Huz": {
+        "Within_module_Degree": 0.4302,
+        "Participation_Coefficient": 0.5226
+      },
+      "台灣吧": {
+        "Within_module_Degree": -0.1527,
+        "Participation_Coefficient": 0.497
+      },
+      "超認真少年-I'm-Serious": {
+        "Within_module_Degree": 0.2359,
+        "Participation_Coefficient": 0.7158
+      },
+      "超粒方": {
+        "Within_module_Degree": -1.027,
+        "Participation_Coefficient": 0.6272
+      },
+      "蔡阿嘎": {
+        "Within_module_Degree": 1.0131,
+        "Participation_Coefficient": 0.7752
+      },
+      "Linzin-阿哲": {
+        "Within_module_Degree": -1.4156,
+        "Participation_Coefficient": 0.375
+      },
+      "麻糬爸": {
+        "Within_module_Degree": -0.5412,
+        "Participation_Coefficient": 0.1107
+      },
+      "Gary蓋瑞": {
+        "Within_module_Degree": -1.3184,
+        "Participation_Coefficient": 0.5938
+      },
+      "滴妹": {
+        "Within_module_Degree": 1.7903,
+        "Participation_Coefficient": 0.7631
+      },
+      "How-Fun-如何爽": {
+        "Within_module_Degree": 1.596,
+        "Participation_Coefficient": 0.7192
+      },
+      "電瀨少女-女孩的科技日常": {
+        "Within_module_Degree": -0.5412,
+        "Participation_Coefficient": 0.6701
+      },
+      "星期天": {
+        "Within_module_Degree": 0.5274,
+        "Participation_Coefficient": 0.6168
+      },
+      "HOOK": {
+        "Within_module_Degree": 0.916,
+        "Participation_Coefficient": 0.7401
+      },
+      "艾爾文": {
+        "Within_module_Degree": -1.3184,
+        "Participation_Coefficient": 0.5
+      },
+      "我得了一種吃菜就會死的病-微疼": {
+        "Within_module_Degree": 0.7217,
+        "Participation_Coefficient": 0.4922
+      },
+      "PanSci-泛科學": {
+        "Within_module_Degree": 0.0416,
+        "Participation_Coefficient": 0.4668
+      },
+      "阿滴英文": {
+        "Within_module_Degree": 2.8589,
+        "Participation_Coefficient": 0.7575
+      },
+      "木曜4超玩": {
+        "Within_module_Degree": -0.0555,
+        "Participation_Coefficient": 0.6663
+      },
+      "黃阿瑪的後宮生活": {
+        "Within_module_Degree": 0.0416,
+        "Participation_Coefficient": 0.7071
+      },
+      "小尾巴": {
+        "Within_module_Degree": 0.2359,
+        "Participation_Coefficient": 0.5672
+      },
+      "HahaTai-哈哈台": {
+        "Within_module_Degree": 0.1388,
+        "Participation_Coefficient": 0.7249
+      },
+      "大蛇丸": {
+        "Within_module_Degree": 1.2074,
+        "Participation_Coefficient": 0.7254
+      },
+      "阿啾繪圖同萌": {
+        "Within_module_Degree": -0.5412,
+        "Participation_Coefficient": 0.3667
+      },
+      "廉傑克曼": {
+        "Within_module_Degree": 1.4988,
+        "Participation_Coefficient": 0.7519
+      },
+      "J-Bao賤葆": {
+        "Within_module_Degree": 0.8188,
+        "Participation_Coefficient": 0.6813
+      },
+      "鹿人": {
+        "Within_module_Degree": 0.6245,
+        "Participation_Coefficient": 0.4955
+      },
+      "豆漿--Soybean-Milk": {
+        "Within_module_Degree": -0.8327,
+        "Participation_Coefficient": 0.3203
+      },
+      "柴犬Nana和阿楞的一天": {
+        "Within_module_Degree": -1.2213,
+        "Participation_Coefficient": 0.64
+      },
+      "傲嬌爸的養貓日常": {
+        "Within_module_Degree": -1.2213,
+        "Participation_Coefficient": 0.5139
+      },
+      "尤汐伯夷": {
+        "Within_module_Degree": -1.2213,
+        "Participation_Coefficient": 0.6116
+      },
+      "喪屍老爸": {
+        "Within_module_Degree": -0.4441,
+        "Participation_Coefficient": 0.5995
+      },
+      "貓貓蟲-咖波": {
+        "Within_module_Degree": 0.3331,
+        "Participation_Coefficient": 0.2688
+      },
+      "安啾咪": {
+        "Within_module_Degree": 0.4302,
+        "Participation_Coefficient": 0.7498
+      },
+      "啾啾妹-by-LIIN": {
+        "Within_module_Degree": 0.0416,
+        "Participation_Coefficient": 0.3114
+      },
+      "泱泱LYNN": {
+        "Within_module_Degree": -0.347,
+        "Participation_Coefficient": 0.6947
+      },
+      "豹子腿方昶詠": {
+        "Within_module_Degree": 0.4583,
+        "Participation_Coefficient": 0.7215
+      },
+      "肉比頭Zoebitalk": {
+        "Within_module_Degree": 1.8889,
+        "Participation_Coefficient": 0.6958
+      },
+      "融融歷險記-Ben’s-Adventure": {
+        "Within_module_Degree": 0.0495,
+        "Participation_Coefficient": 0.6032
+      },
+      "Campfire營火部落": {
+        "Within_module_Degree": -0.3592,
+        "Participation_Coefficient": 0.7188
+      },
+      "莊政威-Cliff-Chuang": {
+        "Within_module_Degree": -1.3811,
+        "Participation_Coefficient": 0.625
+      },
+      "3cTim哥生活的日常": {
+        "Within_module_Degree": -0.1548,
+        "Participation_Coefficient": 0.7254
+      },
+      "嘎嫂二伯": {
+        "Within_module_Degree": 0.6627,
+        "Participation_Coefficient": 0.7772
+      },
+      "千千進食中": {
+        "Within_module_Degree": 2.2977,
+        "Participation_Coefficient": 0.771
+      },
+      "Joeman": {
+        "Within_module_Degree": 2.2977,
+        "Participation_Coefficient": 0.7792
+      },
+      "莫彩曦Hailey": {
+        "Within_module_Degree": -0.3592,
+        "Participation_Coefficient": 0.7561
+      },
+      "蔡桃貴": {
+        "Within_module_Degree": -0.1548,
+        "Participation_Coefficient": 0.7467
+      },
+      "小象愛出門": {
+        "Within_module_Degree": -0.3592,
+        "Participation_Coefficient": 0.7036
+      },
+      "羅小白": {
+        "Within_module_Degree": -0.768,
+        "Participation_Coefficient": 0.6633
+      },
+      "LoganDBeck-小貝": {
+        "Within_module_Degree": -0.9723,
+        "Participation_Coefficient": 0.6797
+      },
+      "Yun-Chou": {
+        "Within_module_Degree": 1.4802,
+        "Participation_Coefficient": 0.6706
+      },
+      "找蔬食-Traveggo": {
+        "Within_module_Degree": 0.0495,
+        "Participation_Coefficient": 0.6173
+      },
+      "老王愛說笑": {
+        "Within_module_Degree": -1.3811,
+        "Participation_Coefficient": 0.0
+      },
+      "可可酒精": {
+        "Within_module_Degree": -0.5636,
+        "Participation_Coefficient": 0.7832
+      },
+      "MaoMaoTV": {
+        "Within_module_Degree": -0.3592,
+        "Participation_Coefficient": 0.7051
+      },
+      "我是老爸-我不要當爸!": {
+        "Within_module_Degree": 0.867,
+        "Participation_Coefficient": 0.7117
+      },
+      "Men's-Game-玩物誌": {
+        "Within_module_Degree": 0.0495,
+        "Participation_Coefficient": 0.7353
+      },
+      "王宏哲教養、育兒寶典": {
+        "Within_module_Degree": -1.3811,
+        "Participation_Coefficient": 0.0
+      },
+      "英雄日常Heroisme": {
+        "Within_module_Degree": -0.9723,
+        "Participation_Coefficient": 0.602
+      },
+      "Meg-今天穿什麼": {
+        "Within_module_Degree": 0.0495,
+        "Participation_Coefficient": 0.7305
+      },
+      "Mom-&-Dad": {
+        "Within_module_Degree": 0.867,
+        "Participation_Coefficient": 0.6994
+      },
+      "這群人-尼克": {
+        "Within_module_Degree": 0.2539,
+        "Participation_Coefficient": 0.7647
+      },
+      "Ian&Eric": {
+        "Within_module_Degree": 0.4583,
+        "Participation_Coefficient": 0.7722
+      },
+      "日本藥妝失心瘋": {
+        "Within_module_Degree": -1.1767,
+        "Participation_Coefficient": 0.64
+      },
+      "那對夫妻": {
+        "Within_module_Degree": -0.3592,
+        "Participation_Coefficient": 0.7543
+      },
+      "波蘭女孩x台灣男孩-在家環遊世界": {
+        "Within_module_Degree": -1.3811,
+        "Participation_Coefficient": 0.4444
+      },
+      "Bobo-TV": {
+        "Within_module_Degree": 0.0495,
+        "Participation_Coefficient": 0.7626
+      },
+      "阿淇博士-Dr.Achi": {
+        "Within_module_Degree": -0.768,
+        "Participation_Coefficient": 0.5694
+      },
+      "彼得爸與蘇珊媽": {
+        "Within_module_Degree": 1.0714,
+        "Participation_Coefficient": 0.7174
+      },
+      "閃電狼Flash-Wolves": {
+        "Within_module_Degree": -1.322,
+        "Participation_Coefficient": 0.0
+      },
+      "Six-Wang": {
+        "Within_module_Degree": 1.4521,
+        "Participation_Coefficient": 0.6298
+      },
+      "SMG-Sirenia海牛": {
+        "Within_module_Degree": -0.7672,
+        "Participation_Coefficient": 0.585
+      },
+      "黃帝筱清Virus": {
+        "Within_module_Degree": -1.137,
+        "Participation_Coefficient": 0.595
+      },
+      "Lobo-蘿蔔": {
+        "Within_module_Degree": -1.5069,
+        "Participation_Coefficient": 0.0
+      },
+      "丁特-Dinter": {
+        "Within_module_Degree": -0.2123,
+        "Participation_Coefficient": 0.7257
+      },
+      "依梨": {
+        "Within_module_Degree": -1.137,
+        "Participation_Coefficient": 0.5124
+      },
+      "小熊-Yuniko": {
+        "Within_module_Degree": 0.3425,
+        "Participation_Coefficient": 0.575
+      },
+      "我是阿樂-林妤臻": {
+        "Within_module_Degree": 1.822,
+        "Participation_Coefficient": 0.7555
+      },
+      "現在宅知道": {
+        "Within_module_Degree": -0.0274,
+        "Participation_Coefficient": 0.4911
+      },
+      "蕭志瑋": {
+        "Within_module_Degree": -0.5822,
+        "Participation_Coefficient": 0.7618
+      },
+      "紫玥桃": {
+        "Within_module_Degree": -0.9521,
+        "Participation_Coefficient": 0.4688
+      },
+      "小葵-XiaoKui": {
+        "Within_module_Degree": 1.6371,
+        "Participation_Coefficient": 0.6829
+      },
+      "肉肉Neneko": {
+        "Within_module_Degree": -1.6919,
+        "Participation_Coefficient": 0.0
+      },
+      "蔡哥": {
+        "Within_module_Degree": 0.8973,
+        "Participation_Coefficient": 0.7601
+      },
+      "泥泥汝niniru": {
+        "Within_module_Degree": 0.7124,
+        "Participation_Coefficient": 0.7066
+      },
+      "瑀熙-Yuci": {
+        "Within_module_Degree": 0.1575,
+        "Participation_Coefficient": 0.7478
+      },
+      "阿慈車庫-Dream-garage": {
+        "Within_module_Degree": -1.137,
+        "Participation_Coefficient": 0.7022
+      },
+      "咪妃Julia": {
+        "Within_module_Degree": 0.5274,
+        "Participation_Coefficient": 0.7498
+      },
+      "鐵牛-Ironbull": {
+        "Within_module_Degree": 1.2672,
+        "Participation_Coefficient": 0.7586
+      },
+      "貝莉莓": {
+        "Within_module_Degree": 0.7124,
+        "Participation_Coefficient": 0.6522
+      },
+      "含羞草日記": {
+        "Within_module_Degree": 0.5274,
+        "Participation_Coefficient": 0.7689
+      },
+      "Sandy-珊迪": {
+        "Within_module_Degree": 1.0822,
+        "Participation_Coefficient": 0.7357
+      },
+      "MR.JOE-HOBBY.tv": {
+        "Within_module_Degree": -0.5822,
+        "Participation_Coefficient": 0.6875
+      },
+      "恩熙俊-aka-MC-Jeng": {
+        "Within_module_Degree": -0.0274,
+        "Participation_Coefficient": 0.7627
+      },
+      "魯蛋的頻道": {
+        "Within_module_Degree": -0.5822,
+        "Participation_Coefficient": 0.4983
+      },
+      "廚佛瑞德Fred": {
+        "Within_module_Degree": 0.5274,
+        "Participation_Coefficient": 0.7562
+      },
+      "處女座媽媽的瑣碎日常": {
+        "Within_module_Degree": -0.1912,
+        "Participation_Coefficient": 0.6942
+      },
+      "希露弟弟啃雞腿": {
+        "Within_module_Degree": 0.6281,
+        "Participation_Coefficient": 0.7639
+      },
+      "邱沁宜": {
+        "Within_module_Degree": -1.5565,
+        "Participation_Coefficient": 0.5
+      },
+      "IFBB-Pro-Lin-Ching-Chieh-林敬傑": {
+        "Within_module_Degree": -0.1912,
+        "Participation_Coefficient": 0.7556
+      },
+      "那個女生-Kiki": {
+        "Within_module_Degree": 0.6281,
+        "Participation_Coefficient": 0.7823
+      },
+      "白癡公主": {
+        "Within_module_Degree": 1.7204,
+        "Participation_Coefficient": 0.7514
+      },
+      "台灣妞韓國媳": {
+        "Within_module_Degree": -1.2835,
+        "Participation_Coefficient": 0.7528
+      },
+      "上發條俱樂部": {
+        "Within_module_Degree": 0.355,
+        "Participation_Coefficient": 0.6656
+      },
+      "Jason-Chen-陳以桐": {
+        "Within_module_Degree": -1.2835,
+        "Participation_Coefficient": 0.48
+      },
+      "PEETA葛格": {
+        "Within_module_Degree": 0.6281,
+        "Participation_Coefficient": 0.7599
+      },
+      "飽妮": {
+        "Within_module_Degree": 0.6281,
+        "Participation_Coefficient": 0.7847
+      },
+      "DE-JuN": {
+        "Within_module_Degree": -1.5565,
+        "Participation_Coefficient": 0.5
+      },
+      "Coffee-Time": {
+        "Within_module_Degree": -1.2835,
+        "Participation_Coefficient": 0.58
+      },
+      "Evelyn-Chen-理科太太": {
+        "Within_module_Degree": 0.355,
+        "Participation_Coefficient": 0.7474
+      },
+      "連環泡有芒果": {
+        "Within_module_Degree": -0.7373,
+        "Participation_Coefficient": 0.2449
+      },
+      "黃大謙": {
+        "Within_module_Degree": 1.4473,
+        "Participation_Coefficient": 0.7522
+      },
+      "愛里": {
+        "Within_module_Degree": 1.4473,
+        "Participation_Coefficient": 0.7786
+      },
+      "吃貨豪豪": {
+        "Within_module_Degree": -0.4642,
+        "Participation_Coefficient": 0.7681
+      },
+      "兔女狼": {
+        "Within_module_Degree": 0.0819,
+        "Participation_Coefficient": 0.6436
+      },
+      "欸你這週要幹嘛": {
+        "Within_module_Degree": 0.6281,
+        "Participation_Coefficient": 0.7779
+      },
+      "雨揚樂活家族": {
+        "Within_module_Degree": 0.0,
+        "Participation_Coefficient": 0.0
+      },
+      "星光奈奈": {
+        "Within_module_Degree": 0.0,
+        "Participation_Coefficient": 0.0
+      },
+      "Wecook123-料理123": {
+        "Within_module_Degree": 0.0,
+        "Participation_Coefficient": 0.0
+      },
+      "史丹利視角的體育世界": {
+        "Within_module_Degree": 0.0,
+        "Participation_Coefficient": 0.0
+      },
+      "胡采蘋-Emmy-Hu": {
+        "Within_module_Degree": 0.0,
+        "Participation_Coefficient": 0.0
+      },
+      "維思維": {
+        "Within_module_Degree": 0.0,
+        "Participation_Coefficient": 0.0
+      },
+      "老王-oldwang": {
+        "Within_module_Degree": 0.0,
+        "Participation_Coefficient": 0.0
+      }
+    },
+    "params": {
+      "resolution": 1.0
+    }
+  },
+  "Greedy": {
+    "modularity": 0.16174529720338132,
+    "Cluster_Density": {
+      "Group_0": 0.16134453781512606,
+      "Group_1": 0.2189873417721519,
+      "Group_2": 0.18386243386243387
+    },
+    "Inter_cluster_Edge_Density": {
+      "Group_0": {
+        "Group_1": 0.08514705882352941,
+        "Group_2": 0.07436974789915966
+      },
+      "Group_1": {
+        "Group_0": 0.08676470588235294,
+        "Group_2": 0.08571428571428572
+      },
+      "Group_2": {
+        "Group_0": 0.10714285714285714,
+        "Group_1": 0.11830357142857142
+      }
+    },
+    "membership": [
+      [
+        "江老師",
+        "小A辣",
+        "希露弟弟啃雞腿",
+        "三原慧悟-Sanyuan_JAPAN",
+        "林萱-Shiuan",
+        "卡特-Kart",
+        "虎麗笑嗨嗨",
+        "元-元",
+        "紫玥桃",
+        "痘疤醫生---莊盈彥醫師",
+        "籃靖玟",
+        "上發條俱樂部",
+        "那那大師",
+        "黃小米-Mii",
+        "有璟妍精요찡옌찡",
+        "Jason-Chen-陳以桐",
+        "村子裡的凱莉哥",
+        "瑀熙-Yuci",
+        "DE-JuN",
+        "辣媽Shania",
+        "77老大",
+        "LoganDBeck-小貝",
+        "Patti-Huang",
+        "小凱老師",
+        "許允樂的老兵魂",
+        "Andy老師",
+        "強運少女日本日記RU-in-Japan/",
+        "阿慈車庫-Dream-garage",
+        "找蔬食-Traveggo",
+        "阿翰po影片",
+        "Sandy-&-Mandy",
+        "白癡公主",
+        "林淑芬2.0",
+        "紀卜心-Kimi",
+        "Coffee-Time",
+        "Meg-今天穿什麼",
+        "琳妲-林羿禎",
+        "柴犬Nana和阿楞的一天",
+        "傲嬌爸的養貓日常",
+        "GINA-HELLO!",
+        "日本藥妝失心瘋",
+        "Evelyn-Chen-理科太太",
+        "百變沛莉-Peri",
+        "崔咪Tramy",
+        "關韶文",
+        "含羞草日記",
+        "連環泡有芒果",
+        "林進-飛醺卑鄙-fashion-baby",
+        "魔術Channel---Davio",
+        "邱沁宜",
+        "Charlene-Liu-查理",
+        "融融歷險記-Ben’s-Adventure",
+        "大H-陳建昕",
+        "Cindy-H",
+        "千千進食中",
+        "愛莉莎莎-Alisasa",
+        "一隻阿圓",
+        "BlaireChen-左撇子",
+        "Goris-Sky",
+        "見習網美小吳",
+        "Aries艾瑞絲",
+        "Yun-Chou",
+        "羚小鹿",
+        "Emma艾瑪",
+        "周小葳",
+        "陳彥婷",
+        "Peter-Su",
+        "崔&雪莉&Jon",
+        "處女座媽媽的瑣碎日常",
+        "鬧著玩娛樂",
+        "黃大謙",
+        "可可酒精",
+        "MaoMaoTV",
+        "Candy-孟潔",
+        "Natalie吳斐莉",
+        "肉肉Neneko",
+        "Sunnie-陸筱晴",
+        "KEOKI-BLACK布萊克薛薛",
+        "PEETA葛格",
+        "Ines-Wang",
+        "這群人-董仔",
+        "蘿潔塔的廚房",
+        "黃山料",
+        "Ian&Eric",
+        "丹妮婊姐"
+      ],
+      [
+        "健人蓋伊",
+        "Ru's-Piano-Ru味春捲",
+        "志祺七七",
+        "我是阿樂-林妤臻",
+        "鵝鵝就是鵝鵝",
+        "小熊-Yuniko",
+        "人生肥宅x尊",
+        "鼻妹的廢話亂畫",
+        "Lilyflute長笛姐姐",
+        "蛋事超有事EggThings",
+        "好味小姐",
+        "魚乾",
+        "胡子Huz",
+        "SMG-Sirenia海牛",
+        "超認真少年-I'm-Serious",
+        "蔡阿嘎",
+        "Gary蓋瑞",
+        "黃帝筱清Virus",
+        "滴妹",
+        "電瀨少女-女孩的科技日常",
+        "How-Fun-如何爽",
+        "星期天",
+        "依梨",
+        "艾爾文",
+        "阿滴英文",
+        "木曜4超玩",
+        "大蛇丸",
+        "阿啾繪圖同萌",
+        "鹿人",
+        "豆漿--Soybean-Milk",
+        "英雄日常Heroisme",
+        "尤汐伯夷",
+        "咪妃Julia",
+        "那些電影教我的事",
+        "安啾咪",
+        "MR.JOE-HOBBY.tv",
+        "cheap-鄭才暐",
+        "Six-Wang",
+        "這群人TGOP",
+        "黃氏兄弟",
+        "Onion-man-洋蔥先生與阿文",
+        "IFBB-Pro-Lin-Ching-Chieh-林敬傑",
+        "蕭志瑋",
+        "三個麻瓜",
+        "小葵-XiaoKui",
+        "牛排",
+        "莊政威-Cliff-Chuang",
+        "蔡哥",
+        "人類超有病-Baxuan",
+        "飽妮",
+        "囂搞-Shaogao",
+        "台灣吧",
+        "貝莉莓",
+        "Sandy-珊迪",
+        "超粒方",
+        "廚佛瑞德Fred",
+        "Linzin-阿哲",
+        "麻糬爸",
+        "閃電狼Flash-Wolves",
+        "Lobo-蘿蔔",
+        "HOOK",
+        "丁特-Dinter",
+        "我得了一種吃菜就會死的病-微疼",
+        "現在宅知道",
+        "PanSci-泛科學",
+        "黃阿瑪的後宮生活",
+        "HahaTai-哈哈台",
+        "小尾巴",
+        "泥泥汝niniru",
+        "廉傑克曼",
+        "J-Bao賤葆",
+        "這群人-尼克",
+        "喪屍老爸",
+        "貓貓蟲-咖波",
+        "鐵牛-Ironbull",
+        "High咖-邱志恒",
+        "啾啾妹-by-LIIN",
+        "恩熙俊-aka-MC-Jeng",
+        "魯蛋的頻道",
+        "泱泱LYNN"
+      ],
+      [
+        "豹子腿方昶詠",
+        "厭世甜點店",
+        "老王愛說笑",
+        "肉比頭Zoebitalk",
+        "那個女生-Kiki",
+        "台灣妞韓國媳",
+        "Campfire營火部落",
+        "我是老爸-我不要當爸!",
+        "3cTim哥生活的日常",
+        "Men's-Game-玩物誌",
+        "嘎嫂二伯",
+        "Ciao!-Kitchen",
+        "Joeman",
+        "王宏哲教養、育兒寶典",
+        "阿淇博士-Dr.Achi",
+        "Mom-&-Dad",
+        "莫彩曦Hailey",
+        "蔡桃貴",
+        "小象愛出門",
+        "羅小白",
+        "那對夫妻",
+        "波蘭女孩x台灣男孩-在家環遊世界",
+        "愛里",
+        "Bobo-TV",
+        "吃貨豪豪",
+        "兔女狼",
+        "欸你這週要幹嘛",
+        "彼得爸與蘇珊媽"
+      ]
+    ],
+    "node_metrics": {
+      "江老師": {
+        "Within_module_Degree": 0.2009,
+        "Participation_Coefficient": 0.5081
+      },
+      "小A辣": {
+        "Within_module_Degree": -0.3165,
+        "Participation_Coefficient": 0.4681
+      },
+      "希露弟弟啃雞腿": {
+        "Within_module_Degree": 0.632,
+        "Participation_Coefficient": 0.56
+      },
+      "三原慧悟-Sanyuan_JAPAN": {
+        "Within_module_Degree": -0.2303,
+        "Participation_Coefficient": 0.5713
+      },
+      "林萱-Shiuan": {
+        "Within_module_Degree": 0.7182,
+        "Participation_Coefficient": 0.5428
+      },
+      "卡特-Kart": {
+        "Within_module_Degree": 1.1493,
+        "Participation_Coefficient": 0.4794
+      },
+      "虎麗笑嗨嗨": {
+        "Within_module_Degree": -1.3512,
+        "Participation_Coefficient": 0.0
+      },
+      "元-元": {
+        "Within_module_Degree": 0.4595,
+        "Participation_Coefficient": 0.3438
+      },
+      "紫玥桃": {
+        "Within_module_Degree": -1.0925,
+        "Participation_Coefficient": 0.4688
+      },
+      "痘疤醫生---莊盈彥醫師": {
+        "Within_module_Degree": -1.0063,
+        "Participation_Coefficient": 0.2188
+      },
+      "籃靖玟": {
+        "Within_module_Degree": -0.3165,
+        "Participation_Coefficient": 0.4986
+      },
+      "上發條俱樂部": {
+        "Within_module_Degree": -0.6614,
+        "Participation_Coefficient": 0.5504
+      },
+      "那那大師": {
+        "Within_module_Degree": 0.632,
+        "Participation_Coefficient": 0.5692
+      },
+      "黃小米-Mii": {
+        "Within_module_Degree": 0.7182,
+        "Participation_Coefficient": 0.0907
+      },
+      "有璟妍精요찡옌찡": {
+        "Within_module_Degree": -0.9201,
+        "Participation_Coefficient": 0.4567
+      },
+      "Jason-Chen-陳以桐": {
+        "Within_module_Degree": -1.0925,
+        "Participation_Coefficient": 0.0
+      },
+      "村子裡的凱莉哥": {
+        "Within_module_Degree": -0.9201,
+        "Participation_Coefficient": 0.4298
+      },
+      "瑀熙-Yuci": {
+        "Within_module_Degree": 0.3733,
+        "Participation_Coefficient": 0.6107
+      },
+      "DE-JuN": {
+        "Within_module_Degree": -1.4374,
+        "Participation_Coefficient": 0.5
+      },
+      "辣媽Shania": {
+        "Within_module_Degree": -1.0063,
+        "Participation_Coefficient": 0.56
+      },
+      "77老大": {
+        "Within_module_Degree": 0.9769,
+        "Participation_Coefficient": 0.5232
+      },
+      "LoganDBeck-小貝": {
+        "Within_module_Degree": -0.9201,
+        "Participation_Coefficient": 0.6016
+      },
+      "Patti-Huang": {
+        "Within_module_Degree": -0.4889,
+        "Participation_Coefficient": 0.5397
+      },
+      "小凱老師": {
+        "Within_module_Degree": -0.3165,
+        "Participation_Coefficient": 0.0
+      },
+      "許允樂的老兵魂": {
+        "Within_module_Degree": 0.8044,
+        "Participation_Coefficient": 0.4568
+      },
+      "Andy老師": {
+        "Within_module_Degree": 0.8044,
+        "Participation_Coefficient": 0.602
+      },
+      "強運少女日本日記RU-in-Japan/": {
+        "Within_module_Degree": -0.0578,
+        "Participation_Coefficient": 0.4434
+      },
+      "阿慈車庫-Dream-garage": {
+        "Within_module_Degree": -1.0925,
+        "Participation_Coefficient": 0.6044
+      },
+      "找蔬食-Traveggo": {
+        "Within_module_Degree": -0.6614,
+        "Participation_Coefficient": 0.524
+      },
+      "阿翰po影片": {
+        "Within_module_Degree": 2.4427,
+        "Participation_Coefficient": 0.5701
+      },
+      "Sandy-&-Mandy": {
+        "Within_module_Degree": -1.0925,
+        "Participation_Coefficient": 0.4444
+      },
+      "白癡公主": {
+        "Within_module_Degree": 1.8391,
+        "Participation_Coefficient": 0.5795
+      },
+      "林淑芬2.0": {
+        "Within_module_Degree": -0.5752,
+        "Participation_Coefficient": 0.482
+      },
+      "紀卜心-Kimi": {
+        "Within_module_Degree": 1.2356,
+        "Participation_Coefficient": 0.4193
+      },
+      "Coffee-Time": {
+        "Within_module_Degree": -1.265,
+        "Participation_Coefficient": 0.58
+      },
+      "Meg-今天穿什麼": {
+        "Within_module_Degree": 0.1146,
+        "Participation_Coefficient": 0.5062
+      },
+      "琳妲-林羿禎": {
+        "Within_module_Degree": 1.5805,
+        "Participation_Coefficient": 0.5942
+      },
+      "柴犬Nana和阿楞的一天": {
+        "Within_module_Degree": -1.1787,
+        "Participation_Coefficient": 0.58
+      },
+      "傲嬌爸的養貓日常": {
+        "Within_module_Degree": -1.1787,
+        "Participation_Coefficient": 0.4444
+      },
+      "GINA-HELLO!": {
+        "Within_module_Degree": 0.7182,
+        "Participation_Coefficient": 0.5757
+      },
+      "日本藥妝失心瘋": {
+        "Within_module_Degree": -1.0925,
+        "Participation_Coefficient": 0.0
+      },
+      "Evelyn-Chen-理科太太": {
+        "Within_module_Degree": 0.2871,
+        "Participation_Coefficient": 0.6066
+      },
+      "百變沛莉-Peri": {
+        "Within_module_Degree": -0.4889,
+        "Participation_Coefficient": 0.2449
+      },
+      "崔咪Tramy": {
+        "Within_module_Degree": 0.9769,
+        "Participation_Coefficient": 0.1799
+      },
+      "關韶文": {
+        "Within_module_Degree": 1.0631,
+        "Participation_Coefficient": 0.378
+      },
+      "含羞草日記": {
+        "Within_module_Degree": 0.4595,
+        "Participation_Coefficient": 0.6165
+      },
+      "連環泡有芒果": {
+        "Within_module_Degree": -1.1787,
+        "Participation_Coefficient": 0.2449
+      },
+      "林進-飛醺卑鄙-fashion-baby": {
+        "Within_module_Degree": 1.7529,
+        "Participation_Coefficient": 0.4748
+      },
+      "魔術Channel---Davio": {
+        "Within_module_Degree": -0.9201,
+        "Participation_Coefficient": 0.4444
+      },
+      "邱沁宜": {
+        "Within_module_Degree": -1.3512,
+        "Participation_Coefficient": 0.0
+      },
+      "Charlene-Liu-查理": {
+        "Within_module_Degree": 0.3733,
+        "Participation_Coefficient": 0.4024
+      },
+      "融融歷險記-Ben’s-Adventure": {
+        "Within_module_Degree": -0.6614,
+        "Participation_Coefficient": 0.39
+      },
+      "大H-陳建昕": {
+        "Within_module_Degree": -0.4889,
+        "Participation_Coefficient": 0.5978
+      },
+      "Cindy-H": {
+        "Within_module_Degree": -0.5752,
+        "Participation_Coefficient": 0.255
+      },
+      "千千進食中": {
+        "Within_module_Degree": 1.9254,
+        "Participation_Coefficient": 0.6273
+      },
+      "愛莉莎莎-Alisasa": {
+        "Within_module_Degree": 2.0978,
+        "Participation_Coefficient": 0.5903
+      },
+      "一隻阿圓": {
+        "Within_module_Degree": 1.8391,
+        "Participation_Coefficient": 0.598
+      },
+      "BlaireChen-左撇子": {
+        "Within_module_Degree": 0.632,
+        "Participation_Coefficient": 0.4761
+      },
+      "Goris-Sky": {
+        "Within_module_Degree": -0.9201,
+        "Participation_Coefficient": 0.18
+      },
+      "見習網美小吳": {
+        "Within_module_Degree": 1.9254,
+        "Participation_Coefficient": 0.54
+      },
+      "Aries艾瑞絲": {
+        "Within_module_Degree": 0.4595,
+        "Participation_Coefficient": 0.5834
+      },
+      "Yun-Chou": {
+        "Within_module_Degree": 0.632,
+        "Participation_Coefficient": 0.571
+      },
+      "羚小鹿": {
+        "Within_module_Degree": -0.7476,
+        "Participation_Coefficient": 0.3678
+      },
+      "Emma艾瑪": {
+        "Within_module_Degree": -0.7476,
+        "Participation_Coefficient": 0.3457
+      },
+      "周小葳": {
+        "Within_module_Degree": 0.1146,
+        "Participation_Coefficient": 0.4067
+      },
+      "陳彥婷": {
+        "Within_module_Degree": 1.1493,
+        "Participation_Coefficient": 0.565
+      },
+      "Peter-Su": {
+        "Within_module_Degree": -0.144,
+        "Participation_Coefficient": 0.0799
+      },
+      "崔&雪莉&Jon": {
+        "Within_module_Degree": -0.6614,
+        "Participation_Coefficient": 0.56
+      },
+      "處女座媽媽的瑣碎日常": {
+        "Within_module_Degree": 0.0284,
+        "Participation_Coefficient": 0.562
+      },
+      "鬧著玩娛樂": {
+        "Within_module_Degree": -0.9201,
+        "Participation_Coefficient": 0.497
+      },
+      "黃大謙": {
+        "Within_module_Degree": 0.8907,
+        "Participation_Coefficient": 0.605
+      },
+      "可可酒精": {
+        "Within_module_Degree": -0.5752,
+        "Participation_Coefficient": 0.6097
+      },
+      "MaoMaoTV": {
+        "Within_module_Degree": -0.3165,
+        "Participation_Coefficient": 0.4499
+      },
+      "Candy-孟潔": {
+        "Within_module_Degree": 0.1146,
+        "Participation_Coefficient": 0.3951
+      },
+      "Natalie吳斐莉": {
+        "Within_module_Degree": 1.0631,
+        "Participation_Coefficient": 0.3299
+      },
+      "肉肉Neneko": {
+        "Within_module_Degree": -1.4374,
+        "Participation_Coefficient": 0.0
+      },
+      "Sunnie-陸筱晴": {
+        "Within_module_Degree": -0.0578,
+        "Participation_Coefficient": 0.4204
+      },
+      "KEOKI-BLACK布萊克薛薛": {
+        "Within_module_Degree": -0.4889,
+        "Participation_Coefficient": 0.5536
+      },
+      "PEETA葛格": {
+        "Within_module_Degree": 0.5458,
+        "Participation_Coefficient": 0.604
+      },
+      "Ines-Wang": {
+        "Within_module_Degree": -0.9201,
+        "Participation_Coefficient": 0.0
+      },
+      "這群人-董仔": {
+        "Within_module_Degree": 1.6667,
+        "Participation_Coefficient": 0.5888
+      },
+      "蘿潔塔的廚房": {
+        "Within_module_Degree": -1.4374,
+        "Participation_Coefficient": 0.0
+      },
+      "黃山料": {
+        "Within_module_Degree": -1.265,
+        "Participation_Coefficient": 0.375
+      },
+      "Ian&Eric": {
+        "Within_module_Degree": 0.7182,
+        "Participation_Coefficient": 0.6278
+      },
+      "丹妮婊姐": {
+        "Within_module_Degree": 0.4595,
+        "Participation_Coefficient": 0.517
+      },
+      "健人蓋伊": {
+        "Within_module_Degree": -0.6222,
+        "Participation_Coefficient": 0.5884
+      },
+      "Ru's-Piano-Ru味春捲": {
+        "Within_module_Degree": 0.1737,
+        "Participation_Coefficient": 0.3398
+      },
+      "志祺七七": {
+        "Within_module_Degree": 0.8248,
+        "Participation_Coefficient": 0.542
+      },
+      "我是阿樂-林妤臻": {
+        "Within_module_Degree": 1.4037,
+        "Participation_Coefficient": 0.5489
+      },
+      "鵝鵝就是鵝鵝": {
+        "Within_module_Degree": -1.3458,
+        "Participation_Coefficient": 0.0
+      },
+      "小熊-Yuniko": {
+        "Within_module_Degree": -0.5499,
+        "Participation_Coefficient": 0.405
+      },
+      "人生肥宅x尊": {
+        "Within_module_Degree": -0.8393,
+        "Participation_Coefficient": 0.2037
+      },
+      "鼻妹的廢話亂畫": {
+        "Within_module_Degree": -0.3328,
+        "Participation_Coefficient": 0.3771
+      },
+      "Lilyflute長笛姐姐": {
+        "Within_module_Degree": -1.4905,
+        "Participation_Coefficient": 0.32
+      },
+      "蛋事超有事EggThings": {
+        "Within_module_Degree": -1.0564,
+        "Participation_Coefficient": 0.0
+      },
+      "好味小姐": {
+        "Within_module_Degree": -0.3328,
+        "Participation_Coefficient": 0.5816
+      },
+      "魚乾": {
+        "Within_module_Degree": 1.9102,
+        "Participation_Coefficient": 0.5762
+      },
+      "胡子Huz": {
+        "Within_module_Degree": 0.3907,
+        "Participation_Coefficient": 0.3211
+      },
+      "SMG-Sirenia海牛": {
+        "Within_module_Degree": -0.8393,
+        "Participation_Coefficient": 0.18
+      },
+      "超認真少年-I'm-Serious": {
+        "Within_module_Degree": 0.1013,
+        "Participation_Coefficient": 0.6172
+      },
+      "蔡阿嘎": {
+        "Within_module_Degree": 1.4037,
+        "Participation_Coefficient": 0.613
+      },
+      "Gary蓋瑞": {
+        "Within_module_Degree": -1.2011,
+        "Participation_Coefficient": 0.2188
+      },
+      "黃帝筱清Virus": {
+        "Within_module_Degree": -1.2734,
+        "Participation_Coefficient": 0.4959
+      },
+      "滴妹": {
+        "Within_module_Degree": 1.7655,
+        "Participation_Coefficient": 0.6021
+      },
+      "電瀨少女-女孩的科技日常": {
+        "Within_module_Degree": -0.6222,
+        "Participation_Coefficient": 0.5161
+      },
+      "How-Fun-如何爽": {
+        "Within_module_Degree": 1.7655,
+        "Participation_Coefficient": 0.5399
+      },
+      "星期天": {
+        "Within_module_Degree": 0.4631,
+        "Participation_Coefficient": 0.4469
+      },
+      "依梨": {
+        "Within_module_Degree": -1.3458,
+        "Participation_Coefficient": 0.4959
+      },
+      "艾爾文": {
+        "Within_module_Degree": -1.3458,
+        "Participation_Coefficient": 0.4444
+      },
+      "阿滴英文": {
+        "Within_module_Degree": 2.9955,
+        "Participation_Coefficient": 0.6027
+      },
+      "木曜4超玩": {
+        "Within_module_Degree": 0.0289,
+        "Participation_Coefficient": 0.3879
+      },
+      "大蛇丸": {
+        "Within_module_Degree": 1.3313,
+        "Participation_Coefficient": 0.5404
+      },
+      "阿啾繪圖同萌": {
+        "Within_module_Degree": -0.8393,
+        "Participation_Coefficient": 0.4045
+      },
+      "鹿人": {
+        "Within_module_Degree": 0.246,
+        "Participation_Coefficient": 0.4377
+      },
+      "豆漿--Soybean-Milk": {
+        "Within_module_Degree": -1.0564,
+        "Participation_Coefficient": 0.4297
+      },
+      "英雄日常Heroisme": {
+        "Within_module_Degree": -1.2734,
+        "Participation_Coefficient": 0.4592
+      },
+      "尤汐伯夷": {
+        "Within_module_Degree": -1.0564,
+        "Participation_Coefficient": 0.2975
+      },
+      "咪妃Julia": {
+        "Within_module_Degree": 0.1737,
+        "Participation_Coefficient": 0.5169
+      },
+      "那些電影教我的事": {
+        "Within_module_Degree": -0.9117,
+        "Participation_Coefficient": 0.5744
+      },
+      "安啾咪": {
+        "Within_module_Degree": 0.6078,
+        "Participation_Coefficient": 0.547
+      },
+      "MR.JOE-HOBBY.tv": {
+        "Within_module_Degree": -0.3328,
+        "Participation_Coefficient": 0.4062
+      },
+      "cheap-鄭才暐": {
+        "Within_module_Degree": -0.4775,
+        "Participation_Coefficient": 0.4681
+      },
+      "Six-Wang": {
+        "Within_module_Degree": 0.8972,
+        "Participation_Coefficient": 0.2784
+      },
+      "這群人TGOP": {
+        "Within_module_Degree": -0.2605,
+        "Participation_Coefficient": 0.5762
+      },
+      "黃氏兄弟": {
+        "Within_module_Degree": 0.1013,
+        "Participation_Coefficient": 0.5899
+      },
+      "Onion-man-洋蔥先生與阿文": {
+        "Within_module_Degree": 2.5614,
+        "Participation_Coefficient": 0.4835
+      },
+      "IFBB-Pro-Lin-Ching-Chieh-林敬傑": {
+        "Within_module_Degree": -0.767,
+        "Participation_Coefficient": 0.58
+      },
+      "蕭志瑋": {
+        "Within_module_Degree": -0.2605,
+        "Participation_Coefficient": 0.5414
+      },
+      "三個麻瓜": {
+        "Within_module_Degree": -0.2605,
+        "Participation_Coefficient": 0.5473
+      },
+      "小葵-XiaoKui": {
+        "Within_module_Degree": 0.6078,
+        "Participation_Coefficient": 0.4614
+      },
+      "牛排": {
+        "Within_module_Degree": 0.3907,
+        "Participation_Coefficient": 0.4815
+      },
+      "莊政威-Cliff-Chuang": {
+        "Within_module_Degree": -1.4905,
+        "Participation_Coefficient": 0.375
+      },
+      "蔡哥": {
+        "Within_module_Degree": 1.7655,
+        "Participation_Coefficient": 0.5773
+      },
+      "人類超有病-Baxuan": {
+        "Within_module_Degree": 0.8972,
+        "Participation_Coefficient": 0.3682
+      },
+      "飽妮": {
+        "Within_module_Degree": 0.246,
+        "Participation_Coefficient": 0.5667
+      },
+      "囂搞-Shaogao": {
+        "Within_module_Degree": 0.1737,
+        "Participation_Coefficient": 0.1866
+      },
+      "台灣吧": {
+        "Within_module_Degree": -0.2605,
+        "Participation_Coefficient": 0.3282
+      },
+      "貝莉莓": {
+        "Within_module_Degree": 0.1013,
+        "Participation_Coefficient": 0.3797
+      },
+      "Sandy-珊迪": {
+        "Within_module_Degree": 0.3907,
+        "Participation_Coefficient": 0.5013
+      },
+      "超粒方": {
+        "Within_module_Degree": -0.8393,
+        "Participation_Coefficient": 0.2722
+      },
+      "廚佛瑞德Fred": {
+        "Within_module_Degree": 0.5354,
+        "Participation_Coefficient": 0.5635
+      },
+      "Linzin-阿哲": {
+        "Within_module_Degree": -1.3458,
+        "Participation_Coefficient": 0.0
+      },
+      "麻糬爸": {
+        "Within_module_Degree": -0.767,
+        "Participation_Coefficient": 0.1107
+      },
+      "閃電狼Flash-Wolves": {
+        "Within_module_Degree": -1.4182,
+        "Participation_Coefficient": 0.0
+      },
+      "Lobo-蘿蔔": {
+        "Within_module_Degree": -1.4905,
+        "Participation_Coefficient": 0.0
+      },
+      "HOOK": {
+        "Within_module_Degree": 0.7525,
+        "Participation_Coefficient": 0.5895
+      },
+      "丁特-Dinter": {
+        "Within_module_Degree": -0.1158,
+        "Participation_Coefficient": 0.5165
+      },
+      "我得了一種吃菜就會死的病-微疼": {
+        "Within_module_Degree": 0.9696,
+        "Participation_Coefficient": 0.1561
+      },
+      "現在宅知道": {
+        "Within_module_Degree": -0.3328,
+        "Participation_Coefficient": 0.0
+      },
+      "PanSci-泛科學": {
+        "Within_module_Degree": -0.1158,
+        "Participation_Coefficient": 0.2526
+      },
+      "黃阿瑪的後宮生活": {
+        "Within_module_Degree": -0.1881,
+        "Participation_Coefficient": 0.565
+      },
+      "HahaTai-哈哈台": {
+        "Within_module_Degree": 0.246,
+        "Participation_Coefficient": 0.6077
+      },
+      "小尾巴": {
+        "Within_module_Degree": 0.0289,
+        "Participation_Coefficient": 0.4547
+      },
+      "泥泥汝niniru": {
+        "Within_module_Degree": 0.1737,
+        "Participation_Coefficient": 0.5041
+      },
+      "廉傑克曼": {
+        "Within_module_Degree": 1.9825,
+        "Participation_Coefficient": 0.5443
+      },
+      "J-Bao賤葆": {
+        "Within_module_Degree": 0.7525,
+        "Participation_Coefficient": 0.4995
+      },
+      "這群人-尼克": {
+        "Within_module_Degree": 0.5354,
+        "Participation_Coefficient": 0.5945
+      },
+      "喪屍老爸": {
+        "Within_module_Degree": -0.6222,
+        "Participation_Coefficient": 0.5204
+      },
+      "貓貓蟲-咖波": {
+        "Within_module_Degree": -0.1158,
+        "Participation_Coefficient": 0.2663
+      },
+      "鐵牛-Ironbull": {
+        "Within_module_Degree": 1.7655,
+        "Participation_Coefficient": 0.5262
+      },
+      "High咖-邱志恒": {
+        "Within_module_Degree": -0.1881,
+        "Participation_Coefficient": 0.5512
+      },
+      "啾啾妹-by-LIIN": {
+        "Within_module_Degree": -0.2605,
+        "Participation_Coefficient": 0.2612
+      },
+      "恩熙俊-aka-MC-Jeng": {
+        "Within_module_Degree": -0.4052,
+        "Participation_Coefficient": 0.5322
+      },
+      "魯蛋的頻道": {
+        "Within_module_Degree": -0.6946,
+        "Participation_Coefficient": 0.0
+      },
+      "泱泱LYNN": {
+        "Within_module_Degree": -0.1158,
+        "Participation_Coefficient": 0.4905
+      },
+      "豹子腿方昶詠": {
+        "Within_module_Degree": -0.1603,
+        "Participation_Coefficient": 0.6522
+      },
+      "厭世甜點店": {
+        "Within_module_Degree": 0.089,
+        "Participation_Coefficient": 0.642
+      },
+      "老王愛說笑": {
+        "Within_module_Degree": -1.4069,
+        "Participation_Coefficient": 0.0
+      },
+      "肉比頭Zoebitalk": {
+        "Within_module_Degree": 1.3357,
+        "Participation_Coefficient": 0.6295
+      },
+      "那個女生-Kiki": {
+        "Within_module_Degree": 0.089,
+        "Participation_Coefficient": 0.6068
+      },
+      "台灣妞韓國媳": {
+        "Within_module_Degree": -0.9083,
+        "Participation_Coefficient": 0.6485
+      },
+      "Campfire營火部落": {
+        "Within_module_Degree": -0.6589,
+        "Participation_Coefficient": 0.6337
+      },
+      "我是老爸-我不要當爸!": {
+        "Within_module_Degree": 0.837,
+        "Participation_Coefficient": 0.6456
+      },
+      "3cTim哥生活的日常": {
+        "Within_module_Degree": -0.1603,
+        "Participation_Coefficient": 0.6538
+      },
+      "Men's-Game-玩物誌": {
+        "Within_module_Degree": 0.3384,
+        "Participation_Coefficient": 0.6557
+      },
+      "嘎嫂二伯": {
+        "Within_module_Degree": 1.0863,
+        "Participation_Coefficient": 0.6317
+      },
+      "Ciao!-Kitchen": {
+        "Within_module_Degree": -1.1576,
+        "Participation_Coefficient": 0.6562
+      },
+      "Joeman": {
+        "Within_module_Degree": 2.8316,
+        "Participation_Coefficient": 0.6136
+      },
+      "王宏哲教養、育兒寶典": {
+        "Within_module_Degree": -1.4069,
+        "Participation_Coefficient": 0.0
+      },
+      "阿淇博士-Dr.Achi": {
+        "Within_module_Degree": -0.6589,
+        "Participation_Coefficient": 0.6528
+      },
+      "Mom-&-Dad": {
+        "Within_module_Degree": 0.5877,
+        "Participation_Coefficient": 0.6496
+      },
+      "莫彩曦Hailey": {
+        "Within_module_Degree": -0.4096,
+        "Participation_Coefficient": 0.6578
+      },
+      "蔡桃貴": {
+        "Within_module_Degree": 0.3384,
+        "Participation_Coefficient": 0.6378
+      },
+      "小象愛出門": {
+        "Within_module_Degree": -0.1603,
+        "Participation_Coefficient": 0.6205
+      },
+      "羅小白": {
+        "Within_module_Degree": -1.1576,
+        "Participation_Coefficient": 0.6429
+      },
+      "那對夫妻": {
+        "Within_module_Degree": -0.1603,
+        "Participation_Coefficient": 0.6505
+      },
+      "波蘭女孩x台灣男孩-在家環遊世界": {
+        "Within_module_Degree": -1.4069,
+        "Participation_Coefficient": 0.4444
+      },
+      "愛里": {
+        "Within_module_Degree": 1.0863,
+        "Participation_Coefficient": 0.6226
+      },
+      "Bobo-TV": {
+        "Within_module_Degree": 0.089,
+        "Participation_Coefficient": 0.652
+      },
+      "吃貨豪豪": {
+        "Within_module_Degree": -0.9083,
+        "Participation_Coefficient": 0.6254
+      },
+      "兔女狼": {
+        "Within_module_Degree": -0.4096,
+        "Participation_Coefficient": 0.6505
+      },
+      "欸你這週要幹嘛": {
+        "Within_module_Degree": 1.3357,
+        "Participation_Coefficient": 0.6484
+      },
+      "彼得爸與蘇珊媽": {
+        "Within_module_Degree": 1.0863,
+        "Participation_Coefficient": 0.6544
+      },
+      "雨揚樂活家族": {
+        "Within_module_Degree": 0.0,
+        "Participation_Coefficient": 0.0
+      },
+      "星光奈奈": {
+        "Within_module_Degree": 0.0,
+        "Participation_Coefficient": 0.0
+      },
+      "Wecook123-料理123": {
+        "Within_module_Degree": 0.0,
+        "Participation_Coefficient": 0.0
+      },
+      "史丹利視角的體育世界": {
+        "Within_module_Degree": 0.0,
+        "Participation_Coefficient": 0.0
+      },
+      "胡采蘋-Emmy-Hu": {
+        "Within_module_Degree": 0.0,
+        "Participation_Coefficient": 0.0
+      },
+      "維思維": {
+        "Within_module_Degree": 0.0,
+        "Participation_Coefficient": 0.0
+      },
+      "老王-oldwang": {
+        "Within_module_Degree": 0.0,
+        "Participation_Coefficient": 0.0
+      }
+    },
+    "params": {}
+  }
+}

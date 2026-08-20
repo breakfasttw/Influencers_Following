@@ -1,5 +1,6 @@
 # input
 # Aisa100_ig.csv、EDGE_LIST_PATH、TOTAL_FOLLOWING_PATH
+
 # output
 # zero_degree.json
 # influencer_adjacency_matrix.csv、influencer_reciprocity_matrix.csv (雙矩陣)
