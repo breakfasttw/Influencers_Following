@@ -1,0 +1,140 @@
+{
+    "meta": {
+        "config_filename": "05-1-1_network_config.py",
+        "generated_at": "2026-08-21 11:57:07",
+        "source": "network_config"
+    },
+    "paths": {
+        "OUTPUT_DIR": "T:\\Code\\Task\\Influencers_Following\\ai_work\\Code\\test\\set1",
+        "SOURCE_DATA_DIR": "T:\\Code\\Task\\Influencers_Following\\ai_work\\Code\\test",
+        "MASTER_LIST_PATH": "T:\\Code\\Task\\Influencers_Following\\Aisa200_ig.csv",
+        "EDGE_LIST_PATH": "T:\\Code\\Task\\Influencers_Following\\ai_work\\Code\\test\\username_edge_list.csv",
+        "RECIP_MATRIX_PATH": "T:\\Code\\Task\\Influencers_Following\\ai_work\\Code\\test\\set1\\influencer_reciprocity_matrix.csv",
+        "ZERO_DEGREE_PATH": "T:\\Code\\Task\\Influencers_Following\\ai_work\\Code\\test\\set1\\zero_degree.json",
+        "COMMUNITY_MASTER_PATH": "T:\\Code\\Task\\Influencers_Following\\ai_work\\Code\\test\\set1\\community_master.json"
+    },
+    "parameters": {
+        "TOTAL_INFLUENCERS": 200,
+        "RANDOM_SEED": 42,
+        "COMMUNITY_LIMIT": 12,
+        "LOUVAIN_RESOLUTION": 1.0,
+        "LOUVAIN_SEED": 17,
+        "WALKTRAP_USE_WEIGHT": true,
+        "USE_TEST_OUTPUT": true
+    },
+    "sna": {
+        "micro": {
+            "In_Degree": {
+                "graph_mode": "directed",
+                "zero_degree_scope": "full",
+                "weight_strategy": null
+            },
+            "Out_Degree": {
+                "graph_mode": "directed",
+                "zero_degree_scope": "full",
+                "weight_strategy": null
+            },
+            "Mutual_Follow": {
+                "graph_mode": "directed",
+                "zero_degree_scope": "full",
+                "weight_strategy": null
+            },
+            "Network_Influence_Score": {
+                "graph_mode": "directed",
+                "zero_degree_scope": "full",
+                "weight_strategy": null
+            },
+            "Betweenness_Centrality": {
+                "graph_mode": "undirected",
+                "zero_degree_scope": "filtered",
+                "weight_strategy": null
+            },
+            "Eigenvector_Centrality": {
+                "graph_mode": "undirected",
+                "zero_degree_scope": "filtered",
+                "weight_strategy": null
+            },
+            "Local_Clustering_Coefficient": {
+                "graph_mode": "undirected",
+                "zero_degree_scope": "filtered",
+                "weight_strategy": null
+            },
+            "Core-periphery_Coreness": {
+                "graph_mode": "undirected",
+                "zero_degree_scope": "filtered",
+                "weight_strategy": null
+            }
+        },
+        "macro": {
+            "Density": {
+                "graph_mode": "directed",
+                "zero_degree_scope": "full",
+                "weight_strategy": null
+            },
+            "Density_0": {
+                "graph_mode": "directed",
+                "zero_degree_scope": "filtered",
+                "weight_strategy": null
+            },
+            "Reciprocity": {
+                "graph_mode": "directed",
+                "zero_degree_scope": "filtered",
+                "weight_strategy": null
+            },
+            "Transitivity": {
+                "graph_mode": "directed",
+                "zero_degree_scope": "filtered",
+                "weight_strategy": null
+            },
+            "Avg_Clustering": {
+                "graph_mode": "directed",
+                "zero_degree_scope": "filtered",
+                "weight_strategy": null
+            },
+            "Assortativity": {
+                "graph_mode": "directed",
+                "zero_degree_scope": "filtered",
+                "weight_strategy": null
+            },
+            "Core-periphery_Structure_Fit": {
+                "graph_mode": "directed",
+                "zero_degree_scope": "filtered",
+                "weight_strategy": null
+            }
+        },
+        "meso": {
+            "Cluster_Density": {
+                "graph_mode": "directed",
+                "zero_degree_scope": "filtered",
+                "weight_strategy": null
+            },
+            "Inter_cluster_Edge_Density": {
+                "graph_mode": "directed",
+                "zero_degree_scope": "filtered",
+                "weight_strategy": null
+            },
+            "Within_module_Degree": {
+                "graph_mode": "undirected",
+                "zero_degree_scope": "filtered",
+                "weight_strategy": null
+            },
+            "Participation_Coefficient": {
+                "graph_mode": "directed",
+                "zero_degree_scope": "filtered",
+                "weight_strategy": null
+            }
+        }
+    },
+    "community": {
+        "WALKTRAP_STEPS": 4,
+        "LOUVAIN_WEIGHT": null,
+        "GREEDY_WEIGHT": null
+    },
+    "visualization": {
+        "SPRING_LAYOUT_K": 0.7,
+        "SPRING_LAYOUT_ITERATIONS": 500,
+        "SPRING_LAYOUT_SEED": 42,
+        "EDGE_WEIGHT_MUTUAL": 2,
+        "EDGE_WEIGHT_SINGLE": 1
+    }
+}

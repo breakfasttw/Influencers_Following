@@ -11,13 +11,15 @@
     - Output/community_master.json
 
 調整參數的位置：
-    請優先修改 src/05-1-1_network_config.py。預設值刻意維持舊版
+    請優先修改 src/05-1-1_network_config.py。
     05-3_community_compute.py 的計算方式；Louvain 已加入固定 seed。
 """
 
 from pathlib import Path
+from datetime import datetime
 import importlib.util
 import sys
+import json
 
 
 SRC_DIR = Path(__file__).resolve().parent / "src"
@@ -34,6 +36,7 @@ def _load_module(alias, filename):
 
 
 config = _load_module("network_config_05_3", "05-1-1_network_config.py")
+network_config = _load_module("network_config_05_3", "05-1-1_network_config.py")
 community_algorithms = _load_module(
     "community_algorithms_05_3", "05-3-1_community_algorithms.py"
 )
@@ -44,6 +47,8 @@ community_exporter = _load_module(
     "community_exporter_05_3", "05-3-3_community_exporter.py"
 )
 sna_graph_utils = _load_module("sna_graph_utils_05_3", "05-1-0_sna_graph_utils.py")
+
+
 
 
 def run_community_compute():
@@ -115,3 +120,5 @@ def run_community_compute():
 
 if __name__ == "__main__":
     run_community_compute()
+    # 透過已載入的 sna_graph_utils 模組執行，傳入 network_config
+    sna_graph_utils.write_config_to_json(network_config)

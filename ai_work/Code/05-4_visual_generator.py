@@ -28,6 +28,7 @@ import networkx as nx
 import pandas as pd
 
 
+
 SRC_DIR = Path(__file__).resolve().parent / "src"
 
 
@@ -45,6 +46,7 @@ config = _load_module("network_config_05_4", "05-1-1_network_config.py")
 community_report_exporter = _load_module(
     "community_report_exporter_05_4", "05-4-1_community_report_exporter.py"
 )
+
 network_visualizer = _load_module(
     "network_visualizer_05_4", "05-4-2_network_visualizer.py"
 )
@@ -54,6 +56,7 @@ web_json_exporter = _load_module(
 network_summary_exporter = _load_module(
     "network_summary_exporter_05_4", "05-4-4_network_summary_exporter.py"
 )
+
 
 
 def load_analysis_data():

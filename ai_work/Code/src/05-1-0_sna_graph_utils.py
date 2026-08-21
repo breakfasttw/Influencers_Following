@@ -11,7 +11,9 @@
 會 output 的產物：
     本檔不直接輸出檔案；只回傳 graph 或 weight 參數。
 """
-
+from pathlib import Path
+from datetime import datetime
+import json
 
 def select_graph_from_bundle(graphs, metric_spec):
     """依 graph_mode 與 zero_degree_scope，從 GraphBundle 選出正確圖物件。"""
@@ -77,3 +79,59 @@ def graph_name_from_spec(metric_spec):
     if zero_degree_scope == "filtered" and graph_mode == "undirected":
         return "G_filtered_undir"
     return "N/A"
+
+
+
+
+def write_config_to_json(network_config):
+    config_path = Path(network_config.__file__)
+    with open(config_path, "r", encoding="utf-8") as f:
+        raw_code = f.read()
+
+    output_path = network_config.OUTPUT_DIR / "parameter.json"
+
+    payload = {
+        "meta": {
+            "config_filename": config_path.name,
+            "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
+            "source": "network_config"
+        },
+        "paths": {
+            "OUTPUT_DIR": str(network_config.OUTPUT_DIR),
+            "SOURCE_DATA_DIR": str(network_config.SOURCE_DATA_DIR),
+            "MASTER_LIST_PATH": str(network_config.MASTER_LIST_PATH),
+            "EDGE_LIST_PATH": str(network_config.EDGE_LIST_PATH),
+            "RECIP_MATRIX_PATH": str(network_config.RECIP_MATRIX_PATH),
+            "ZERO_DEGREE_PATH": str(network_config.ZERO_DEGREE_PATH),
+            "COMMUNITY_MASTER_PATH": str(network_config.COMMUNITY_MASTER_PATH),
+        },
+        "parameters": {
+            "TOTAL_INFLUENCERS": network_config.TOTAL_INFLUENCERS,
+            "RANDOM_SEED": network_config.RANDOM_SEED,
+            "COMMUNITY_LIMIT": network_config.COMMUNITY_LIMIT,
+            "LOUVAIN_RESOLUTION": network_config.LOUVAIN_RESOLUTION,
+            "LOUVAIN_SEED": network_config.LOUVAIN_SEED,
+            "WALKTRAP_USE_WEIGHT": network_config.WALKTRAP_USE_WEIGHT,
+            "USE_TEST_OUTPUT": network_config.USE_TEST_OUTPUT,
+        },
+        "sna": {
+            "micro": network_config.MICRO_SNA_METRIC_SPECS,
+            "macro": network_config.MACRO_SNA_METRIC_SPECS,
+            "meso": network_config.MESO_SNA_METRIC_SPECS,
+        },
+        "community": {
+            "WALKTRAP_STEPS": network_config.WALKTRAP_STEPS,
+            "LOUVAIN_WEIGHT": network_config.LOUVAIN_WEIGHT,
+            "GREEDY_WEIGHT": network_config.GREEDY_WEIGHT,
+        },
+        "visualization": {
+            "SPRING_LAYOUT_K": network_config.SPRING_LAYOUT_K,
+            "SPRING_LAYOUT_ITERATIONS": network_config.SPRING_LAYOUT_ITERATIONS,
+            "SPRING_LAYOUT_SEED": network_config.SPRING_LAYOUT_SEED,
+            "EDGE_WEIGHT_MUTUAL": network_config.EDGE_WEIGHT_MUTUAL,
+            "EDGE_WEIGHT_SINGLE": network_config.EDGE_WEIGHT_SINGLE,
+        },
+    }
+
+    with open(output_path, "w", encoding="utf-8") as f:
+        json.dump(payload, f, ensure_ascii=False, indent=4)

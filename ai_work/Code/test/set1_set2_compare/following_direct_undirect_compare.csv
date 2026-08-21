@@ -1,0 +1,563 @@
+﻿sna,influencer,set1_undirect,set2_direct,different
+Betweenness,阿滴英文,0.083616,0.110309,0.026693
+Betweenness,這群人-董仔,0.015098,0.030079,0.014981
+Betweenness,Joeman,0.043508,0.0537,0.010192
+Betweenness,含羞草日記,0.006954,0.017004,0.01005
+Betweenness,蔡哥,0.013247,0.021799,0.008552
+Betweenness,琳妲-林羿禎,0.019853,0.027817,0.007964
+Betweenness,千千進食中,0.028382,0.035453,0.007071
+Betweenness,咪妃Julia,0.013872,0.019827,0.005955
+Betweenness,Ru's-Piano-Ru味春捲,0.005166,0.009595,0.004429
+Betweenness,小A辣,0.000366,0.004673,0.004307
+Betweenness,上發條俱樂部,0.002792,0.007045,0.004253
+Betweenness,廉傑克曼,0.029154,0.033339,0.004185
+Betweenness,電瀨少女-女孩的科技日常,0.001366,0.005518,0.004152
+Betweenness,PEETA葛格,0.004651,0.008351,0.0037
+Betweenness,魚乾,0.014361,0.017975,0.003614
+Betweenness,厭世甜點店,0.003003,0.00646,0.003457
+Betweenness,欸你這週要幹嘛,0.004178,0.007495,0.003317
+Betweenness,Six-Wang,0.002862,0.006019,0.003157
+Betweenness,蕭志瑋,0.002012,0.005045,0.003033
+Betweenness,嘎嫂二伯,0.002571,0.005295,0.002724
+Betweenness,這群人-尼克,0.007732,0.010375,0.002643
+Betweenness,廚佛瑞德Fred,0.004419,0.00672,0.002301
+Betweenness,J-Bao賤葆,0.006044,0.008328,0.002284
+Betweenness,Aries艾瑞絲,0.007083,0.009331,0.002248
+Betweenness,黃小米-Mii,0.002215,0.004401,0.002186
+Betweenness,小尾巴,0.005722,0.007897,0.002175
+Betweenness,見習網美小吳,0.007384,0.009512,0.002128
+Betweenness,崔咪Tramy,0.007059,0.009173,0.002114
+Betweenness,關韶文,0.002288,0.004304,0.002016
+Betweenness,鐵牛-Ironbull,0.016637,0.018644,0.002007
+Betweenness,鼻妹的廢話亂畫,0.001638,0.003601,0.001963
+Betweenness,陳彥婷,0.003622,0.005499,0.001877
+Betweenness,卡特-Kart,0.004937,0.006593,0.001656
+Betweenness,cheap-鄭才暐,0.001049,0.00264,0.001591
+Betweenness,小葵-XiaoKui,0.02032,0.021648,0.001328
+Betweenness,江老師,0.006784,0.008047,0.001263
+Betweenness,安啾咪,0.005174,0.00642,0.001246
+Betweenness,大蛇丸,0.010938,0.012182,0.001244
+Betweenness,那個女生-Kiki,0.002828,0.004046,0.001218
+Betweenness,彼得爸與蘇珊媽,0.003675,0.004736,0.001061
+Betweenness,愛莉莎莎-Alisasa,0.015176,0.01623,0.001054
+Betweenness,超認真少年-I'm-Serious,0.002917,0.003959,0.001042
+Betweenness,Men's-Game-玩物誌,0.002398,0.003338,0.00094
+Betweenness,我是老爸-我不要當爸!,0.006049,0.0069,0.000851
+Betweenness,囂搞-Shaogao,0.001771,0.002572,0.000801
+Betweenness,好味小姐,0.003023,0.00375,0.000727
+Betweenness,Sandy-珊迪,0.004196,0.004914,0.000718
+Betweenness,三原慧悟-Sanyuan_JAPAN,0.001025,0.001733,0.000708
+Betweenness,紀卜心-Kimi,0.010462,0.011167,0.000705
+Betweenness,Meg-今天穿什麼,0.001179,0.001776,0.000597
+Betweenness,健人蓋伊,0.000753,0.001305,0.000552
+Betweenness,Onion-man-洋蔥先生與阿文,0.028882,0.029431,0.000549
+Betweenness,蔡阿嘎,0.013856,0.014383,0.000527
+Betweenness,魔術Channel---Davio,0.000752,0.001278,0.000526
+Betweenness,滴妹,0.027884,0.028382,0.000498
+Betweenness,吃貨豪豪,0.000378,0.000867,0.000489
+Betweenness,星期天,0.004086,0.004527,0.000441
+Betweenness,Yun-Chou,0.004751,0.005164,0.000413
+Betweenness,恩熙俊-aka-MC-Jeng,0.000977,0.00138,0.000403
+Betweenness,Emma艾瑪,0.000842,0.001242,0.0004
+Betweenness,籃靖玟,0.001269,0.001652,0.000383
+Betweenness,鹿人,0.002866,0.003208,0.000342
+Betweenness,林萱-Shiuan,0.005964,0.006242,0.000278
+Betweenness,台灣妞韓國媳,0.000219,0.000425,0.000206
+Betweenness,3cTim哥生活的日常,0.000601,0.000783,0.000182
+Betweenness,SMG-Sirenia海牛,0.002413,0.002592,0.000179
+Betweenness,BlaireChen-左撇子,0.003001,0.003169,0.000168
+Betweenness,Coffee-Time,0.000499,0.00064,0.000141
+Betweenness,人類超有病-Baxuan,0.007257,0.00736,0.000103
+Betweenness,阿慈車庫-Dream-garage,0.000277,0.000346,0.000069
+Betweenness,阿淇博士-Dr.Achi,0.000259,0.000316,0.000057
+Betweenness,喪屍老爸,0.000443,0.000491,0.000048
+Betweenness,羚小鹿,0.000323,0.000359,0.000036
+Betweenness,豆漿--Soybean-Milk,0.000204,0.000231,0.000027
+Betweenness,蛋事超有事EggThings,1.9e-05,4.5e-05,0.000026
+Betweenness,HOOK,0.006969,0.006991,0.000022
+Betweenness,Sandy-&-Mandy,4.9e-05,6e-05,0.000011
+Betweenness,現在宅知道,0.000365,0.000374,0.000009
+Betweenness,MR.JOE-HOBBY.tv,0.000308,0.000316,0.000008
+Betweenness,波蘭女孩x台灣男孩-在家環遊世界,7e-06,1.4e-05,0.000007
+Betweenness,Lilyflute長笛姐姐,1.3e-05,1.8e-05,0.000005
+Betweenness,連環泡有芒果,0.000225,0.000227,0.000002
+Betweenness,邱沁宜,1e-06,0.0,-0.000001
+Betweenness,Linzin-阿哲,5e-06,4e-06,-0.000001
+Betweenness,找蔬食-Traveggo,0.000497,0.000494,-0.000003
+Betweenness,有璟妍精요찡옌찡,0.000124,0.00012,-0.000004
+Betweenness,英雄日常Heroisme,6.5e-05,6e-05,-0.000005
+Betweenness,傲嬌爸的養貓日常,0.00011,0.000104,-0.000006
+Betweenness,辣媽Shania,0.000125,0.000115,-0.00001
+Betweenness,閃電狼Flash-Wolves,1.2e-05,0.0,-0.000012
+Betweenness,村子裡的凱莉哥,0.000326,0.000314,-0.000012
+Betweenness,依梨,0.000107,9.3e-05,-0.000014
+Betweenness,Cindy-H,0.000193,0.000179,-0.000014
+Betweenness,Ciao!-Kitchen,8.9e-05,5.1e-05,-0.000038
+Betweenness,黃山料,4.3e-05,0.0,-0.000043
+Betweenness,元-元,0.001676,0.00163,-0.000046
+Betweenness,痘疤醫生---莊盈彥醫師,0.000103,5.6e-05,-0.000047
+Betweenness,Gary蓋瑞,0.000105,5e-05,-0.000055
+Betweenness,莊政威-Cliff-Chuang,7.8e-05,1.2e-05,-0.000066
+Betweenness,超粒方,6.9e-05,0.0,-0.000069
+Betweenness,LoganDBeck-小貝,0.000337,0.000264,-0.000073
+Betweenness,IFBB-Pro-Lin-Ching-Chieh-林敬傑,0.000631,0.000557,-0.000074
+Betweenness,Ines-Wang,0.000174,9e-05,-0.000084
+Betweenness,Goris-Sky,0.000132,4.7e-05,-0.000085
+Betweenness,台灣吧,0.000317,0.000229,-0.000088
+Betweenness,黃帝筱清Virus,0.000322,0.000228,-0.000094
+Betweenness,百變沛莉-Peri,0.00054,0.000439,-0.000101
+Betweenness,鬧著玩娛樂,0.000161,5.9e-05,-0.000102
+Betweenness,尤汐伯夷,0.000135,2.3e-05,-0.000112
+Betweenness,日本藥妝失心瘋,0.000125,0.0,-0.000125
+Betweenness,魯蛋的頻道,0.000303,0.000153,-0.00015
+Betweenness,羅小白,0.000311,0.000144,-0.000167
+Betweenness,麻糬爸,0.000315,0.000141,-0.000174
+Betweenness,阿啾繪圖同萌,0.00069,0.000515,-0.000175
+Betweenness,艾爾文,0.000302,0.000122,-0.00018
+Betweenness,人生肥宅x尊,0.000414,0.00023,-0.000184
+Betweenness,融融歷險記-Ben’s-Adventure,0.000868,0.000673,-0.000195
+Betweenness,Jason-Chen-陳以桐,0.000202,0.0,-0.000202
+Betweenness,Evelyn-Chen-理科太太,0.002609,0.002405,-0.000204
+Betweenness,胡子Huz,0.00284,0.002631,-0.000209
+Betweenness,木曜4超玩,0.000733,0.000478,-0.000255
+Betweenness,KEOKI-BLACK布萊克薛薛,0.000744,0.000486,-0.000258
+Betweenness,林進-飛醺卑鄙-fashion-baby,0.008308,0.007965,-0.000343
+Betweenness,貓貓蟲-咖波,0.001866,0.001522,-0.000344
+Betweenness,Peter-Su,0.000599,0.00024,-0.000359
+Betweenness,強運少女日本日記RU-in-Japan/,0.00081,0.000447,-0.000363
+Betweenness,鵝鵝就是鵝鵝,0.000403,1.5e-05,-0.000388
+Betweenness,兔女狼,0.0005,0.00011,-0.00039
+Betweenness,柴犬Nana和阿楞的一天,0.000429,0.0,-0.000429
+Betweenness,小凱老師,0.001086,0.00064,-0.000446
+Betweenness,泱泱LYNN,0.00098,0.000534,-0.000446
+Betweenness,蔡桃貴,0.00049,8e-06,-0.000482
+Betweenness,三個麻瓜,0.003008,0.002511,-0.000497
+Betweenness,莫彩曦Hailey,0.000846,0.00032,-0.000526
+Betweenness,High咖-邱志恒,0.002052,0.001507,-0.000545
+Betweenness,崔&雪莉&Jon,0.000794,0.000229,-0.000565
+Betweenness,77老大,0.006193,0.005627,-0.000566
+Betweenness,小熊-Yuniko,0.000611,0.0,-0.000611
+Betweenness,啾啾妹-by-LIIN,0.001711,0.001069,-0.000642
+Betweenness,牛排,0.002625,0.001872,-0.000753
+Betweenness,小象愛出門,0.001226,0.00044,-0.000786
+Betweenness,Natalie吳斐莉,0.013392,0.012599,-0.000793
+Betweenness,林淑芬2.0,0.001176,0.000376,-0.0008
+Betweenness,瑀熙-Yuci,0.010426,0.009618,-0.000808
+Betweenness,Mom-&-Dad,0.004058,0.003228,-0.00083
+Betweenness,豹子腿方昶詠,0.00255,0.001667,-0.000883
+Betweenness,MaoMaoTV,0.002124,0.001235,-0.000889
+Betweenness,我得了一種吃菜就會死的病-微疼,0.006037,0.005143,-0.000894
+Betweenness,泥泥汝niniru,0.007903,0.006987,-0.000916
+Betweenness,許允樂的老兵魂,0.00448,0.003481,-0.000999
+Betweenness,PanSci-泛科學,0.002085,0.00107,-0.001015
+Betweenness,飽妮,0.003168,0.002127,-0.001041
+Betweenness,Campfire營火部落,0.003768,0.002644,-0.001124
+Betweenness,黃阿瑪的後宮生活,0.003286,0.002144,-0.001142
+Betweenness,Candy-孟潔,0.002694,0.001543,-0.001151
+Betweenness,丁特-Dinter,0.00427,0.003009,-0.001261
+Betweenness,HahaTai-哈哈台,0.005697,0.00436,-0.001337
+Betweenness,志祺七七,0.006126,0.004764,-0.001362
+Betweenness,可可酒精,0.002633,0.001118,-0.001515
+Betweenness,周小葳,0.002875,0.001282,-0.001593
+Betweenness,那些電影教我的事,0.001824,0.00017,-0.001654
+Betweenness,Patti-Huang,0.002185,0.000482,-0.001703
+Betweenness,貝莉莓,0.002787,0.001071,-0.001716
+Betweenness,肉比頭Zoebitalk,0.008015,0.006292,-0.001723
+Betweenness,Bobo-TV,0.002302,0.000424,-0.001878
+Betweenness,Sunnie-陸筱晴,0.006794,0.004834,-0.00196
+Betweenness,阿翰po影片,0.022127,0.020041,-0.002086
+Betweenness,愛里,0.010477,0.007714,-0.002763
+Betweenness,Ian&Eric,0.007222,0.004287,-0.002935
+Betweenness,丹妮婊姐,0.002935,0.0,-0.002935
+Betweenness,那那大師,0.009409,0.006401,-0.003008
+Betweenness,黃大謙,0.00789,0.004783,-0.003107
+Betweenness,大H-陳建昕,0.008318,0.004934,-0.003384
+Betweenness,黃氏兄弟,0.003503,0.0,-0.003503
+Betweenness,處女座媽媽的瑣碎日常,0.004512,0.000883,-0.003629
+Betweenness,一隻阿圓,0.017808,0.01409,-0.003718
+Betweenness,這群人TGOP,0.004342,0.000229,-0.004113
+Betweenness,GINA-HELLO!,0.011623,0.006133,-0.00549
+Betweenness,那對夫妻,0.011076,0.005212,-0.005864
+Betweenness,我是阿樂-林妤臻,0.019945,0.013093,-0.006852
+Betweenness,Charlene-Liu-查理,0.016278,0.008096,-0.008182
+Betweenness,Andy老師,0.011287,0.002154,-0.009133
+Betweenness,紫玥桃,0.010631,0.0,-0.010631
+Betweenness,希露弟弟啃雞腿,0.016935,0.004405,-0.01253
+Betweenness,白癡公主,0.031791,0.018662,-0.013129
+Betweenness,How-Fun-如何爽,0.020041,0.00173,-0.018311
+Eigenvector,蔡阿嘎,0.14192,0.166088,0.024168
+Eigenvector,千千進食中,0.155833,0.177909,0.022076
+Eigenvector,一隻阿圓,0.13737,0.159432,0.022062
+Eigenvector,關韶文,0.078982,0.10088,0.021898
+Eigenvector,嘎嫂二伯,0.10652,0.125679,0.019159
+Eigenvector,Andy老師,0.093585,0.112576,0.018991
+Eigenvector,見習網美小吳,0.131988,0.150936,0.018948
+Eigenvector,白癡公主,0.144985,0.162985,0.018
+Eigenvector,林萱-Shiuan,0.09103,0.108307,0.017277
+Eigenvector,J-Bao賤葆,0.099387,0.116631,0.017244
+Eigenvector,How-Fun-如何爽,0.130897,0.147997,0.0171
+Eigenvector,丹妮婊姐,0.065971,0.082111,0.01614
+Eigenvector,HOOK,0.128234,0.143959,0.015725
+Eigenvector,滴妹,0.16305,0.17871,0.01566
+Eigenvector,Meg-今天穿什麼,0.059249,0.074745,0.015496
+Eigenvector,紀卜心-Kimi,0.078767,0.09401,0.015243
+Eigenvector,陳彥婷,0.105218,0.120144,0.014926
+Eigenvector,蔡桃貴,0.064781,0.079258,0.014477
+Eigenvector,Evelyn-Chen-理科太太,0.09751,0.111752,0.014242
+Eigenvector,Joeman,0.160537,0.173567,0.01303
+Eigenvector,Aries艾瑞絲,0.090449,0.103363,0.012914
+Eigenvector,PEETA葛格,0.098958,0.11183,0.012872
+Eigenvector,阿滴英文,0.18847,0.201272,0.012802
+Eigenvector,阿翰po影片,0.139093,0.151784,0.012691
+Eigenvector,咪妃Julia,0.06746,0.079612,0.012152
+Eigenvector,蕭志瑋,0.06537,0.077217,0.011847
+Eigenvector,蔡哥,0.152648,0.164186,0.011538
+Eigenvector,卡特-Kart,0.09041,0.101742,0.011332
+Eigenvector,黃大謙,0.115191,0.126085,0.010894
+Eigenvector,大蛇丸,0.130588,0.141262,0.010674
+Eigenvector,黃氏兄弟,0.083468,0.093981,0.010513
+Eigenvector,KEOKI-BLACK布萊克薛薛,0.038566,0.048559,0.009993
+Eigenvector,志祺七七,0.102277,0.111315,0.009038
+Eigenvector,GINA-HELLO!,0.070976,0.079536,0.00856
+Eigenvector,Yun-Chou,0.071433,0.079803,0.00837
+Eigenvector,Natalie吳斐莉,0.051854,0.059477,0.007623
+Eigenvector,小熊-Yuniko,0.036841,0.044256,0.007415
+Eigenvector,BlaireChen-左撇子,0.069626,0.076773,0.007147
+Eigenvector,Six-Wang,0.073793,0.080899,0.007106
+Eigenvector,這群人TGOP,0.063061,0.069791,0.00673
+Eigenvector,超粒方,0.031045,0.037429,0.006384
+Eigenvector,囂搞-Shaogao,0.047697,0.053837,0.00614
+Eigenvector,恩熙俊-aka-MC-Jeng,0.06514,0.070971,0.005831
+Eigenvector,IFBB-Pro-Lin-Ching-Chieh-林敬傑,0.039668,0.045168,0.0055
+Eigenvector,這群人-董仔,0.14275,0.148222,0.005472
+Eigenvector,愛莉莎莎-Alisasa,0.143829,0.149113,0.005284
+Eigenvector,廚佛瑞德Fred,0.101208,0.10627,0.005062
+Eigenvector,這群人-尼克,0.112725,0.117665,0.00494
+Eigenvector,小尾巴,0.059569,0.064235,0.004666
+Eigenvector,Peter-Su,0.025675,0.030274,0.004599
+Eigenvector,那些電影教我的事,0.032585,0.036863,0.004278
+Eigenvector,柴犬Nana和阿楞的一天,0.018997,0.023055,0.004058
+Eigenvector,小A辣,0.042329,0.046344,0.004015
+Eigenvector,莫彩曦Hailey,0.028452,0.032356,0.003904
+Eigenvector,廉傑克曼,0.148539,0.152058,0.003519
+Eigenvector,Sandy-&-Mandy,0.012053,0.015411,0.003358
+Eigenvector,Goris-Sky,0.010979,0.014308,0.003329
+Eigenvector,魚乾,0.151535,0.154804,0.003269
+Eigenvector,人生肥宅x尊,0.026186,0.029319,0.003133
+Eigenvector,元-元,0.055977,0.058995,0.003018
+Eigenvector,蛋事超有事EggThings,0.011721,0.014503,0.002782
+Eigenvector,英雄日常Heroisme,0.015674,0.018124,0.00245
+Eigenvector,羚小鹿,0.018124,0.020335,0.002211
+Eigenvector,阿啾繪圖同萌,0.02737,0.029396,0.002026
+Eigenvector,鼻妹的廢話亂畫,0.039538,0.041538,0.002
+Eigenvector,貝莉莓,0.063672,0.06543,0.001758
+Eigenvector,黃山料,0.006822,0.008522,0.0017
+Eigenvector,Cindy-H,0.022427,0.024032,0.001605
+Eigenvector,豆漿--Soybean-Milk,0.020993,0.022412,0.001419
+Eigenvector,欸你這週要幹嘛,0.108208,0.109568,0.00136
+Eigenvector,我是老爸-我不要當爸!,0.04705,0.048362,0.001312
+Eigenvector,含羞草日記,0.095923,0.097121,0.001198
+Eigenvector,老王愛說笑,0.003176,0.004356,0.00118
+Eigenvector,小凱老師,0.01665,0.017722,0.001072
+Eigenvector,許允樂的老兵魂,0.072047,0.073089,0.001042
+Eigenvector,籃靖玟,0.03215,0.032931,0.000781
+Eigenvector,那對夫妻,0.0192,0.019904,0.000704
+Eigenvector,牛排,0.09093,0.091523,0.000593
+Eigenvector,魔術Channel---Davio,0.012794,0.013372,0.000578
+Eigenvector,莊政威-Cliff-Chuang,0.002008,0.002489,0.000481
+Eigenvector,Linzin-阿哲,0.007367,0.007831,0.000464
+Eigenvector,百變沛莉-Peri,0.020339,0.020542,0.000203
+Eigenvector,蘿潔塔的廚房,0.000783,0.000928,0.000145
+Eigenvector,琳妲-林羿禎,0.119799,0.119854,0.000055
+Eigenvector,閃電狼Flash-Wolves,0.004537,0.00452,-0.000017
+Eigenvector,Lobo-蘿蔔,0.001875,0.001832,-0.000043
+Eigenvector,健人蓋伊,0.050541,0.050425,-0.000116
+Eigenvector,江老師,0.050086,0.0499,-0.000186
+Eigenvector,肉肉Neneko,0.000204,0.0,-0.000204
+Eigenvector,黃阿瑪的後宮生活,0.061672,0.061458,-0.000214
+Eigenvector,虎麗笑嗨嗨,0.0012,0.00095,-0.00025
+Eigenvector,有璟妍精요찡옌찡,0.022331,0.022054,-0.000277
+Eigenvector,王宏哲教養、育兒寶典,0.00038,0.0,-0.00038
+Eigenvector,Lilyflute長笛姐姐,0.003244,0.002816,-0.000428
+Eigenvector,波蘭女孩x台灣男孩-在家環遊世界,0.001957,0.001493,-0.000464
+Eigenvector,融融歷險記-Ben’s-Adventure,0.021615,0.020983,-0.000632
+Eigenvector,連環泡有芒果,0.006024,0.005325,-0.000699
+Eigenvector,DE-JuN,0.004885,0.004051,-0.000834
+Eigenvector,現在宅知道,0.029881,0.028898,-0.000983
+Eigenvector,找蔬食-Traveggo,0.032683,0.031612,-0.001071
+Eigenvector,魯蛋的頻道,0.021167,0.020092,-0.001075
+Eigenvector,日本藥妝失心瘋,0.004109,0.002793,-0.001316
+Eigenvector,Jason-Chen-陳以桐,0.00511,0.003364,-0.001746
+Eigenvector,依梨,0.011302,0.009273,-0.002029
+Eigenvector,cheap-鄭才暐,0.045488,0.04345,-0.002038
+Eigenvector,SMG-Sirenia海牛,0.018769,0.016703,-0.002066
+Eigenvector,Coffee-Time,0.007887,0.005487,-0.0024
+Eigenvector,Charlene-Liu-查理,0.039567,0.036955,-0.002612
+Eigenvector,Ines-Wang,0.006392,0.003582,-0.00281
+Eigenvector,那個女生-Kiki,0.095416,0.092309,-0.003107
+Eigenvector,3cTim哥生活的日常,0.038102,0.034982,-0.00312
+Eigenvector,痘疤醫生---莊盈彥醫師,0.010978,0.007683,-0.003295
+Eigenvector,鵝鵝就是鵝鵝,0.005503,0.001998,-0.003505
+Eigenvector,Ian&Eric,0.102319,0.098791,-0.003528
+Eigenvector,三原慧悟-Sanyuan_JAPAN,0.060544,0.056935,-0.003609
+Eigenvector,安啾咪,0.112921,0.109163,-0.003758
+Eigenvector,羅小白,0.017478,0.013336,-0.004142
+Eigenvector,阿淇博士-Dr.Achi,0.014923,0.010768,-0.004155
+Eigenvector,啾啾妹-by-LIIN,0.042324,0.037891,-0.004433
+Eigenvector,邱沁宜,0.004719,0.0,-0.004719
+Eigenvector,黃帝筱清Virus,0.010764,0.006034,-0.00473
+Eigenvector,丁特-Dinter,0.061249,0.055759,-0.00549
+Eigenvector,好味小姐,0.059175,0.0536,-0.005575
+Eigenvector,Emma艾瑪,0.016842,0.011154,-0.005688
+Eigenvector,崔咪Tramy,0.050869,0.044964,-0.005905
+Eigenvector,麻糬爸,0.017828,0.011868,-0.00596
+Eigenvector,台灣妞韓國媳,0.027462,0.021451,-0.006011
+Eigenvector,胡子Huz,0.059841,0.053829,-0.006012
+Eigenvector,Ru's-Piano-Ru味春捲,0.054331,0.047946,-0.006385
+Eigenvector,泥泥汝niniru,0.073682,0.066831,-0.006851
+Eigenvector,小象愛出門,0.024924,0.017834,-0.00709
+Eigenvector,瑀熙-Yuci,0.085858,0.078722,-0.007136
+Eigenvector,村子裡的凱莉哥,0.009232,0.001552,-0.00768
+Eigenvector,傲嬌爸的養貓日常,0.016569,0.008506,-0.008063
+Eigenvector,Ciao!-Kitchen,0.012426,0.004326,-0.0081
+Eigenvector,Sunnie-陸筱晴,0.027462,0.018868,-0.008594
+Eigenvector,貓貓蟲-咖波,0.046901,0.038175,-0.008726
+Eigenvector,木曜4超玩,0.067432,0.0585,-0.008932
+Eigenvector,Sandy-珊迪,0.081899,0.072946,-0.008953
+Eigenvector,我得了一種吃菜就會死的病-微疼,0.063415,0.054433,-0.008982
+Eigenvector,阿慈車庫-Dream-garage,0.015963,0.006413,-0.00955
+Eigenvector,Onion-man-洋蔥先生與阿文,0.151008,0.141298,-0.00971
+Eigenvector,Gary蓋瑞,0.012036,0.001832,-0.010204
+Eigenvector,紫玥桃,0.010325,0.0,-0.010325
+Eigenvector,黃小米-Mii,0.042696,0.032268,-0.010428
+Eigenvector,High咖-邱志恒,0.073147,0.062309,-0.010838
+Eigenvector,Campfire營火部落,0.02852,0.017539,-0.010981
+Eigenvector,電瀨少女-女孩的科技日常,0.044477,0.033339,-0.011138
+Eigenvector,艾爾文,0.01273,0.001242,-0.011488
+Eigenvector,LoganDBeck-小貝,0.025477,0.013714,-0.011763
+Eigenvector,飽妮,0.097213,0.084981,-0.012232
+Eigenvector,Men's-Game-玩物誌,0.038648,0.026002,-0.012646
+Eigenvector,77老大,0.088868,0.075594,-0.013274
+Eigenvector,人類超有病-Baxuan,0.07783,0.064513,-0.013317
+Eigenvector,大H-陳建昕,0.033178,0.018967,-0.014211
+Eigenvector,尤汐伯夷,0.018417,0.003817,-0.0146
+Eigenvector,MaoMaoTV,0.038632,0.023816,-0.014816
+Eigenvector,鐵牛-Ironbull,0.144111,0.128748,-0.015363
+Eigenvector,辣媽Shania,0.01842,0.002803,-0.015617
+Eigenvector,豹子腿方昶詠,0.036942,0.020989,-0.015953
+Eigenvector,Candy-孟潔,0.034919,0.018699,-0.01622
+Eigenvector,彼得爸與蘇珊媽,0.059781,0.04311,-0.016671
+Eigenvector,吃貨豪豪,0.038867,0.022178,-0.016689
+Eigenvector,強運少女日本日記RU-in-Japan/,0.041876,0.024922,-0.016954
+Eigenvector,鹿人,0.070386,0.052825,-0.017561
+Eigenvector,兔女狼,0.025894,0.007239,-0.018655
+Eigenvector,林進-飛醺卑鄙-fashion-baby,0.103399,0.084358,-0.019041
+Eigenvector,小葵-XiaoKui,0.076031,0.056289,-0.019742
+Eigenvector,鬧著玩娛樂,0.027497,0.007719,-0.019778
+Eigenvector,MR.JOE-HOBBY.tv,0.055112,0.034692,-0.02042
+Eigenvector,那那大師,0.079245,0.057851,-0.021394
+Eigenvector,可可酒精,0.041771,0.020076,-0.021695
+Eigenvector,星期天,0.077959,0.054667,-0.023292
+Eigenvector,Patti-Huang,0.026972,0.003405,-0.023567
+Eigenvector,超認真少年-I'm-Serious,0.085808,0.061913,-0.023895
+Eigenvector,PanSci-泛科學,0.036851,0.012329,-0.024522
+Eigenvector,上發條俱樂部,0.030792,0.005778,-0.025014
+Eigenvector,林淑芬2.0,0.029188,0.003065,-0.026123
+Eigenvector,我是阿樂-林妤臻,0.134527,0.107081,-0.027446
+Eigenvector,三個麻瓜,0.056957,0.029436,-0.027521
+Eigenvector,崔&雪莉&Jon,0.031295,0.002289,-0.029006
+Eigenvector,周小葳,0.044554,0.015159,-0.029395
+Eigenvector,Mom-&-Dad,0.046947,0.016858,-0.030089
+Eigenvector,喪屍老爸,0.047842,0.017363,-0.030479
+Eigenvector,厭世甜點店,0.066603,0.032962,-0.033641
+Eigenvector,台灣吧,0.055807,0.016571,-0.039236
+Eigenvector,HahaTai-哈哈台,0.088586,0.046466,-0.04212
+Eigenvector,泱泱LYNN,0.079765,0.037376,-0.042389
+Eigenvector,處女座媽媽的瑣碎日常,0.04899,0.003563,-0.045427
+Eigenvector,肉比頭Zoebitalk,0.10895,0.053075,-0.055875
+Eigenvector,Bobo-TV,0.072292,0.010519,-0.061773
+Eigenvector,希露弟弟啃雞腿,0.095933,0.020086,-0.075847
+Eigenvector,愛里,0.130027,0.052062,-0.077965
+Local Clustering,莊政威-Cliff-Chuang,0.333333,0.4,0.066667
+Local Clustering,莫彩曦Hailey,0.433824,0.477733,0.043909
+Local Clustering,黃帝筱清Virus,0.285714,0.326923,0.041209
+Local Clustering,依梨,0.571429,0.607843,0.036414
+Local Clustering,那對夫妻,0.2,0.220149,0.020149
+Local Clustering,麻糬爸,0.423077,0.443182,0.020105
+Local Clustering,阿淇博士-Dr.Achi,0.527778,0.547619,0.019841
+Local Clustering,有璟妍精요찡옌찡,0.527273,0.546154,0.018881
+Local Clustering,崔咪Tramy,0.416667,0.429594,0.012927
+Local Clustering,那那大師,0.387604,0.397652,0.010048
+Local Clustering,啾啾妹-by-LIIN,0.528986,0.53539,0.006404
+Local Clustering,Peter-Su,0.573529,0.578067,0.004538
+Local Clustering,百變沛莉-Peri,0.417582,0.418719,0.001137
+Local Clustering,Ru's-Piano-Ru味春捲,0.448276,0.447692,-0.000584
+Local Clustering,阿啾繪圖同萌,0.541667,0.54065,-0.001017
+Local Clustering,羚小鹿,0.487179,0.484234,-0.002945
+Local Clustering,BlaireChen-左撇子,0.475034,0.471412,-0.003622
+Local Clustering,白癡公主,0.359508,0.355395,-0.004113
+Local Clustering,鬧著玩娛樂,0.575758,0.571429,-0.004329
+Local Clustering,豹子腿方昶詠,0.344203,0.339383,-0.00482
+Local Clustering,連環泡有芒果,0.4,0.394737,-0.005263
+Local Clustering,Ian&Eric,0.449158,0.443222,-0.005936
+Local Clustering,籃靖玟,0.428571,0.422125,-0.006446
+Local Clustering,魔術Channel---Davio,0.244444,0.237931,-0.006513
+Local Clustering,cheap-鄭才暐,0.476667,0.469739,-0.006928
+Local Clustering,Candy-孟潔,0.363333,0.355556,-0.007777
+Local Clustering,飽妮,0.533688,0.523894,-0.009794
+Local Clustering,一隻阿圓,0.370679,0.359655,-0.011024
+Local Clustering,大H-陳建昕,0.354978,0.343091,-0.011887
+Local Clustering,Sunnie-陸筱晴,0.329004,0.31694,-0.012064
+Local Clustering,元-元,0.566502,0.554103,-0.012399
+Local Clustering,人類超有病-Baxuan,0.445455,0.432493,-0.012962
+Local Clustering,Andy老師,0.404209,0.390231,-0.013978
+Local Clustering,Cindy-H,0.615385,0.601093,-0.014292
+Local Clustering,Charlene-Liu-查理,0.321839,0.307377,-0.014462
+Local Clustering,丁特-Dinter,0.438503,0.423459,-0.015044
+Local Clustering,融融歷險記-Ben’s-Adventure,0.304762,0.289216,-0.015546
+Local Clustering,GINA-HELLO!,0.350505,0.332415,-0.01809
+Local Clustering,我得了一種吃菜就會死的病-微疼,0.402564,0.383714,-0.01885
+Local Clustering,泥泥汝niniru,0.413068,0.394181,-0.018887
+Local Clustering,SMG-Sirenia海牛,0.371795,0.352459,-0.019336
+Local Clustering,阿翰po影片,0.358577,0.339032,-0.019545
+Local Clustering,林萱-Shiuan,0.506938,0.487371,-0.019567
+Local Clustering,黃大謙,0.453199,0.432436,-0.020763
+Local Clustering,LoganDBeck-小貝,0.5,0.478632,-0.021368
+Local Clustering,許允樂的老兵魂,0.492578,0.470255,-0.022323
+Local Clustering,電瀨少女-女孩的科技日常,0.510823,0.487939,-0.022884
+Local Clustering,HOOK,0.46532,0.44165,-0.02367
+Local Clustering,滴妹,0.353671,0.329468,-0.024203
+Local Clustering,蔡阿嘎,0.426573,0.402292,-0.024281
+Local Clustering,廉傑克曼,0.328954,0.304624,-0.02433
+Local Clustering,Sandy-&-Mandy,0.47619,0.45082,-0.02537
+Local Clustering,那些電影教我的事,0.342857,0.317391,-0.025466
+Local Clustering,瑀熙-Yuci,0.430851,0.405004,-0.025847
+Local Clustering,廚佛瑞德Fred,0.518431,0.491312,-0.027119
+Local Clustering,Aries艾瑞絲,0.444082,0.416868,-0.027214
+Local Clustering,紀卜心-Kimi,0.408881,0.381425,-0.027456
+Local Clustering,Meg-今天穿什麼,0.57931,0.551661,-0.027649
+Local Clustering,Men's-Game-玩物誌,0.4329,0.404372,-0.028528
+Local Clustering,可可酒精,0.495238,0.46496,-0.030278
+Local Clustering,強運少女日本日記RU-in-Japan/,0.521739,0.49076,-0.030979
+Local Clustering,志祺七七,0.423559,0.390881,-0.032678
+Local Clustering,阿滴英文,0.262016,0.228893,-0.033123
+Local Clustering,鐵牛-Ironbull,0.394358,0.361194,-0.033164
+Local Clustering,囂搞-Shaogao,0.5,0.466606,-0.033394
+Local Clustering,Ciao!-Kitchen,0.571429,0.537037,-0.034392
+Local Clustering,Emma艾瑪,0.363636,0.328767,-0.034869
+Local Clustering,Goris-Sky,0.5,0.465116,-0.034884
+Local Clustering,Evelyn-Chen-理科太太,0.574468,0.537131,-0.037337
+Local Clustering,Yun-Chou,0.419712,0.382328,-0.037384
+Local Clustering,林進-飛醺卑鄙-fashion-baby,0.437992,0.400172,-0.03782
+Local Clustering,魚乾,0.411204,0.372392,-0.038812
+Local Clustering,陳彥婷,0.512229,0.473216,-0.039013
+Local Clustering,77老大,0.464385,0.424865,-0.03952
+Local Clustering,痘疤醫生---莊盈彥醫師,0.428571,0.388889,-0.039682
+Local Clustering,貓貓蟲-咖波,0.526154,0.486292,-0.039862
+Local Clustering,我是阿樂-林妤臻,0.434284,0.394237,-0.040047
+Local Clustering,Coffee-Time,0.25,0.209302,-0.040698
+Local Clustering,千千進食中,0.353008,0.311956,-0.041052
+Local Clustering,Natalie吳斐莉,0.339972,0.298668,-0.041304
+Local Clustering,人生肥宅x尊,0.666667,0.625,-0.041667
+Local Clustering,英雄日常Heroisme,0.607143,0.564706,-0.042437
+Local Clustering,Onion-man-洋蔥先生與阿文,0.381512,0.338897,-0.042615
+Local Clustering,Joeman,0.314696,0.272018,-0.042678
+Local Clustering,小凱老師,0.362637,0.319277,-0.04336
+Local Clustering,愛莉莎莎-Alisasa,0.408612,0.364946,-0.043666
+Local Clustering,尤汐伯夷,0.488889,0.444444,-0.044445
+Local Clustering,琳妲-林羿禎,0.380282,0.335715,-0.044567
+Local Clustering,嘎嫂二伯,0.55279,0.507871,-0.044919
+Local Clustering,恩熙俊-aka-MC-Jeng,0.627586,0.58209,-0.045496
+Local Clustering,咪妃Julia,0.449502,0.403312,-0.04619
+Local Clustering,見習網美小吳,0.487639,0.440824,-0.046815
+Local Clustering,Gary蓋瑞,0.380952,0.333333,-0.047619
+Local Clustering,J-Bao賤葆,0.5,0.452288,-0.047712
+Local Clustering,大蛇丸,0.441449,0.393733,-0.047716
+Local Clustering,How-Fun-如何爽,0.39193,0.34359,-0.04834
+Local Clustering,蔡哥,0.412605,0.36362,-0.048985
+Local Clustering,牛排,0.599114,0.549263,-0.049851
+Local Clustering,Jason-Chen-陳以桐,0.2,0.15,-0.05
+Local Clustering,小熊-Yuniko,0.615789,0.565789,-0.05
+Local Clustering,小葵-XiaoKui,0.391304,0.340711,-0.050593
+Local Clustering,Patti-Huang,0.327485,0.276442,-0.051043
+Local Clustering,希露弟弟啃雞腿,0.417997,0.366704,-0.051293
+Local Clustering,黃阿瑪的後宮生活,0.431933,0.380262,-0.051671
+Local Clustering,那個女生-Kiki,0.551691,0.5,-0.051691
+Local Clustering,紫玥桃,0.321429,0.267857,-0.053572
+Local Clustering,關韶文,0.565854,0.511807,-0.054047
+Local Clustering,蕭志瑋,0.552419,0.498086,-0.054333
+Local Clustering,周小葳,0.452308,0.397912,-0.054396
+Local Clustering,這群人TGOP,0.411111,0.356633,-0.054478
+Local Clustering,健人蓋伊,0.573333,0.518644,-0.054689
+Local Clustering,江老師,0.377016,0.322261,-0.054755
+Local Clustering,鹿人,0.522523,0.46764,-0.054883
+Local Clustering,這群人-尼克,0.481549,0.426586,-0.054963
+Local Clustering,卡特-Kart,0.499113,0.443738,-0.055375
+Local Clustering,鵝鵝就是鵝鵝,0.333333,0.277778,-0.055555
+Local Clustering,MaoMaoTV,0.510526,0.454942,-0.055584
+Local Clustering,找蔬食-Traveggo,0.542484,0.486842,-0.055642
+Local Clustering,Sandy-珊迪,0.454545,0.398891,-0.055654
+Local Clustering,PEETA葛格,0.496471,0.437913,-0.058558
+Local Clustering,羅小白,0.466667,0.408046,-0.058621
+Local Clustering,小象愛出門,0.538462,0.478916,-0.059546
+Local Clustering,High咖-邱志恒,0.552941,0.493274,-0.059667
+Local Clustering,胡子Huz,0.502674,0.442605,-0.060069
+Local Clustering,這群人-董仔,0.413608,0.353074,-0.060534
+Local Clustering,IFBB-Pro-Lin-Ching-Chieh-林敬傑,0.545455,0.484778,-0.060677
+Local Clustering,KEOKI-BLACK布萊克薛薛,0.552632,0.491892,-0.06074
+Local Clustering,Ines-Wang,0.428571,0.367647,-0.060924
+Local Clustering,星期天,0.444075,0.383139,-0.060936
+Local Clustering,現在宅知道,0.568627,0.50731,-0.061317
+Local Clustering,含羞草日記,0.450653,0.388745,-0.061908
+Local Clustering,好味小姐,0.489919,0.42773,-0.062189
+Local Clustering,愛里,0.427364,0.364706,-0.062658
+Local Clustering,安啾咪,0.511278,0.448205,-0.063073
+Local Clustering,3cTim哥生活的日常,0.521053,0.457282,-0.063771
+Local Clustering,貝莉莓,0.586694,0.521861,-0.064833
+Local Clustering,HahaTai-哈哈台,0.45656,0.391195,-0.065365
+Local Clustering,Campfire營火部落,0.441176,0.375367,-0.065809
+Local Clustering,Mom-&-Dad,0.37931,0.313401,-0.065909
+Local Clustering,小尾巴,0.469697,0.402837,-0.06686
+Local Clustering,欸你這週要幹嘛,0.502357,0.43467,-0.067687
+Local Clustering,木曜4超玩,0.664516,0.595679,-0.068837
+Local Clustering,魯蛋的頻道,0.576923,0.507576,-0.069347
+Local Clustering,蛋事超有事EggThings,0.857143,0.785714,-0.071429
+Local Clustering,我是老爸-我不要當爸!,0.458462,0.386207,-0.072255
+Local Clustering,小A辣,0.652381,0.57953,-0.072851
+Local Clustering,泱泱LYNN,0.671429,0.59561,-0.075819
+Local Clustering,黃氏兄弟,0.460888,0.383721,-0.077167
+Local Clustering,三原慧悟-Sanyuan_JAPAN,0.581281,0.503763,-0.077518
+Local Clustering,台灣妞韓國媳,0.551282,0.470297,-0.080985
+Local Clustering,Lilyflute長笛姐姐,0.333333,0.25,-0.083333
+Local Clustering,Linzin-阿哲,0.833333,0.75,-0.083333
+Local Clustering,黃山料,0.5,0.416667,-0.083333
+Local Clustering,超粒方,0.782051,0.698718,-0.083333
+Local Clustering,肉比頭Zoebitalk,0.439548,0.354919,-0.084629
+Local Clustering,PanSci-泛科學,0.393333,0.308,-0.085333
+Local Clustering,丹妮婊姐,0.490476,0.403968,-0.086508
+Local Clustering,Six-Wang,0.513415,0.426643,-0.086772
+Local Clustering,Bobo-TV,0.54127,0.453374,-0.087896
+Local Clustering,黃小米-Mii,0.455026,0.366588,-0.088438
+Local Clustering,超認真少年-I'm-Serious,0.520085,0.430124,-0.089961
+Local Clustering,蔡桃貴,0.703704,0.613164,-0.09054
+Local Clustering,三個麻瓜,0.485057,0.391573,-0.093484
+Local Clustering,彼得爸與蘇珊媽,0.420677,0.326312,-0.094365
+Local Clustering,鼻妹的廢話亂畫,0.513834,0.41681,-0.097024
+Local Clustering,豆漿--Soybean-Milk,0.672727,0.573913,-0.098814
+Local Clustering,MR.JOE-HOBBY.tv,0.766798,0.664271,-0.102527
+Local Clustering,崔&雪莉&Jon,0.45098,0.348404,-0.102576
+Local Clustering,林淑芬2.0,0.5,0.393491,-0.106509
+Local Clustering,厭世甜點店,0.48254,0.375796,-0.106744
+Local Clustering,處女座媽媽的瑣碎日常,0.441379,0.333333,-0.108046
+Local Clustering,傲嬌爸的養貓日常,0.666667,0.555556,-0.111111
+Local Clustering,村子裡的凱莉哥,0.416667,0.301887,-0.11478
+Local Clustering,柴犬Nana和阿楞的一天,0.533333,0.411111,-0.122222
+Local Clustering,吃貨豪豪,0.596491,0.468434,-0.128057
+Local Clustering,喪屍老爸,0.619048,0.490591,-0.128457
+Local Clustering,上發條俱樂部,0.415205,0.282313,-0.132892
+Local Clustering,艾爾文,0.6,0.466667,-0.133333
+Local Clustering,台灣吧,0.7,0.560945,-0.139055
+Local Clustering,兔女狼,0.571429,0.432331,-0.139098
+Local Clustering,阿慈車庫-Dream-garage,0.4,0.25,-0.15
+Local Clustering,辣媽Shania,0.555556,0.375,-0.180556
+Local Clustering,虎麗笑嗨嗨,1.0,0.5,-0.5
