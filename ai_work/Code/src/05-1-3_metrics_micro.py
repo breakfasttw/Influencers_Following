@@ -20,11 +20,20 @@ def compute_micro_metrics(graphs, ordered_influencers, metric_specs, graph_utils
     zero_degree_set = set(graphs.zero_degree_nodes)
     micro_metrics = {node: {} for node in ordered_influencers}
 
-    # 下列四個指標不排除 0-Degree，且保留追蹤方向。
+    # In / Out Degree 固定使用 directed full graph
     in_degree_dict = dict(graphs.G_full_dir.in_degree())
     out_degree_dict = dict(graphs.G_full_dir.out_degree())
+    # degree_dict = dict(graphs.G_full_undir.degree())
+    
+    # Degree 依 config 決定 directed / undirected
+    degree_spec = metric_specs["Degree"]
+    degree_graph = graph_utils.select_graph_from_bundle(
+        graphs, degree_spec
+    )
+    degree_dict = dict(degree_graph.degree())
 
     mutual_dict = {node: 0 for node in ordered_influencers}
+
     for u, v in graphs.G_full_dir.edges():
         if graphs.G_full_dir.has_edge(v, u):
             mutual_dict[u] += 1
@@ -33,6 +42,7 @@ def compute_micro_metrics(graphs, ordered_influencers, metric_specs, graph_utils
         in_degree = in_degree_dict.get(node, 0)
         micro_metrics[node]["in_degree"] = in_degree
         micro_metrics[node]["out_degree"] = out_degree_dict.get(node, 0)
+        micro_metrics[node]["degree"] = degree_dict.get(node, 0)
         micro_metrics[node]["mutual"] = mutual_dict.get(node, 0)
         # Network_Influence_Score 公式：被追蹤數 / (母體人數 - 1)。
         micro_metrics[node]["network_influence_score"] = round(
@@ -40,6 +50,8 @@ def compute_micro_metrics(graphs, ordered_influencers, metric_specs, graph_utils
         )
 
     # 下列中心性/聚類指標由規格表控制 full/filtered、有向/無向與加權方式。
+
+    # betweenness
     betweenness_spec = metric_specs["Betweenness_Centrality"]
     betweenness_graph = graph_utils.select_graph_from_bundle(
         graphs, betweenness_spec
@@ -50,20 +62,20 @@ def compute_micro_metrics(graphs, ordered_influencers, metric_specs, graph_utils
     betweenness_dict = nx.betweenness_centrality(
         betweenness_graph, weight=betweenness_weight
     )
-
+    # local_clustering
     clustering_spec = metric_specs["Local_Clustering_Coefficient"]
     clustering_graph = graph_utils.select_graph_from_bundle(
         graphs, clustering_spec
     )
     clustering_weight = graph_utils.get_weight_argument(clustering_spec)
     local_clustering_dict = nx.clustering(clustering_graph, weight=clustering_weight)
-
+    # corenes
     coreness_spec = metric_specs["Core-periphery_Coreness"]
     coreness_graph = graph_utils.select_graph_from_bundle(
         graphs, coreness_spec
     )
     coreness_dict = nx.core_number(coreness_graph)
-
+    # eigenvector
     eigenvector_spec = metric_specs["Eigenvector_Centrality"]
     eigenvector_graph = graph_utils.select_graph_from_bundle(
         graphs, eigenvector_spec
@@ -133,6 +145,9 @@ def assemble_metrics_dataframe(master_df, ordered_influencers, micro_metrics, at
             ],
             "Out_Degree (主動追蹤數)": [
                 micro_metrics[n]["out_degree"] for n in ordered_influencers
+            ],
+            "Degree (度數)": [
+                micro_metrics[n]["degree"] for n in ordered_influencers
             ],
             "Mutual_Follow (互追數)": [
                 micro_metrics[n]["mutual"] for n in ordered_influencers

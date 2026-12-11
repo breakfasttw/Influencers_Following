@@ -9,6 +9,7 @@
       "metrics": {
         "in_degree": 46,
         "out_degree": 46,
+        "degree": 50,
         "mutual": 42,
         "between_centrality": 0.009331,
         "Eigenvector Centrality": 0.103363,
@@ -33,6 +34,7 @@
       "metrics": {
         "in_degree": 53,
         "out_degree": 8,
+        "degree": 53,
         "mutual": 8,
         "between_centrality": 0.002154,
         "Eigenvector Centrality": 0.112576,
@@ -57,6 +59,7 @@
       "metrics": {
         "in_degree": 94,
         "out_degree": 86,
+        "degree": 102,
         "mutual": 78,
         "between_centrality": 0.0537,
         "Eigenvector Centrality": 0.173567,
@@ -81,6 +84,7 @@
       "metrics": {
         "in_degree": 60,
         "out_degree": 65,
+        "degree": 72,
         "mutual": 53,
         "between_centrality": 0.027817,
         "Eigenvector Centrality": 0.119854,
@@ -105,6 +109,7 @@
       "metrics": {
         "in_degree": 36,
         "out_degree": 2,
+        "degree": 36,
         "mutual": 2,
         "between_centrality": 0.000229,
         "Eigenvector Centrality": 0.069791,
@@ -129,6 +134,7 @@
       "metrics": {
         "in_degree": 23,
         "out_degree": 44,
+        "degree": 48,
         "mutual": 19,
         "between_centrality": 0.00436,
         "Eigenvector Centrality": 0.046466,
@@ -153,6 +159,7 @@
       "metrics": {
         "in_degree": 30,
         "out_degree": 22,
+        "degree": 32,
         "mutual": 20,
         "between_centrality": 0.005045,
         "Eigenvector Centrality": 0.077217,
@@ -177,6 +184,7 @@
       "metrics": {
         "in_degree": 65,
         "out_degree": 54,
+        "degree": 71,
         "mutual": 48,
         "between_centrality": 0.012182,
         "Eigenvector Centrality": 0.141262,
@@ -201,6 +209,7 @@
       "metrics": {
         "in_degree": 44,
         "out_degree": 49,
+        "degree": 53,
         "mutual": 40,
         "between_centrality": 0.017004,
         "Eigenvector Centrality": 0.097121,
@@ -225,6 +234,7 @@
       "metrics": {
         "in_degree": 111,
         "out_degree": 119,
+        "degree": 130,
         "mutual": 100,
         "between_centrality": 0.110309,
         "Eigenvector Centrality": 0.201272,
@@ -249,6 +259,7 @@
       "metrics": {
         "in_degree": 46,
         "out_degree": 70,
+        "degree": 74,
         "mutual": 42,
         "between_centrality": 0.013093,
         "Eigenvector Centrality": 0.107081,
@@ -273,6 +284,7 @@
       "metrics": {
         "in_degree": 72,
         "out_degree": 74,
+        "degree": 92,
         "mutual": 54,
         "between_centrality": 0.033339,
         "Eigenvector Centrality": 0.152058,
@@ -297,6 +309,7 @@
       "metrics": {
         "in_degree": 66,
         "out_degree": 73,
+        "degree": 85,
         "mutual": 54,
         "between_centrality": 0.017975,
         "Eigenvector Centrality": 0.154804,
@@ -321,6 +334,7 @@
       "metrics": {
         "in_degree": 50,
         "out_degree": 47,
+        "degree": 52,
         "mutual": 45,
         "between_centrality": 0.008328,
         "Eigenvector Centrality": 0.116631,
@@ -345,6 +359,7 @@
       "metrics": {
         "in_degree": 43,
         "out_degree": 49,
+        "degree": 57,
         "mutual": 35,
         "between_centrality": 0.00642,
         "Eigenvector Centrality": 0.109163,
@@ -369,6 +384,7 @@
       "metrics": {
         "in_degree": 67,
         "out_degree": 83,
+        "degree": 89,
         "mutual": 61,
         "between_centrality": 0.029431,
         "Eigenvector Centrality": 0.141298,
@@ -393,6 +409,7 @@
       "metrics": {
         "in_degree": 41,
         "out_degree": 43,
+        "degree": 51,
         "mutual": 33,
         "between_centrality": 0.00672,
         "Eigenvector Centrality": 0.10627,
@@ -417,6 +434,7 @@
       "metrics": {
         "in_degree": 76,
         "out_degree": 43,
+        "degree": 78,
         "mutual": 41,
         "between_centrality": 0.014383,
         "Eigenvector Centrality": 0.166088,
@@ -441,6 +459,7 @@
       "metrics": {
         "in_degree": 70,
         "out_degree": 79,
+        "degree": 85,
         "mutual": 64,
         "between_centrality": 0.021799,
         "Eigenvector Centrality": 0.164186,
@@ -465,6 +484,7 @@
       "metrics": {
         "in_degree": 8,
         "out_degree": 6,
+        "degree": 8,
         "mutual": 6,
         "between_centrality": 6e-05,
         "Eigenvector Centrality": 0.018124,
@@ -489,6 +509,7 @@
       "metrics": {
         "in_degree": 26,
         "out_degree": 60,
+        "degree": 60,
         "mutual": 26,
         "between_centrality": 0.006292,
         "Eigenvector Centrality": 0.053075,
@@ -513,6 +534,7 @@
       "metrics": {
         "in_degree": 23,
         "out_degree": 31,
+        "degree": 34,
         "mutual": 20,
         "between_centrality": 0.003009,
         "Eigenvector Centrality": 0.055759,
@@ -537,6 +559,7 @@
       "metrics": {
         "in_degree": 26,
         "out_degree": 34,
+        "degree": 40,
         "mutual": 20,
         "between_centrality": 0.005143,
         "Eigenvector Centrality": 0.054433,
@@ -561,6 +584,7 @@
       "metrics": {
         "in_degree": 26,
         "out_degree": 27,
+        "degree": 34,
         "mutual": 19,
         "between_centrality": 0.002631,
         "Eigenvector Centrality": 0.053829,
@@ -585,6 +609,7 @@
       "metrics": {
         "in_degree": 37,
         "out_degree": 39,
+        "degree": 41,
         "mutual": 35,
         "between_centrality": 0.006019,
         "Eigenvector Centrality": 0.080899,
@@ -609,6 +634,7 @@
       "metrics": {
         "in_degree": 29,
         "out_degree": 39,
+        "degree": 44,
         "mutual": 24,
         "between_centrality": 0.003959,
         "Eigenvector Centrality": 0.061913,
@@ -633,6 +659,7 @@
       "metrics": {
         "in_degree": 26,
         "out_degree": 18,
+        "degree": 32,
         "mutual": 12,
         "between_centrality": 0.00375,
         "Eigenvector Centrality": 0.0536,
@@ -657,6 +684,7 @@
       "metrics": {
         "in_degree": 35,
         "out_degree": 42,
+        "degree": 46,
         "mutual": 31,
         "between_centrality": 0.004046,
         "Eigenvector Centrality": 0.092309,
@@ -681,6 +709,7 @@
       "metrics": {
         "in_degree": 74,
         "out_degree": 8,
+        "degree": 76,
         "mutual": 6,
         "between_centrality": 0.00173,
         "Eigenvector Centrality": 0.147997,
@@ -705,6 +734,7 @@
       "metrics": {
         "in_degree": 58,
         "out_degree": 75,
+        "degree": 83,
         "mutual": 50,
         "between_centrality": 0.018644,
         "Eigenvector Centrality": 0.128748,
@@ -729,6 +759,7 @@
       "metrics": {
         "in_degree": 16,
         "out_degree": 17,
+        "degree": 20,
         "mutual": 13,
         "between_centrality": 0.000783,
         "Eigenvector Centrality": 0.034982,
@@ -753,6 +784,7 @@
       "metrics": {
         "in_degree": 13,
         "out_degree": 21,
+        "degree": 22,
         "mutual": 12,
         "between_centrality": 0.003338,
         "Eigenvector Centrality": 0.026002,
@@ -777,6 +809,7 @@
       "metrics": {
         "in_degree": 20,
         "out_degree": 0,
+        "degree": 20,
         "mutual": 0,
         "between_centrality": 0.0,
         "Eigenvector Centrality": 0.044256,
@@ -801,6 +834,7 @@
       "metrics": {
         "in_degree": 29,
         "out_degree": 43,
+        "degree": 46,
         "mutual": 26,
         "between_centrality": 0.021648,
         "Eigenvector Centrality": 0.056289,
@@ -825,6 +859,7 @@
       "metrics": {
         "in_degree": 16,
         "out_degree": 15,
+        "degree": 22,
         "mutual": 9,
         "between_centrality": 0.005518,
         "Eigenvector Centrality": 0.033339,
@@ -849,6 +884,7 @@
       "metrics": {
         "in_degree": 34,
         "out_degree": 34,
+        "degree": 48,
         "mutual": 20,
         "between_centrality": 0.009618,
         "Eigenvector Centrality": 0.078722,
@@ -873,6 +909,7 @@
       "metrics": {
         "in_degree": 54,
         "out_degree": 31,
+        "degree": 57,
         "mutual": 28,
         "between_centrality": 0.004764,
         "Eigenvector Centrality": 0.111315,
@@ -897,6 +934,7 @@
       "metrics": {
         "in_degree": 44,
         "out_degree": 0,
+        "degree": 44,
         "mutual": 0,
         "between_centrality": 0.0,
         "Eigenvector Centrality": 0.093981,
@@ -921,6 +959,7 @@
       "metrics": {
         "in_degree": 10,
         "out_degree": 18,
+        "degree": 25,
         "mutual": 3,
         "between_centrality": 0.00107,
         "Eigenvector Centrality": 0.012329,
@@ -945,6 +984,7 @@
       "metrics": {
         "in_degree": 22,
         "out_degree": 8,
+        "degree": 22,
         "mutual": 8,
         "between_centrality": 0.000557,
         "Eigenvector Centrality": 0.045168,
@@ -969,6 +1009,7 @@
       "metrics": {
         "in_degree": 25,
         "out_degree": 40,
+        "degree": 43,
         "mutual": 22,
         "between_centrality": 0.004527,
         "Eigenvector Centrality": 0.054667,
@@ -993,6 +1034,7 @@
       "metrics": {
         "in_degree": 24,
         "out_degree": 24,
+        "degree": 28,
         "mutual": 20,
         "between_centrality": 0.002572,
         "Eigenvector Centrality": 0.053837,
@@ -1017,6 +1059,7 @@
       "metrics": {
         "in_degree": 14,
         "out_degree": 32,
+        "degree": 36,
         "mutual": 10,
         "between_centrality": 0.000534,
         "Eigenvector Centrality": 0.037376,
@@ -1041,6 +1084,7 @@
       "metrics": {
         "in_degree": 19,
         "out_degree": 16,
+        "degree": 23,
         "mutual": 12,
         "between_centrality": 0.003601,
         "Eigenvector Centrality": 0.041538,
@@ -1065,6 +1109,7 @@
       "metrics": {
         "in_degree": 12,
         "out_degree": 20,
+        "degree": 23,
         "mutual": 9,
         "between_centrality": 0.000316,
         "Eigenvector Centrality": 0.034692,
@@ -1089,6 +1134,7 @@
       "metrics": {
         "in_degree": 26,
         "out_degree": 28,
+        "degree": 30,
         "mutual": 24,
         "between_centrality": 0.00138,
         "Eigenvector Centrality": 0.070971,
@@ -1113,6 +1159,7 @@
       "metrics": {
         "in_degree": 28,
         "out_degree": 15,
+        "degree": 32,
         "mutual": 11,
         "between_centrality": 0.001071,
         "Eigenvector Centrality": 0.06543,
@@ -1137,6 +1184,7 @@
       "metrics": {
         "in_degree": 14,
         "out_degree": 13,
+        "degree": 18,
         "mutual": 9,
         "between_centrality": 0.000374,
         "Eigenvector Centrality": 0.028898,
@@ -1161,6 +1209,7 @@
       "metrics": {
         "in_degree": 37,
         "out_degree": 28,
+        "degree": 38,
         "mutual": 27,
         "between_centrality": 0.019827,
         "Eigenvector Centrality": 0.079612,
@@ -1185,6 +1234,7 @@
       "metrics": {
         "in_degree": 28,
         "out_degree": 41,
+        "degree": 43,
         "mutual": 26,
         "between_centrality": 0.006987,
         "Eigenvector Centrality": 0.066831,
@@ -1209,6 +1259,7 @@
       "metrics": {
         "in_degree": 11,
         "out_degree": 6,
+        "degree": 13,
         "mutual": 4,
         "between_centrality": 0.000153,
         "Eigenvector Centrality": 0.020092,
@@ -1233,6 +1284,7 @@
       "metrics": {
         "in_degree": 34,
         "out_degree": 34,
+        "degree": 45,
         "mutual": 23,
         "between_centrality": 0.004914,
         "Eigenvector Centrality": 0.072946,
@@ -1257,6 +1309,7 @@
       "metrics": {
         "in_degree": 36,
         "out_degree": 23,
+        "degree": 43,
         "mutual": 16,
         "between_centrality": 0.001872,
         "Eigenvector Centrality": 0.091523,
@@ -1281,6 +1334,7 @@
       "metrics": {
         "in_degree": 10,
         "out_degree": 0,
+        "degree": 10,
         "mutual": 0,
         "between_centrality": 0.0,
         "Eigenvector Centrality": 0.023055,
@@ -1305,6 +1359,7 @@
       "metrics": {
         "in_degree": 14,
         "out_degree": 9,
+        "degree": 16,
         "mutual": 7,
         "between_centrality": 0.000515,
         "Eigenvector Centrality": 0.029396,
@@ -1329,6 +1384,7 @@
       "metrics": {
         "in_degree": 30,
         "out_degree": 41,
+        "degree": 45,
         "mutual": 26,
         "between_centrality": 0.00736,
         "Eigenvector Centrality": 0.064513,
@@ -1353,6 +1409,7 @@
       "metrics": {
         "in_degree": 7,
         "out_degree": 9,
+        "degree": 13,
         "mutual": 3,
         "between_centrality": 0.000264,
         "Eigenvector Centrality": 0.013714,
@@ -1377,6 +1434,7 @@
       "metrics": {
         "in_degree": 17,
         "out_degree": 23,
+        "degree": 26,
         "mutual": 14,
         "between_centrality": 0.001522,
         "Eigenvector Centrality": 0.038175,
@@ -1401,6 +1459,7 @@
       "metrics": {
         "in_degree": 19,
         "out_degree": 15,
+        "degree": 24,
         "mutual": 10,
         "between_centrality": 0.001069,
         "Eigenvector Centrality": 0.037891,
@@ -1425,6 +1484,7 @@
       "metrics": {
         "in_degree": 8,
         "out_degree": 8,
+        "degree": 8,
         "mutual": 8,
         "between_centrality": 4.5e-05,
         "Eigenvector Centrality": 0.014503,
@@ -1449,6 +1509,7 @@
       "metrics": {
         "in_degree": 24,
         "out_degree": 33,
+        "degree": 37,
         "mutual": 20,
         "between_centrality": 0.003208,
         "Eigenvector Centrality": 0.052825,
@@ -1473,6 +1534,7 @@
       "metrics": {
         "in_degree": 21,
         "out_degree": 22,
+        "degree": 25,
         "mutual": 18,
         "between_centrality": 0.001305,
         "Eigenvector Centrality": 0.050425,
@@ -1497,6 +1559,7 @@
       "metrics": {
         "in_degree": 7,
         "out_degree": 18,
+        "degree": 19,
         "mutual": 6,
         "between_centrality": 0.007045,
         "Eigenvector Centrality": 0.005778,
@@ -1521,6 +1584,7 @@
       "metrics": {
         "in_degree": 14,
         "out_degree": 29,
+        "degree": 30,
         "mutual": 13,
         "between_centrality": 0.002511,
         "Eigenvector Centrality": 0.029436,
@@ -1545,6 +1609,7 @@
       "metrics": {
         "in_degree": 23,
         "out_degree": 18,
+        "degree": 31,
         "mutual": 10,
         "between_centrality": 0.000478,
         "Eigenvector Centrality": 0.0585,
@@ -1569,6 +1634,7 @@
       "metrics": {
         "in_degree": 9,
         "out_degree": 7,
+        "degree": 11,
         "mutual": 5,
         "between_centrality": 0.000231,
         "Eigenvector Centrality": 0.022412,
@@ -1593,6 +1659,7 @@
       "metrics": {
         "in_degree": 29,
         "out_degree": 18,
+        "degree": 35,
         "mutual": 12,
         "between_centrality": 0.002144,
         "Eigenvector Centrality": 0.061458,
@@ -1617,6 +1684,7 @@
       "metrics": {
         "in_degree": 13,
         "out_degree": 0,
+        "degree": 13,
         "mutual": 0,
         "between_centrality": 0.0,
         "Eigenvector Centrality": 0.037429,
@@ -1641,6 +1709,7 @@
       "metrics": {
         "in_degree": 11,
         "out_degree": 18,
+        "degree": 19,
         "mutual": 10,
         "between_centrality": 0.000867,
         "Eigenvector Centrality": 0.022178,
@@ -1665,6 +1734,7 @@
       "metrics": {
         "in_degree": 2,
         "out_degree": 4,
+        "degree": 6,
         "mutual": 0,
         "between_centrality": 0.000122,
         "Eigenvector Centrality": 0.001242,
@@ -1689,6 +1759,7 @@
       "metrics": {
         "in_degree": 13,
         "out_degree": 5,
+        "degree": 13,
         "mutual": 5,
         "between_centrality": 0.00023,
         "Eigenvector Centrality": 0.029319,
@@ -1713,6 +1784,7 @@
       "metrics": {
         "in_degree": 17,
         "out_degree": 22,
+        "degree": 25,
         "mutual": 14,
         "between_centrality": 0.00264,
         "Eigenvector Centrality": 0.04345,
@@ -1737,6 +1809,7 @@
       "metrics": {
         "in_degree": 11,
         "out_degree": 16,
+        "degree": 17,
         "mutual": 10,
         "between_centrality": 0.002644,
         "Eigenvector Centrality": 0.017539,
@@ -1761,6 +1834,7 @@
       "metrics": {
         "in_degree": 15,
         "out_degree": 30,
+        "degree": 30,
         "mutual": 15,
         "between_centrality": 0.009595,
         "Eigenvector Centrality": 0.047946,
@@ -1785,6 +1859,7 @@
       "metrics": {
         "in_degree": 7,
         "out_degree": 22,
+        "degree": 25,
         "mutual": 4,
         "between_centrality": 0.000229,
         "Eigenvector Centrality": 0.016571,
@@ -1809,6 +1884,7 @@
       "metrics": {
         "in_degree": 18,
         "out_degree": 36,
+        "degree": 36,
         "mutual": 18,
         "between_centrality": 0.00646,
         "Eigenvector Centrality": 0.032962,
@@ -1833,6 +1909,7 @@
       "metrics": {
         "in_degree": 8,
         "out_degree": 20,
+        "degree": 22,
         "mutual": 6,
         "between_centrality": 0.000491,
         "Eigenvector Centrality": 0.017363,
@@ -1857,6 +1934,7 @@
       "metrics": {
         "in_degree": 9,
         "out_degree": 8,
+        "degree": 13,
         "mutual": 4,
         "between_centrality": 0.000141,
         "Eigenvector Centrality": 0.011868,
@@ -1881,6 +1959,7 @@
       "metrics": {
         "in_degree": 30,
         "out_degree": 24,
+        "degree": 33,
         "mutual": 21,
         "between_centrality": 0.007897,
         "Eigenvector Centrality": 0.064235,
@@ -1905,6 +1984,7 @@
       "metrics": {
         "in_degree": 5,
         "out_degree": 7,
+        "degree": 9,
         "mutual": 3,
         "between_centrality": 0.000104,
         "Eigenvector Centrality": 0.008506,
@@ -1929,6 +2009,7 @@
       "metrics": {
         "in_degree": 1,
         "out_degree": 10,
+        "degree": 10,
         "mutual": 1,
         "between_centrality": 2.3e-05,
         "Eigenvector Centrality": 0.003817,
@@ -1953,6 +2034,7 @@
       "metrics": {
         "in_degree": 4,
         "out_degree": 4,
+        "degree": 7,
         "mutual": 1,
         "between_centrality": 5.1e-05,
         "Eigenvector Centrality": 0.004326,
@@ -1977,6 +2059,7 @@
       "metrics": {
         "in_degree": 5,
         "out_degree": 0,
+        "degree": 5,
         "mutual": 0,
         "between_centrality": 0.0,
         "Eigenvector Centrality": 0.003364,
@@ -2001,6 +2084,7 @@
       "metrics": {
         "in_degree": 10,
         "out_degree": 24,
+        "degree": 24,
         "mutual": 10,
         "between_centrality": 0.001667,
         "Eigenvector Centrality": 0.020989,
@@ -2025,6 +2109,7 @@
       "metrics": {
         "in_degree": 4,
         "out_degree": 8,
+        "degree": 9,
         "mutual": 3,
         "between_centrality": 0.000316,
         "Eigenvector Centrality": 0.010768,
@@ -2049,6 +2134,7 @@
       "metrics": {
         "in_degree": 2,
         "out_degree": 8,
+        "degree": 9,
         "mutual": 1,
         "between_centrality": 0.000115,
         "Eigenvector Centrality": 0.002803,
@@ -2073,6 +2159,7 @@
       "metrics": {
         "in_degree": 7,
         "out_degree": 53,
+        "degree": 53,
         "mutual": 7,
         "between_centrality": 0.004405,
         "Eigenvector Centrality": 0.020086,
@@ -2097,6 +2184,7 @@
       "metrics": {
         "in_degree": 5,
         "out_degree": 10,
+        "degree": 10,
         "mutual": 5,
         "between_centrality": 0.000346,
         "Eigenvector Centrality": 0.006413,
@@ -2121,6 +2209,7 @@
       "metrics": {
         "in_degree": 2,
         "out_degree": 0,
+        "degree": 2,
         "mutual": 0,
         "between_centrality": 0.0,
         "Eigenvector Centrality": 0.004051,
@@ -2145,6 +2234,7 @@
       "metrics": {
         "in_degree": 5,
         "out_degree": 6,
+        "degree": 7,
         "mutual": 4,
         "between_centrality": 9.3e-05,
         "Eigenvector Centrality": 0.009273,
@@ -2169,6 +2259,7 @@
       "metrics": {
         "in_degree": 2,
         "out_degree": 3,
+        "degree": 3,
         "mutual": 2,
         "between_centrality": 1.8e-05,
         "Eigenvector Centrality": 0.002816,
@@ -2193,6 +2284,7 @@
       "metrics": {
         "in_degree": 4,
         "out_degree": 7,
+        "degree": 8,
         "mutual": 3,
         "between_centrality": 0.000228,
         "Eigenvector Centrality": 0.006034,
@@ -2217,6 +2309,7 @@
       "metrics": {
         "in_degree": 3,
         "out_degree": 1,
+        "degree": 4,
         "mutual": 0,
         "between_centrality": 4e-06,
         "Eigenvector Centrality": 0.007831,
@@ -2241,6 +2334,7 @@
       "metrics": {
         "in_degree": 4,
         "out_degree": 15,
+        "degree": 17,
         "mutual": 2,
         "between_centrality": 0.000376,
         "Eigenvector Centrality": 0.003065,
@@ -2265,6 +2359,7 @@
       "metrics": {
         "in_degree": 27,
         "out_degree": 65,
+        "degree": 71,
         "mutual": 21,
         "between_centrality": 0.007714,
         "Eigenvector Centrality": 0.052062,
@@ -2289,6 +2384,7 @@
       "metrics": {
         "in_degree": 33,
         "out_degree": 40,
+        "degree": 47,
         "mutual": 26,
         "between_centrality": 0.005627,
         "Eigenvector Centrality": 0.075594,
@@ -2313,6 +2409,7 @@
       "metrics": {
         "in_degree": 9,
         "out_degree": 9,
+        "degree": 10,
         "mutual": 8,
         "between_centrality": 0.001278,
         "Eigenvector Centrality": 0.013372,
@@ -2337,6 +2434,7 @@
       "metrics": {
         "in_degree": 46,
         "out_degree": 34,
+        "degree": 55,
         "mutual": 25,
         "between_centrality": 0.004287,
         "Eigenvector Centrality": 0.098791,
@@ -2361,6 +2459,7 @@
       "metrics": {
         "in_degree": 77,
         "out_degree": 55,
+        "degree": 84,
         "mutual": 48,
         "between_centrality": 0.020041,
         "Eigenvector Centrality": 0.151784,
@@ -2385,6 +2484,7 @@
       "metrics": {
         "in_degree": 66,
         "out_degree": 73,
+        "degree": 80,
         "mutual": 59,
         "between_centrality": 0.030079,
         "Eigenvector Centrality": 0.148222,
@@ -2409,6 +2509,7 @@
       "metrics": {
         "in_degree": 15,
         "out_degree": 2,
+        "degree": 15,
         "mutual": 2,
         "between_centrality": 0.005212,
         "Eigenvector Centrality": 0.019904,
@@ -2433,6 +2534,7 @@
       "metrics": {
         "in_degree": 19,
         "out_degree": 20,
+        "degree": 21,
         "mutual": 18,
         "between_centrality": 0.004673,
         "Eigenvector Centrality": 0.046344,
@@ -2457,6 +2559,7 @@
       "metrics": {
         "in_degree": 38,
         "out_degree": 53,
+        "degree": 58,
         "mutual": 33,
         "between_centrality": 0.007965,
         "Eigenvector Centrality": 0.084358,
@@ -2481,6 +2584,7 @@
       "metrics": {
         "in_degree": 23,
         "out_degree": 25,
+        "degree": 29,
         "mutual": 19,
         "between_centrality": 0.00163,
         "Eigenvector Centrality": 0.058995,
@@ -2505,6 +2609,7 @@
       "metrics": {
         "in_degree": 46,
         "out_degree": 47,
+        "degree": 51,
         "mutual": 42,
         "between_centrality": 0.008351,
         "Eigenvector Centrality": 0.11183,
@@ -2529,6 +2634,7 @@
       "metrics": {
         "in_degree": 49,
         "out_degree": 45,
+        "degree": 54,
         "mutual": 40,
         "between_centrality": 0.005499,
         "Eigenvector Centrality": 0.120144,
@@ -2553,6 +2659,7 @@
       "metrics": {
         "in_degree": 22,
         "out_degree": 17,
+        "degree": 30,
         "mutual": 9,
         "between_centrality": 0.008096,
         "Eigenvector Centrality": 0.036955,
@@ -2577,6 +2684,7 @@
       "metrics": {
         "in_degree": 43,
         "out_degree": 18,
+        "degree": 45,
         "mutual": 16,
         "between_centrality": 0.006133,
         "Eigenvector Centrality": 0.079536,
@@ -2601,6 +2709,7 @@
       "metrics": {
         "in_degree": 34,
         "out_degree": 23,
+        "degree": 38,
         "mutual": 19,
         "between_centrality": 0.012599,
         "Eigenvector Centrality": 0.059477,
@@ -2625,6 +2734,7 @@
       "metrics": {
         "in_degree": 80,
         "out_degree": 45,
+        "degree": 81,
         "mutual": 44,
         "between_centrality": 0.01409,
         "Eigenvector Centrality": 0.159432,
@@ -2649,6 +2759,7 @@
       "metrics": {
         "in_degree": 42,
         "out_degree": 44,
+        "degree": 48,
         "mutual": 38,
         "between_centrality": 0.006593,
         "Eigenvector Centrality": 0.101742,
@@ -2673,6 +2784,7 @@
       "metrics": {
         "in_degree": 71,
         "out_degree": 65,
+        "degree": 82,
         "mutual": 54,
         "between_centrality": 0.01623,
         "Eigenvector Centrality": 0.149113,
@@ -2697,6 +2809,7 @@
       "metrics": {
         "in_degree": 64,
         "out_degree": 56,
+        "degree": 69,
         "mutual": 51,
         "between_centrality": 0.009512,
         "Eigenvector Centrality": 0.150936,
@@ -2721,6 +2834,7 @@
       "metrics": {
         "in_degree": 19,
         "out_degree": 19,
+        "degree": 22,
         "mutual": 16,
         "between_centrality": 0.001652,
         "Eigenvector Centrality": 0.032931,
@@ -2745,6 +2859,7 @@
       "metrics": {
         "in_degree": 40,
         "out_degree": 34,
+        "degree": 41,
         "mutual": 33,
         "between_centrality": 0.004304,
         "Eigenvector Centrality": 0.10088,
@@ -2769,6 +2884,7 @@
       "metrics": {
         "in_degree": 47,
         "out_degree": 29,
+        "degree": 47,
         "mutual": 29,
         "between_centrality": 0.011167,
         "Eigenvector Centrality": 0.09401,
@@ -2793,6 +2909,7 @@
       "metrics": {
         "in_degree": 13,
         "out_degree": 22,
+        "degree": 25,
         "mutual": 10,
         "between_centrality": 0.001543,
         "Eigenvector Centrality": 0.018699,
@@ -2817,6 +2934,7 @@
       "metrics": {
         "in_degree": 12,
         "out_degree": 10,
+        "degree": 13,
         "mutual": 9,
         "between_centrality": 0.000359,
         "Eigenvector Centrality": 0.020335,
@@ -2841,6 +2959,7 @@
       "metrics": {
         "in_degree": 42,
         "out_degree": 40,
+        "degree": 47,
         "mutual": 35,
         "between_centrality": 0.006242,
         "Eigenvector Centrality": 0.108307,
@@ -2865,6 +2984,7 @@
       "metrics": {
         "in_degree": 57,
         "out_degree": 26,
+        "degree": 62,
         "mutual": 21,
         "between_centrality": 0.004783,
         "Eigenvector Centrality": 0.126085,
@@ -2889,6 +3009,7 @@
       "metrics": {
         "in_degree": 24,
         "out_degree": 22,
+        "degree": 26,
         "mutual": 20,
         "between_centrality": 0.0069,
         "Eigenvector Centrality": 0.048362,
@@ -2913,6 +3034,7 @@
       "metrics": {
         "in_degree": 16,
         "out_degree": 8,
+        "degree": 17,
         "mutual": 7,
         "between_centrality": 0.00024,
         "Eigenvector Centrality": 0.030274,
@@ -2937,6 +3059,7 @@
       "metrics": {
         "in_degree": 49,
         "out_degree": 37,
+        "degree": 52,
         "mutual": 34,
         "between_centrality": 0.005295,
         "Eigenvector Centrality": 0.125679,
@@ -2961,6 +3084,7 @@
       "metrics": {
         "in_degree": 84,
         "out_degree": 78,
+        "degree": 98,
         "mutual": 64,
         "between_centrality": 0.028382,
         "Eigenvector Centrality": 0.17871,
@@ -2985,6 +3109,7 @@
       "metrics": {
         "in_degree": 31,
         "out_degree": 41,
+        "degree": 48,
         "mutual": 24,
         "between_centrality": 0.002127,
         "Eigenvector Centrality": 0.084981,
@@ -3009,6 +3134,7 @@
       "metrics": {
         "in_degree": 39,
         "out_degree": 31,
+        "degree": 43,
         "mutual": 27,
         "between_centrality": 0.005164,
         "Eigenvector Centrality": 0.079803,
@@ -3033,6 +3159,7 @@
       "metrics": {
         "in_degree": 23,
         "out_degree": 24,
+        "degree": 29,
         "mutual": 18,
         "between_centrality": 0.001733,
         "Eigenvector Centrality": 0.056935,
@@ -3057,6 +3184,7 @@
       "metrics": {
         "in_degree": 13,
         "out_degree": 14,
+        "degree": 18,
         "mutual": 9,
         "between_centrality": 0.000494,
         "Eigenvector Centrality": 0.031612,
@@ -3081,6 +3209,7 @@
       "metrics": {
         "in_degree": 60,
         "out_degree": 46,
+        "degree": 68,
         "mutual": 38,
         "between_centrality": 0.006991,
         "Eigenvector Centrality": 0.143959,
@@ -3105,6 +3234,7 @@
       "metrics": {
         "in_degree": 7,
         "out_degree": 5,
+        "degree": 7,
         "mutual": 5,
         "between_centrality": 6e-05,
         "Eigenvector Centrality": 0.015411,
@@ -3129,6 +3259,7 @@
       "metrics": {
         "in_degree": 32,
         "out_degree": 28,
+        "degree": 39,
         "mutual": 21,
         "between_centrality": 0.003169,
         "Eigenvector Centrality": 0.076773,
@@ -3153,6 +3284,7 @@
       "metrics": {
         "in_degree": 90,
         "out_degree": 72,
+        "degree": 94,
         "mutual": 68,
         "between_centrality": 0.035453,
         "Eigenvector Centrality": 0.177909,
@@ -3177,6 +3309,7 @@
       "metrics": {
         "in_degree": 20,
         "out_degree": 2,
+        "degree": 21,
         "mutual": 1,
         "between_centrality": 0.00017,
         "Eigenvector Centrality": 0.036863,
@@ -3201,6 +3334,7 @@
       "metrics": {
         "in_degree": 28,
         "out_degree": 25,
+        "degree": 30,
         "mutual": 23,
         "between_centrality": 0.001776,
         "Eigenvector Centrality": 0.074745,
@@ -3225,6 +3359,7 @@
       "metrics": {
         "in_degree": 23,
         "out_degree": 25,
+        "degree": 35,
         "mutual": 13,
         "between_centrality": 0.001507,
         "Eigenvector Centrality": 0.062309,
@@ -3249,6 +3384,7 @@
       "metrics": {
         "in_degree": 30,
         "out_degree": 36,
+        "degree": 39,
         "mutual": 27,
         "between_centrality": 0.003481,
         "Eigenvector Centrality": 0.073089,
@@ -3273,6 +3409,7 @@
       "metrics": {
         "in_degree": 19,
         "out_degree": 32,
+        "degree": 34,
         "mutual": 17,
         "between_centrality": 0.004736,
         "Eigenvector Centrality": 0.04311,
@@ -3297,6 +3434,7 @@
       "metrics": {
         "in_degree": 44,
         "out_degree": 31,
+        "degree": 47,
         "mutual": 28,
         "between_centrality": 0.002405,
         "Eigenvector Centrality": 0.111752,
@@ -3321,6 +3459,7 @@
       "metrics": {
         "in_degree": 46,
         "out_degree": 47,
+        "degree": 55,
         "mutual": 38,
         "between_centrality": 0.007495,
         "Eigenvector Centrality": 0.109568,
@@ -3345,6 +3484,7 @@
       "metrics": {
         "in_degree": 28,
         "out_degree": 2,
+        "degree": 28,
         "mutual": 2,
         "between_centrality": 8e-06,
         "Eigenvector Centrality": 0.079258,
@@ -3369,6 +3509,7 @@
       "metrics": {
         "in_degree": 79,
         "out_degree": 40,
+        "degree": 86,
         "mutual": 33,
         "between_centrality": 0.018662,
         "Eigenvector Centrality": 0.162985,
@@ -3393,6 +3534,7 @@
       "metrics": {
         "in_degree": 7,
         "out_degree": 10,
+        "degree": 11,
         "mutual": 6,
         "between_centrality": 0.00012,
         "Eigenvector Centrality": 0.022054,
@@ -3417,6 +3559,7 @@
       "metrics": {
         "in_degree": 8,
         "out_degree": 13,
+        "degree": 13,
         "mutual": 8,
         "between_centrality": 0.000425,
         "Eigenvector Centrality": 0.021451,
@@ -3441,6 +3584,7 @@
       "metrics": {
         "in_degree": 10,
         "out_degree": 9,
+        "degree": 14,
         "mutual": 5,
         "between_centrality": 0.00064,
         "Eigenvector Centrality": 0.017722,
@@ -3465,6 +3609,7 @@
       "metrics": {
         "in_degree": 27,
         "out_degree": 22,
+        "degree": 32,
         "mutual": 17,
         "between_centrality": 0.008047,
         "Eigenvector Centrality": 0.0499,
@@ -3489,6 +3634,7 @@
       "metrics": {
         "in_degree": 36,
         "out_degree": 0,
+        "degree": 36,
         "mutual": 0,
         "between_centrality": 0.0,
         "Eigenvector Centrality": 0.082111,
@@ -3513,6 +3659,7 @@
       "metrics": {
         "in_degree": 47,
         "out_degree": 51,
+        "degree": 58,
         "mutual": 40,
         "between_centrality": 0.010375,
         "Eigenvector Centrality": 0.117665,
@@ -3537,6 +3684,7 @@
       "metrics": {
         "in_degree": 10,
         "out_degree": 20,
+        "degree": 22,
         "mutual": 8,
         "between_centrality": 0.004934,
         "Eigenvector Centrality": 0.018967,
@@ -3561,6 +3709,7 @@
       "metrics": {
         "in_degree": 3,
         "out_degree": 17,
+        "degree": 18,
         "mutual": 2,
         "between_centrality": 0.000229,
         "Eigenvector Centrality": 0.002289,
@@ -3585,6 +3734,7 @@
       "metrics": {
         "in_degree": 22,
         "out_degree": 29,
+        "degree": 33,
         "mutual": 18,
         "between_centrality": 0.009173,
         "Eigenvector Centrality": 0.044964,
@@ -3609,6 +3759,7 @@
       "metrics": {
         "in_degree": 5,
         "out_degree": 12,
+        "degree": 14,
         "mutual": 3,
         "between_centrality": 0.00011,
         "Eigenvector Centrality": 0.007239,
@@ -3633,6 +3784,7 @@
       "metrics": {
         "in_degree": 19,
         "out_degree": 23,
+        "degree": 28,
         "mutual": 14,
         "between_centrality": 0.004401,
         "Eigenvector Centrality": 0.032268,
@@ -3657,6 +3809,7 @@
       "metrics": {
         "in_degree": 16,
         "out_degree": 7,
+        "degree": 17,
         "mutual": 6,
         "between_centrality": 0.00032,
         "Eigenvector Centrality": 0.032356,
@@ -3681,6 +3834,7 @@
       "metrics": {
         "in_degree": 8,
         "out_degree": 11,
+        "degree": 14,
         "mutual": 5,
         "between_centrality": 0.00044,
         "Eigenvector Centrality": 0.017834,
@@ -3705,6 +3859,7 @@
       "metrics": {
         "in_degree": 9,
         "out_degree": 23,
+        "degree": 23,
         "mutual": 9,
         "between_centrality": 0.000447,
         "Eigenvector Centrality": 0.024922,
@@ -3729,6 +3884,7 @@
       "metrics": {
         "in_degree": 21,
         "out_degree": 47,
+        "degree": 47,
         "mutual": 21,
         "between_centrality": 0.006401,
         "Eigenvector Centrality": 0.057851,
@@ -3753,6 +3909,7 @@
       "metrics": {
         "in_degree": 9,
         "out_degree": 29,
+        "degree": 29,
         "mutual": 9,
         "between_centrality": 0.003228,
         "Eigenvector Centrality": 0.016858,
@@ -3777,6 +3934,7 @@
       "metrics": {
         "in_degree": 20,
         "out_degree": 8,
+        "degree": 20,
         "mutual": 8,
         "between_centrality": 0.000486,
         "Eigenvector Centrality": 0.048559,
@@ -3801,6 +3959,7 @@
       "metrics": {
         "in_degree": 11,
         "out_degree": 10,
+        "degree": 14,
         "mutual": 7,
         "between_centrality": 0.000439,
         "Eigenvector Centrality": 0.020542,
@@ -3825,6 +3984,7 @@
       "metrics": {
         "in_degree": 5,
         "out_degree": 0,
+        "degree": 5,
         "mutual": 0,
         "between_centrality": 0.0,
         "Eigenvector Centrality": 0.002793,
@@ -3849,6 +4009,7 @@
       "metrics": {
         "in_degree": 4,
         "out_degree": 0,
+        "degree": 4,
         "mutual": 0,
         "between_centrality": 0.0,
         "Eigenvector Centrality": 0.008522,
@@ -3873,6 +4034,7 @@
       "metrics": {
         "in_degree": 4,
         "out_degree": 4,
+        "degree": 7,
         "mutual": 1,
         "between_centrality": 5.6e-05,
         "Eigenvector Centrality": 0.007683,
@@ -3897,6 +4059,7 @@
       "metrics": {
         "in_degree": 8,
         "out_degree": 22,
+        "degree": 26,
         "mutual": 4,
         "between_centrality": 0.001282,
         "Eigenvector Centrality": 0.015159,
@@ -3921,6 +4084,7 @@
       "metrics": {
         "in_degree": 2,
         "out_degree": 9,
+        "degree": 9,
         "mutual": 2,
         "between_centrality": 0.000314,
         "Eigenvector Centrality": 0.001552,
@@ -3945,6 +4109,7 @@
       "metrics": {
         "in_degree": 8,
         "out_degree": 2,
+        "degree": 8,
         "mutual": 2,
         "between_centrality": 4.7e-05,
         "Eigenvector Centrality": 0.014308,
@@ -3969,6 +4134,7 @@
       "metrics": {
         "in_degree": 11,
         "out_degree": 9,
+        "degree": 13,
         "mutual": 7,
         "between_centrality": 0.000179,
         "Eigenvector Centrality": 0.024032,
@@ -3993,6 +4159,7 @@
       "metrics": {
         "in_degree": 12,
         "out_degree": 9,
+        "degree": 15,
         "mutual": 6,
         "between_centrality": 0.000673,
         "Eigenvector Centrality": 0.020983,
@@ -4017,6 +4184,7 @@
       "metrics": {
         "in_degree": 5,
         "out_degree": 36,
+        "degree": 36,
         "mutual": 5,
         "between_centrality": 0.000424,
         "Eigenvector Centrality": 0.010519,
@@ -4041,6 +4209,7 @@
       "metrics": {
         "in_degree": 10,
         "out_degree": 17,
+        "degree": 20,
         "mutual": 7,
         "between_centrality": 0.001235,
         "Eigenvector Centrality": 0.023816,
@@ -4065,6 +4234,7 @@
       "metrics": {
         "in_degree": 4,
         "out_degree": 29,
+        "degree": 30,
         "mutual": 3,
         "between_centrality": 0.000883,
         "Eigenvector Centrality": 0.003563,
@@ -4089,6 +4259,7 @@
       "metrics": {
         "in_degree": 3,
         "out_degree": 18,
+        "degree": 19,
         "mutual": 2,
         "between_centrality": 0.000482,
         "Eigenvector Centrality": 0.003405,
@@ -4113,6 +4284,7 @@
       "metrics": {
         "in_degree": 7,
         "out_degree": 21,
+        "degree": 21,
         "mutual": 7,
         "between_centrality": 0.001118,
         "Eigenvector Centrality": 0.020076,
@@ -4137,6 +4309,7 @@
       "metrics": {
         "in_degree": 12,
         "out_degree": 22,
+        "degree": 22,
         "mutual": 12,
         "between_centrality": 0.004834,
         "Eigenvector Centrality": 0.018868,
@@ -4161,6 +4334,7 @@
       "metrics": {
         "in_degree": 0,
         "out_degree": 2,
+        "degree": 2,
         "mutual": 0,
         "between_centrality": 0.0,
         "Eigenvector Centrality": 0.0,
@@ -4185,6 +4359,7 @@
       "metrics": {
         "in_degree": 7,
         "out_degree": 11,
+        "degree": 11,
         "mutual": 7,
         "between_centrality": 0.001242,
         "Eigenvector Centrality": 0.011154,
@@ -4209,6 +4384,7 @@
       "metrics": {
         "in_degree": 5,
         "out_degree": 9,
+        "degree": 10,
         "mutual": 4,
         "between_centrality": 0.000144,
         "Eigenvector Centrality": 0.013336,
@@ -4233,6 +4409,7 @@
       "metrics": {
         "in_degree": 5,
         "out_degree": 4,
+        "degree": 7,
         "mutual": 2,
         "between_centrality": 9e-05,
         "Eigenvector Centrality": 0.003582,
@@ -4257,6 +4434,7 @@
       "metrics": {
         "in_degree": 1,
         "out_degree": 2,
+        "degree": 2,
         "mutual": 1,
         "between_centrality": 1.4e-05,
         "Eigenvector Centrality": 0.001493,
@@ -4281,6 +4459,7 @@
       "metrics": {
         "in_degree": 2,
         "out_degree": 11,
+        "degree": 12,
         "mutual": 1,
         "between_centrality": 5.9e-05,
         "Eigenvector Centrality": 0.007719,
@@ -4305,6 +4484,7 @@
       "metrics": {
         "in_degree": 9,
         "out_degree": 11,
+        "degree": 13,
         "mutual": 7,
         "between_centrality": 0.002592,
         "Eigenvector Centrality": 0.016703,
@@ -4329,6 +4509,7 @@
       "metrics": {
         "in_degree": 3,
         "out_degree": 0,
+        "degree": 3,
         "mutual": 0,
         "between_centrality": 0.0,
         "Eigenvector Centrality": 0.00452,
@@ -4353,6 +4534,7 @@
       "metrics": {
         "in_degree": 2,
         "out_degree": 6,
+        "degree": 7,
         "mutual": 1,
         "between_centrality": 5e-05,
         "Eigenvector Centrality": 0.001832,
@@ -4377,6 +4559,7 @@
       "metrics": {
         "in_degree": 2,
         "out_degree": 2,
+        "degree": 2,
         "mutual": 2,
         "between_centrality": 0.0,
         "Eigenvector Centrality": 0.001832,
@@ -4401,6 +4584,7 @@
       "metrics": {
         "in_degree": 5,
         "out_degree": 2,
+        "degree": 5,
         "mutual": 2,
         "between_centrality": 0.000227,
         "Eigenvector Centrality": 0.005325,
@@ -4425,6 +4609,7 @@
       "metrics": {
         "in_degree": 5,
         "out_degree": 5,
+        "degree": 8,
         "mutual": 2,
         "between_centrality": 0.00064,
         "Eigenvector Centrality": 0.005487,
@@ -4449,6 +4634,7 @@
       "metrics": {
         "in_degree": 3,
         "out_degree": 1,
+        "degree": 3,
         "mutual": 1,
         "between_centrality": 1.2e-05,
         "Eigenvector Centrality": 0.002489,
@@ -4473,6 +4659,7 @@
       "metrics": {
         "in_degree": 1,
         "out_degree": 4,
+        "degree": 4,
         "mutual": 1,
         "between_centrality": 1.5e-05,
         "Eigenvector Centrality": 0.001998,
@@ -4497,6 +4684,7 @@
       "metrics": {
         "in_degree": 1,
         "out_degree": 0,
+        "degree": 1,
         "mutual": 0,
         "between_centrality": 0.0,
         "Eigenvector Centrality": 0.000928,
@@ -4521,6 +4709,7 @@
       "metrics": {
         "in_degree": 2,
         "out_degree": 0,
+        "degree": 2,
         "mutual": 0,
         "between_centrality": 0.0,
         "Eigenvector Centrality": 0.00095,
@@ -4545,6 +4734,7 @@
       "metrics": {
         "in_degree": 1,
         "out_degree": 0,
+        "degree": 1,
         "mutual": 0,
         "between_centrality": 0.0,
         "Eigenvector Centrality": 0.004356,
@@ -4569,6 +4759,7 @@
       "metrics": {
         "in_degree": 0,
         "out_degree": 8,
+        "degree": 8,
         "mutual": 0,
         "between_centrality": 0.0,
         "Eigenvector Centrality": 0.0,
@@ -4593,6 +4784,7 @@
       "metrics": {
         "in_degree": 1,
         "out_degree": 0,
+        "degree": 1,
         "mutual": 0,
         "between_centrality": 0.0,
         "Eigenvector Centrality": 0.0,
@@ -4617,6 +4809,7 @@
       "metrics": {
         "in_degree": 0,
         "out_degree": 1,
+        "degree": 1,
         "mutual": 0,
         "between_centrality": 0.0,
         "Eigenvector Centrality": 0.0,

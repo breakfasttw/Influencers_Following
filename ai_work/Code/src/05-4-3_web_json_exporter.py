@@ -43,6 +43,9 @@ def export_web_json(config, G_draw, communities, metrics_lookup, alg_result, out
                     )
                     if pd.notna(micro.get("Out_Degree (主動追蹤數)"))
                     else 0,
+                    "degree": int(micro.get("Degree (度數)", 0))
+                    if pd.notna(micro.get("Degree (度數)"))
+                    else 0,
                     "mutual": int(micro.get("Mutual_Follow (互追數)", 0)),
                     "between_centrality": float(
                         micro.get("Betweenness_Centrality", 0.0)

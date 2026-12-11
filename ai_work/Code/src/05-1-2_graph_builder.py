@@ -21,8 +21,8 @@ import pandas as pd
 class GraphBundle:
     """集中保存同一張網絡的四種圖版本，避免各模組重複建圖。"""
 
-    G_full_dir: nx.DiGraph
-    G_full_undir: nx.Graph
+    G_full_dir: nx.DiGraph # 有向
+    G_full_undir: nx.Graph # 無向
     G_filtered_dir: nx.DiGraph
     G_filtered_undir: nx.Graph
     zero_degree_nodes: list

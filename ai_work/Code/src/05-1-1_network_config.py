@@ -34,7 +34,7 @@ PROJECT_ROOT = AI_WORK_ROOT.parent
 # 若只想在測試資料夾輸出、不覆蓋原本 Output，改成 True。
 USE_TEST_OUTPUT = True
 TEST_INPUT_DIR = CODE_ROOT / "test"
-TEST_OUTPUT_DIR = TEST_INPUT_DIR / "set2"
+TEST_OUTPUT_DIR = TEST_INPUT_DIR / "set4_directed"
 
 
 # ============================================================
@@ -90,6 +90,11 @@ MICRO_SNA_METRIC_SPECS = {
     },
     "Out_Degree": {
         "graph_mode": "directed", # 不建議改成 undirected；Out_Degree 本身是有向網絡概念。
+        "zero_degree_scope": "full",
+        "weight_strategy": None,
+    },
+    "Degree": {
+        "graph_mode": "directed", # 使用 undirected/full，計算一般無向 degree
         "zero_degree_scope": "full",
         "weight_strategy": None,
     },
